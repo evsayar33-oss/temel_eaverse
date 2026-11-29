@@ -6,7 +6,15 @@
     "tier1_observed": 12,
     "observable_cells": 56,
     "proven_cells": 0,
-    "source_as_of": "2026-11-29T03:52:49.299919+00:00",
+    "source_as_of": "2026-11-29T18:46:38.914498+00:00",
+    "observed_at": "2026-11-29T22:44:03.801773+00:00",
+    "market_regime": {
+      "regime": "DOWN",
+      "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
+      "price_asof": "2026-11-27",
+      "source_observed_at": "2026-11-29T18:46:38.914498+00:00",
+      "return_pct": -5.371198615333139
+    },
     "forward_results_added": 0
   },
   "cells": [
@@ -25,7 +33,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -65,8 +73,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 47,
-          "coverage": 0.14893617021276595
+          "asset_polls": 48,
+          "coverage": 0.14583333333333334
         },
         "tier1_key": "SPX",
         "methods": [
@@ -160,12 +168,15 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Olağan çıkış",
           "magnitude_percentile": 73.1,
           "reference_count": 52,
+          "robust_z_signed": -0.983158,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": -0.625418819264727,
           "aum_asof": "2026-11-24",
           "net_usd_m": -4814.040718,
@@ -208,8 +219,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 47,
-          "coverage": 0.14893617021276595
+          "asset_polls": 48,
+          "coverage": 0.14583333333333334
         },
         "tier1_key": "SPX",
         "methods": [
@@ -254,7 +265,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -303,13 +314,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -6263.095,
           "strength": "Olağan çıkış",
           "magnitude_percentile": 59.6,
           "reference_count": 52,
+          "robust_z_signed": -0.819334,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -21.0542,
           "directional_sessions": 5,
           "positive_sessions_pct": 40.0,
@@ -364,7 +378,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -413,13 +427,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 490.321,
           "strength": "Yatay",
           "magnitude_percentile": 5.6,
           "reference_count": 18,
+          "robust_z_signed": -0.154642,
+          "robust_z_reference_count": 18,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 0.5541,
           "directional_sessions": 23,
           "positive_sessions_pct": 52.1739,
@@ -474,7 +491,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -523,13 +540,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 7635.144,
           "strength": "Zayıf giriş",
           "magnitude_percentile": 20.0,
           "reference_count": 5,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 5,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 3.5253,
           "directional_sessions": 65,
           "positive_sessions_pct": 47.6923,
@@ -633,13 +653,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 28072.63,
           "strength": "Geçmiş yetersiz",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 3.5471,
           "directional_sessions": 251,
           "positive_sessions_pct": 50.996,
@@ -743,7 +766,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -783,8 +806,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 47,
-          "coverage": 0.14893617021276595
+          "asset_polls": 48,
+          "coverage": 0.14583333333333334
         },
         "tier1_key": "NQ",
         "methods": [
@@ -878,12 +901,15 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Güçlü giriş",
           "magnitude_percentile": 80.0,
           "reference_count": 15,
+          "robust_z_signed": 0.989777,
+          "robust_z_reference_count": 15,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": 0.6542996837707478,
           "aum_asof": "2026-11-24",
           "net_usd_m": 2902.657116,
@@ -926,8 +952,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 47,
-          "coverage": 0.14893617021276595
+          "asset_polls": 48,
+          "coverage": 0.14583333333333334
         },
         "tier1_key": "NQ",
         "methods": [
@@ -972,7 +998,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -1021,13 +1047,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 3061.257,
           "strength": "Geçmiş yetersiz",
           "magnitude_percentile": null,
           "reference_count": 2,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 2,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 37.931,
           "directional_sessions": 5,
           "positive_sessions_pct": 60.0,
@@ -1131,13 +1160,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
           "strength": "Veri eksik",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "tier1": {},
@@ -1233,13 +1265,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
           "strength": "Veri eksik",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "tier1": {},
@@ -1335,13 +1370,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
           "strength": "Veri eksik",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "tier1": {},
@@ -1437,7 +1475,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -1533,12 +1571,15 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Zayıf çıkış",
           "magnitude_percentile": 21.2,
           "reference_count": 52,
+          "robust_z_signed": -0.20549,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": -0.16979298745836427,
           "aum_asof": "2026-11-24",
           "net_usd_m": -74.94963,
@@ -1588,7 +1629,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -1637,13 +1678,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 284.093,
           "strength": "Zayıf giriş",
           "magnitude_percentile": 25.0,
           "reference_count": 52,
+          "robust_z_signed": 0.435019,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 34.6579,
           "directional_sessions": 5,
           "positive_sessions_pct": 20.0,
@@ -1698,7 +1742,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -1747,13 +1791,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 209.909,
           "strength": "Yatay",
           "magnitude_percentile": 11.1,
           "reference_count": 18,
+          "robust_z_signed": 0.342047,
+          "robust_z_reference_count": 18,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 3.113,
           "directional_sessions": 23,
           "positive_sessions_pct": 39.1304,
@@ -1808,7 +1855,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -1857,13 +1904,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 1727.978,
           "strength": "Olağanüstü giriş",
           "magnitude_percentile": 100.0,
           "reference_count": 5,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 5,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 8.839,
           "directional_sessions": 65,
           "positive_sessions_pct": 44.6154,
@@ -1967,13 +2017,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 93.48,
           "strength": "Geçmiş yetersiz",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 0.0997,
           "directional_sessions": 251,
           "positive_sessions_pct": 42.2311,
@@ -2077,7 +2130,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -2173,12 +2226,15 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Zayıf çıkış",
           "magnitude_percentile": 34.6,
           "reference_count": 52,
+          "robust_z_signed": -0.737522,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": -0.4733715157867488,
           "aum_asof": "2026-11-25",
           "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2229,7 +2285,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -2278,13 +2334,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -154.954,
           "strength": "Yatay",
           "magnitude_percentile": 3.8,
           "reference_count": 52,
+          "robust_z_signed": -0.001835,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -4.8285,
           "directional_sessions": 4,
           "positive_sessions_pct": 25.0,
@@ -2340,7 +2399,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -2389,13 +2448,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 2267.282,
           "strength": "Olağan giriş",
           "magnitude_percentile": 73.1,
           "reference_count": 52,
+          "robust_z_signed": 1.234523,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 21.4407,
           "directional_sessions": 22,
           "positive_sessions_pct": 54.5455,
@@ -2451,7 +2513,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -2500,13 +2562,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 978.085,
           "strength": "Zayıf giriş",
           "magnitude_percentile": 28.8,
           "reference_count": 52,
+          "robust_z_signed": 0.666823,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 2.4836,
           "directional_sessions": 64,
           "positive_sessions_pct": 51.5625,
@@ -2562,7 +2627,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -2611,13 +2676,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -3072.597,
           "strength": "Olağan çıkış",
           "magnitude_percentile": 70.8,
           "reference_count": 24,
+          "robust_z_signed": -3.290911,
+          "robust_z_reference_count": 24,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -2.0549,
           "directional_sessions": 251,
           "positive_sessions_pct": 46.6135,
@@ -2673,7 +2741,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -2722,7 +2790,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -2818,12 +2886,15 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Olağanüstü giriş",
           "magnitude_percentile": 94.2,
           "reference_count": 52,
+          "robust_z_signed": 3.270652,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": 0.7760969918538903,
           "aum_asof": "2026-11-25",
           "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -2874,7 +2945,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "LONG_CANDIDATE",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -2923,13 +2994,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 2079.04,
           "strength": "Olağanüstü giriş",
           "magnitude_percentile": 92.3,
           "reference_count": 52,
+          "robust_z_signed": 1.178656,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 82.439,
           "directional_sessions": 4,
           "positive_sessions_pct": 75.0,
@@ -2985,7 +3059,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -3034,13 +3108,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 4618.437,
           "strength": "Güçlü giriş",
           "magnitude_percentile": 88.5,
           "reference_count": 52,
+          "robust_z_signed": 1.810707,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 49.6535,
           "directional_sessions": 22,
           "positive_sessions_pct": 72.7273,
@@ -3096,7 +3173,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -3145,13 +3222,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 15961.42,
           "strength": "Olağanüstü giriş",
           "magnitude_percentile": 96.0,
           "reference_count": 25,
+          "robust_z_signed": 4.051085,
+          "robust_z_reference_count": 25,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 68.1914,
           "directional_sessions": 64,
           "positive_sessions_pct": 82.8125,
@@ -3207,7 +3287,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "LONG_CANDIDATE",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -3256,13 +3336,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 56979.948,
           "strength": "Olağanüstü giriş",
           "magnitude_percentile": 100.0,
           "reference_count": 5,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 5,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 66.786,
           "directional_sessions": 251,
           "positive_sessions_pct": 84.4622,
@@ -3367,7 +3450,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -3463,12 +3546,15 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Olağanüstü giriş",
           "magnitude_percentile": 98.1,
           "reference_count": 52,
+          "robust_z_signed": 2.818855,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": 0.9725793851012633,
           "aum_asof": "2026-11-25",
           "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -3519,7 +3605,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "LONG_CANDIDATE",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -3568,13 +3654,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 383.357,
           "strength": "Güçlü giriş",
           "magnitude_percentile": 82.7,
           "reference_count": 52,
+          "robust_z_signed": 2.088785,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 92.1584,
           "directional_sessions": 4,
           "positive_sessions_pct": 75.0,
@@ -3630,7 +3719,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "LONG_CANDIDATE",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -3679,13 +3768,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -354.307,
           "strength": "Olağan çıkış",
           "magnitude_percentile": 40.4,
           "reference_count": 52,
+          "robust_z_signed": -0.425341,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -12.8137,
           "directional_sessions": 22,
           "positive_sessions_pct": 63.6364,
@@ -3741,7 +3833,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -3790,13 +3882,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 1435.372,
           "strength": "Olağan giriş",
           "magnitude_percentile": 65.4,
           "reference_count": 52,
+          "robust_z_signed": 0.79143,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 23.7166,
           "directional_sessions": 64,
           "positive_sessions_pct": 60.9375,
@@ -3852,7 +3947,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -3901,13 +3996,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 3742.837,
           "strength": "Güçlü giriş",
           "magnitude_percentile": 87.0,
           "reference_count": 23,
+          "robust_z_signed": 2.321599,
+          "robust_z_reference_count": 23,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 20.4705,
           "directional_sessions": 251,
           "positive_sessions_pct": 44.6215,
@@ -3963,7 +4061,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "LONG_CANDIDATE",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -4012,7 +4110,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -4052,8 +4150,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 23,
-          "asset_polls": 47,
-          "coverage": 0.48936170212765956
+          "asset_polls": 48,
+          "coverage": 0.4791666666666667
         },
         "tier1_key": "XAU",
         "methods": [
@@ -4147,12 +4245,15 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Yatay",
           "magnitude_percentile": 13.5,
           "reference_count": 52,
+          "robust_z_signed": 0.190787,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": 0.05308603512554676,
           "aum_asof": "2026-11-24",
           "net_usd_m": 63.5156364259491,
@@ -4195,8 +4296,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 23,
-          "asset_polls": 47,
-          "coverage": 0.48936170212765956
+          "asset_polls": 48,
+          "coverage": 0.4791666666666667
         },
         "tier1_key": "XAU",
         "methods": [
@@ -4241,7 +4342,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -4290,13 +4391,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1909.838,
           "strength": "Olağanüstü çıkış",
           "magnitude_percentile": 90.4,
           "reference_count": 52,
+          "robust_z_signed": -2.058939,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -93.7634,
           "directional_sessions": 5,
           "positive_sessions_pct": 20.0,
@@ -4352,7 +4456,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -4401,13 +4505,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1524.124,
           "strength": "Olağan çıkış",
           "magnitude_percentile": 61.5,
           "reference_count": 52,
+          "robust_z_signed": -0.951251,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -26.6617,
           "directional_sessions": 23,
           "positive_sessions_pct": 47.8261,
@@ -4463,7 +4570,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -4512,13 +4619,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -2275.983,
           "strength": "Olağan çıkış",
           "magnitude_percentile": 51.9,
           "reference_count": 52,
+          "robust_z_signed": -0.795014,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -11.8736,
           "directional_sessions": 65,
           "positive_sessions_pct": 46.1538,
@@ -4574,7 +4684,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -4623,13 +4733,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -872.903,
           "strength": "Yatay",
           "magnitude_percentile": 5.6,
           "reference_count": 18,
+          "robust_z_signed": -0.274245,
+          "robust_z_reference_count": 18,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -1.0339,
           "directional_sessions": 251,
           "positive_sessions_pct": 47.4104,
@@ -4685,7 +4798,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -4734,7 +4847,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -4774,8 +4887,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 23,
-          "asset_polls": 47,
-          "coverage": 0.48936170212765956
+          "asset_polls": 48,
+          "coverage": 0.4791666666666667
         },
         "tier1_key": "XAG",
         "methods": [
@@ -4869,12 +4982,15 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Zayıf giriş",
           "magnitude_percentile": 38.5,
           "reference_count": 52,
+          "robust_z_signed": 0.510548,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": 0.12036493390536689,
           "aum_asof": "2026-11-25",
           "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -4918,8 +5034,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 23,
-          "asset_polls": 47,
-          "coverage": 0.48936170212765956
+          "asset_polls": 48,
+          "coverage": 0.4791666666666667
         },
         "tier1_key": "XAG",
         "methods": [
@@ -4964,7 +5080,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -5013,13 +5129,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 43.285,
           "strength": "Zayıf giriş",
           "magnitude_percentile": 19.2,
           "reference_count": 52,
+          "robust_z_signed": 0.182433,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 19.0765,
           "directional_sessions": 4,
           "positive_sessions_pct": 50.0,
@@ -5075,7 +5194,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -5124,13 +5243,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 264.111,
           "strength": "Olağan giriş",
           "magnitude_percentile": 57.7,
           "reference_count": 52,
+          "robust_z_signed": 0.689898,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 23.3854,
           "directional_sessions": 22,
           "positive_sessions_pct": 36.3636,
@@ -5186,7 +5308,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -5235,13 +5357,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 585.76,
           "strength": "Olağan giriş",
           "magnitude_percentile": 74.5,
           "reference_count": 51,
+          "robust_z_signed": 1.645583,
+          "robust_z_reference_count": 51,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": 19.6021,
           "directional_sessions": 64,
           "positive_sessions_pct": 32.8125,
@@ -5297,7 +5422,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -5346,13 +5471,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1055.923,
           "strength": "Olağan çıkış",
           "magnitude_percentile": 66.7,
           "reference_count": 12,
+          "robust_z_signed": -1.207607,
+          "robust_z_reference_count": 12,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -3.5004,
           "directional_sessions": 251,
           "positive_sessions_pct": 31.4741,
@@ -5408,7 +5536,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -5457,7 +5585,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5553,7 +5681,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5649,7 +5777,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · temel akış yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5745,7 +5873,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · temel akış yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5841,7 +5969,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · temel akış yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5937,7 +6065,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · temel akış yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -6033,7 +6161,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -6129,12 +6257,15 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Geçmiş yetersiz",
           "magnitude_percentile": null,
           "reference_count": 4,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 4,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": 3.643289678716378,
           "aum_asof": "2026-11-24",
           "net_usd_m": 68.225,
@@ -6233,13 +6364,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -392.147,
           "strength": "Veri eksik",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -52.7515,
           "directional_sessions": 5,
           "positive_sessions_pct": 60.0,
@@ -6343,13 +6477,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
           "strength": "Veri eksik",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "tier1": {},
@@ -6445,13 +6582,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
           "strength": "Veri eksik",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "tier1": {},
@@ -6547,13 +6687,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
           "strength": "Veri eksik",
           "magnitude_percentile": null,
           "reference_count": 0,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 0,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "tier1": {},
@@ -6649,7 +6792,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -6688,8 +6831,8 @@
           "paired_one_sided_p_unadjusted": 0.0625,
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 47,
-          "asset_polls": 47,
+          "asset_valid": 48,
+          "asset_polls": 48,
           "coverage": 1.0
         },
         "tier1_key": "BTC",
@@ -6784,12 +6927,15 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Güçlü çıkış",
           "magnitude_percentile": 84.6,
           "reference_count": 52,
+          "robust_z_signed": -1.530613,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": -0.7311960752331222,
           "aum_asof": "2026-11-25",
           "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -6832,8 +6978,8 @@
           "paired_one_sided_p_unadjusted": 0.019287,
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 47,
-          "asset_polls": 47,
+          "asset_valid": 48,
+          "asset_polls": 48,
           "coverage": 1.0
         },
         "tier1_key": "BTC",
@@ -6879,7 +7025,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -6928,13 +7074,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1571.387,
           "strength": "Olağanüstü çıkış",
           "magnitude_percentile": 100.0,
           "reference_count": 52,
+          "robust_z_signed": -2.434508,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -100.0,
           "directional_sessions": 4,
           "positive_sessions_pct": 0.0,
@@ -6990,7 +7139,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -7039,13 +7188,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -4373.699,
           "strength": "Güçlü çıkış",
           "magnitude_percentile": 81.8,
           "reference_count": 33,
+          "robust_z_signed": -3.263303,
+          "robust_z_reference_count": 33,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -85.3588,
           "directional_sessions": 22,
           "positive_sessions_pct": 18.1818,
@@ -7101,7 +7253,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -7150,13 +7302,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1267.907,
           "strength": "Yatay",
           "magnitude_percentile": 10.0,
           "reference_count": 10,
+          "robust_z_signed": -1.377807,
+          "robust_z_reference_count": 10,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -11.4204,
           "directional_sessions": 64,
           "positive_sessions_pct": 48.4375,
@@ -7212,7 +7367,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -7261,13 +7416,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -637.087,
           "strength": "Geçmiş yetersiz",
           "magnitude_percentile": null,
           "reference_count": 1,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 1,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -1.6645,
           "directional_sessions": 251,
           "positive_sessions_pct": 48.6056,
@@ -7372,7 +7530,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -7411,8 +7569,8 @@
           "paired_one_sided_p_unadjusted": 0.0625,
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 47,
-          "asset_polls": 47,
+          "asset_valid": 48,
+          "asset_polls": 48,
           "coverage": 1.0
         },
         "tier1_key": "ETH",
@@ -7507,12 +7665,15 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "strength": "Olağan çıkış",
           "magnitude_percentile": 50.0,
           "reference_count": 52,
+          "robust_z_signed": -0.33844,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "flow_aum_pct": -1.5611754370450728,
           "aum_asof": "2026-11-25",
           "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -7555,8 +7716,8 @@
           "paired_one_sided_p_unadjusted": 0.019287,
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 47,
-          "asset_polls": 47,
+          "asset_valid": 48,
+          "asset_polls": 48,
           "coverage": 1.0
         },
         "tier1_key": "ETH",
@@ -7602,7 +7763,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -7651,13 +7812,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -259.132,
           "strength": "Güçlü çıkış",
           "magnitude_percentile": 78.8,
           "reference_count": 52,
+          "robust_z_signed": -1.205959,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -100.0,
           "directional_sessions": 4,
           "positive_sessions_pct": 0.0,
@@ -7713,7 +7877,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -7762,13 +7926,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1351.304,
           "strength": "Güçlü çıkış",
           "magnitude_percentile": 89.3,
           "reference_count": 28,
+          "robust_z_signed": -2.459923,
+          "robust_z_reference_count": 28,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -95.6825,
           "directional_sessions": 22,
           "positive_sessions_pct": 4.5455,
@@ -7824,7 +7991,7 @@
             "name": "Robust z-score",
             "family": "normalization",
             "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -7873,13 +8040,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1722.947,
           "strength": "Güçlü çıkış",
           "magnitude_percentile": 75.0,
           "reference_count": 8,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 8,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -43.4123,
           "directional_sessions": 64,
           "positive_sessions_pct": 25.0,
@@ -7984,13 +8154,16 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T03:52:49.299919+00:00",
+      "as_of": "2026-11-29T18:46:38.914498+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -2178.999,
           "strength": "Geçmiş yetersiz",
           "magnitude_percentile": null,
           "reference_count": 1,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 1,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
           "directional_pressure_pct": -18.1908,
           "directional_sessions": 251,
           "positive_sessions_pct": 39.0438,
@@ -8087,24 +8260,16 @@
       "name": "Akış yüzdeliği",
       "family": "flow",
       "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-      "observations": 72,
-      "coverage": 1.0,
-      "mean_excess_bps": -0.5933,
-      "status": "ELENEN · maliyet sonrası avantaj yok",
+      "observations": 0,
+      "coverage": 0.0,
+      "archived_or_overlapping_records": 72,
+      "mean_excess_bps": null,
+      "status": "PENDING · ileri örnek yetersiz",
       "selected": false,
       "validation": {
-        "status": "MEASURED",
-        "observations": 72,
-        "mean_excess_bps": -0.5933250080991808,
-        "ci95_low": -0.0001224419468741987,
-        "ci95_high": -1.388888888888889e-05,
-        "win_rate": 0.0,
-        "sharpe_proxy": -2.044864508798867,
-        "max_drawdown": -0.004265129052687389,
-        "sign_test_p_bonferroni": 1,
-        "regime_count": 0,
-        "pbo_proxy": null,
-        "dsr_proxy": null
+        "status": "PENDING",
+        "reason": "maliyet sonrası ileri sonuç yok",
+        "observations": 0
       }
     },
     {
@@ -8112,24 +8277,16 @@
       "name": "Yön baskısı",
       "family": "flow",
       "description": "Net akışı mutlak akış toplamına oranlar.",
-      "observations": 72,
-      "coverage": 1.0,
-      "mean_excess_bps": 0.0,
-      "status": "ELENEN · maliyet sonrası avantaj yok",
+      "observations": 0,
+      "coverage": 0.0,
+      "archived_or_overlapping_records": 72,
+      "mean_excess_bps": null,
+      "status": "PENDING · ileri örnek yetersiz",
       "selected": false,
       "validation": {
-        "status": "MEASURED",
-        "observations": 72,
-        "mean_excess_bps": 0.0,
-        "ci95_low": 0.0,
-        "ci95_high": 0.0,
-        "win_rate": 0.0,
-        "sharpe_proxy": null,
-        "max_drawdown": 0.0,
-        "sign_test_p_bonferroni": 1,
-        "regime_count": 0,
-        "pbo_proxy": null,
-        "dsr_proxy": null
+        "status": "PENDING",
+        "reason": "maliyet sonrası ileri sonuç yok",
+        "observations": 0
       }
     },
     {
@@ -8137,24 +8294,16 @@
       "name": "Akış + yön baskısı",
       "family": "flow",
       "description": "Yüzdeliği yön baskısıyla birleştirir.",
-      "observations": 72,
-      "coverage": 1.0,
-      "mean_excess_bps": 0.0,
-      "status": "ELENEN · maliyet sonrası avantaj yok",
+      "observations": 0,
+      "coverage": 0.0,
+      "archived_or_overlapping_records": 72,
+      "mean_excess_bps": null,
+      "status": "PENDING · ileri örnek yetersiz",
       "selected": false,
       "validation": {
-        "status": "MEASURED",
-        "observations": 72,
-        "mean_excess_bps": 0.0,
-        "ci95_low": 0.0,
-        "ci95_high": 0.0,
-        "win_rate": 0.0,
-        "sharpe_proxy": null,
-        "max_drawdown": 0.0,
-        "sign_test_p_bonferroni": 1,
-        "regime_count": 0,
-        "pbo_proxy": null,
-        "dsr_proxy": null
+        "status": "PENDING",
+        "reason": "maliyet sonrası ileri sonuç yok",
+        "observations": 0
       }
     },
     {
@@ -8164,6 +8313,7 @@
       "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
       "observations": 0,
       "coverage": 0.0,
+      "archived_or_overlapping_records": 0,
       "mean_excess_bps": null,
       "status": "PENDING · ileri örnek yetersiz",
       "selected": false,
@@ -8178,24 +8328,16 @@
       "name": "Tier-1 teyit kapısı",
       "family": "timing",
       "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-      "observations": 72,
-      "coverage": 1.0,
-      "mean_excess_bps": 0.0,
-      "status": "ELENEN · maliyet sonrası avantaj yok",
+      "observations": 0,
+      "coverage": 0.0,
+      "archived_or_overlapping_records": 72,
+      "mean_excess_bps": null,
+      "status": "PENDING · ileri örnek yetersiz",
       "selected": false,
       "validation": {
-        "status": "MEASURED",
-        "observations": 72,
-        "mean_excess_bps": 0.0,
-        "ci95_low": 0.0,
-        "ci95_high": 0.0,
-        "win_rate": 0.0,
-        "sharpe_proxy": null,
-        "max_drawdown": 0.0,
-        "sign_test_p_bonferroni": 1,
-        "regime_count": 0,
-        "pbo_proxy": null,
-        "dsr_proxy": null
+        "status": "PENDING",
+        "reason": "maliyet sonrası ileri sonuç yok",
+        "observations": 0
       }
     },
     {
@@ -8203,24 +8345,16 @@
       "name": "Akış + Tier-1",
       "family": "combined",
       "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-      "observations": 72,
-      "coverage": 1.0,
-      "mean_excess_bps": 0.0,
-      "status": "ELENEN · maliyet sonrası avantaj yok",
+      "observations": 0,
+      "coverage": 0.0,
+      "archived_or_overlapping_records": 72,
+      "mean_excess_bps": null,
+      "status": "PENDING · ileri örnek yetersiz",
       "selected": false,
       "validation": {
-        "status": "MEASURED",
-        "observations": 72,
-        "mean_excess_bps": 0.0,
-        "ci95_low": 0.0,
-        "ci95_high": 0.0,
-        "win_rate": 0.0,
-        "sharpe_proxy": null,
-        "max_drawdown": 0.0,
-        "sign_test_p_bonferroni": 1,
-        "regime_count": 0,
-        "pbo_proxy": null,
-        "dsr_proxy": null
+        "status": "PENDING",
+        "reason": "maliyet sonrası ileri sonuç yok",
+        "observations": 0
       }
     }
   ],
@@ -8229,7 +8363,7 @@
       "status": "PASS",
       "issues": [],
       "tier1_unavailable_assets": [],
-      "checked_at": "2026-11-29T13:30:54.203005+00:00"
+      "checked_at": "2026-11-29T22:44:03.863022+00:00"
     },
     "corroboration": {
       "status": "PARTIAL",
@@ -8238,7 +8372,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-11-29T13:30:54.203025+00:00",
+      "checked_at": "2026-11-29T22:44:03.863039+00:00",
       "sources": {
         "radar_primary": {
           "role": "primary_flow",
@@ -8573,24 +8707,16 @@
           "name": "Akış yüzdeliği",
           "family": "flow",
           "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-          "observations": 72,
-          "coverage": 1.0,
-          "mean_excess_bps": -0.5933,
-          "status": "ELENEN · maliyet sonrası avantaj yok",
+          "observations": 0,
+          "coverage": 0.0,
+          "archived_or_overlapping_records": 72,
+          "mean_excess_bps": null,
+          "status": "PENDING · ileri örnek yetersiz",
           "selected": false,
           "validation": {
-            "status": "MEASURED",
-            "observations": 72,
-            "mean_excess_bps": -0.5933250080991808,
-            "ci95_low": -0.0001224419468741987,
-            "ci95_high": -1.388888888888889e-05,
-            "win_rate": 0.0,
-            "sharpe_proxy": -2.044864508798867,
-            "max_drawdown": -0.004265129052687389,
-            "sign_test_p_bonferroni": 1,
-            "regime_count": 0,
-            "pbo_proxy": null,
-            "dsr_proxy": null
+            "status": "PENDING",
+            "reason": "maliyet sonrası ileri sonuç yok",
+            "observations": 0
           }
         },
         {
@@ -8598,24 +8724,16 @@
           "name": "Yön baskısı",
           "family": "flow",
           "description": "Net akışı mutlak akış toplamına oranlar.",
-          "observations": 72,
-          "coverage": 1.0,
-          "mean_excess_bps": 0.0,
-          "status": "ELENEN · maliyet sonrası avantaj yok",
+          "observations": 0,
+          "coverage": 0.0,
+          "archived_or_overlapping_records": 72,
+          "mean_excess_bps": null,
+          "status": "PENDING · ileri örnek yetersiz",
           "selected": false,
           "validation": {
-            "status": "MEASURED",
-            "observations": 72,
-            "mean_excess_bps": 0.0,
-            "ci95_low": 0.0,
-            "ci95_high": 0.0,
-            "win_rate": 0.0,
-            "sharpe_proxy": null,
-            "max_drawdown": 0.0,
-            "sign_test_p_bonferroni": 1,
-            "regime_count": 0,
-            "pbo_proxy": null,
-            "dsr_proxy": null
+            "status": "PENDING",
+            "reason": "maliyet sonrası ileri sonuç yok",
+            "observations": 0
           }
         },
         {
@@ -8623,24 +8741,16 @@
           "name": "Akış + yön baskısı",
           "family": "flow",
           "description": "Yüzdeliği yön baskısıyla birleştirir.",
-          "observations": 72,
-          "coverage": 1.0,
-          "mean_excess_bps": 0.0,
-          "status": "ELENEN · maliyet sonrası avantaj yok",
+          "observations": 0,
+          "coverage": 0.0,
+          "archived_or_overlapping_records": 72,
+          "mean_excess_bps": null,
+          "status": "PENDING · ileri örnek yetersiz",
           "selected": false,
           "validation": {
-            "status": "MEASURED",
-            "observations": 72,
-            "mean_excess_bps": 0.0,
-            "ci95_low": 0.0,
-            "ci95_high": 0.0,
-            "win_rate": 0.0,
-            "sharpe_proxy": null,
-            "max_drawdown": 0.0,
-            "sign_test_p_bonferroni": 1,
-            "regime_count": 0,
-            "pbo_proxy": null,
-            "dsr_proxy": null
+            "status": "PENDING",
+            "reason": "maliyet sonrası ileri sonuç yok",
+            "observations": 0
           }
         },
         {
@@ -8650,6 +8760,7 @@
           "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
           "observations": 0,
           "coverage": 0.0,
+          "archived_or_overlapping_records": 0,
           "mean_excess_bps": null,
           "status": "PENDING · ileri örnek yetersiz",
           "selected": false,
@@ -8664,24 +8775,16 @@
           "name": "Tier-1 teyit kapısı",
           "family": "timing",
           "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-          "observations": 72,
-          "coverage": 1.0,
-          "mean_excess_bps": 0.0,
-          "status": "ELENEN · maliyet sonrası avantaj yok",
+          "observations": 0,
+          "coverage": 0.0,
+          "archived_or_overlapping_records": 72,
+          "mean_excess_bps": null,
+          "status": "PENDING · ileri örnek yetersiz",
           "selected": false,
           "validation": {
-            "status": "MEASURED",
-            "observations": 72,
-            "mean_excess_bps": 0.0,
-            "ci95_low": 0.0,
-            "ci95_high": 0.0,
-            "win_rate": 0.0,
-            "sharpe_proxy": null,
-            "max_drawdown": 0.0,
-            "sign_test_p_bonferroni": 1,
-            "regime_count": 0,
-            "pbo_proxy": null,
-            "dsr_proxy": null
+            "status": "PENDING",
+            "reason": "maliyet sonrası ileri sonuç yok",
+            "observations": 0
           }
         },
         {
@@ -8689,24 +8792,16 @@
           "name": "Akış + Tier-1",
           "family": "combined",
           "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-          "observations": 72,
-          "coverage": 1.0,
-          "mean_excess_bps": 0.0,
-          "status": "ELENEN · maliyet sonrası avantaj yok",
+          "observations": 0,
+          "coverage": 0.0,
+          "archived_or_overlapping_records": 72,
+          "mean_excess_bps": null,
+          "status": "PENDING · ileri örnek yetersiz",
           "selected": false,
           "validation": {
-            "status": "MEASURED",
-            "observations": 72,
-            "mean_excess_bps": 0.0,
-            "ci95_low": 0.0,
-            "ci95_high": 0.0,
-            "win_rate": 0.0,
-            "sharpe_proxy": null,
-            "max_drawdown": 0.0,
-            "sign_test_p_bonferroni": 1,
-            "regime_count": 0,
-            "pbo_proxy": null,
-            "dsr_proxy": null
+            "status": "PENDING",
+            "reason": "maliyet sonrası ileri sonuç yok",
+            "observations": 0
           }
         }
       ],
@@ -8714,7 +8809,7 @@
         {
           "asset": "SPY",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -8754,8 +8849,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 47,
-              "coverage": 0.14893617021276595
+              "asset_polls": 48,
+              "coverage": 0.14583333333333334
             },
             "tier1_key": "SPX",
             "methods": [
@@ -8837,12 +8932,15 @@
         {
           "asset": "SPY",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Olağan çıkış",
               "magnitude_percentile": 73.1,
               "reference_count": 52,
+              "robust_z_signed": -0.983158,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": -0.625418819264727,
               "aum_asof": "2026-11-24",
               "net_usd_m": -4814.040718,
@@ -8885,8 +8983,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 47,
-              "coverage": 0.14893617021276595
+              "asset_polls": 48,
+              "coverage": 0.14583333333333334
             },
             "tier1_key": "SPX",
             "methods": [
@@ -8931,7 +9029,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -8968,13 +9066,16 @@
         {
           "asset": "SPY",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -6263.095,
               "strength": "Olağan çıkış",
               "magnitude_percentile": 59.6,
               "reference_count": 52,
+              "robust_z_signed": -0.819334,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -21.0542,
               "directional_sessions": 5,
               "positive_sessions_pct": 40.0,
@@ -9029,7 +9130,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -9066,13 +9167,16 @@
         {
           "asset": "SPY",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 490.321,
               "strength": "Yatay",
               "magnitude_percentile": 5.6,
               "reference_count": 18,
+              "robust_z_signed": -0.154642,
+              "robust_z_reference_count": 18,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 0.5541,
               "directional_sessions": 23,
               "positive_sessions_pct": 52.1739,
@@ -9127,7 +9231,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -9164,13 +9268,16 @@
         {
           "asset": "SPY",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 7635.144,
               "strength": "Zayıf giriş",
               "magnitude_percentile": 20.0,
               "reference_count": 5,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 5,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 3.5253,
               "directional_sessions": 65,
               "positive_sessions_pct": 47.6923,
@@ -9262,13 +9369,16 @@
         {
           "asset": "SPY",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 28072.63,
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 3.5471,
               "directional_sessions": 251,
               "positive_sessions_pct": 50.996,
@@ -9360,7 +9470,7 @@
         {
           "asset": "QQQ",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -9400,8 +9510,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 47,
-              "coverage": 0.14893617021276595
+              "asset_polls": 48,
+              "coverage": 0.14583333333333334
             },
             "tier1_key": "NQ",
             "methods": [
@@ -9483,12 +9593,15 @@
         {
           "asset": "QQQ",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Güçlü giriş",
               "magnitude_percentile": 80.0,
               "reference_count": 15,
+              "robust_z_signed": 0.989777,
+              "robust_z_reference_count": 15,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": 0.6542996837707478,
               "aum_asof": "2026-11-24",
               "net_usd_m": 2902.657116,
@@ -9531,8 +9644,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 47,
-              "coverage": 0.14893617021276595
+              "asset_polls": 48,
+              "coverage": 0.14583333333333334
             },
             "tier1_key": "NQ",
             "methods": [
@@ -9577,7 +9690,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -9614,13 +9727,16 @@
         {
           "asset": "QQQ",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 3061.257,
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 2,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 2,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 37.931,
               "directional_sessions": 5,
               "positive_sessions_pct": 60.0,
@@ -9712,13 +9828,16 @@
         {
           "asset": "QQQ",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
               "strength": "Veri eksik",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "tier1": {},
@@ -9802,13 +9921,16 @@
         {
           "asset": "QQQ",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
               "strength": "Veri eksik",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "tier1": {},
@@ -9892,13 +10014,16 @@
         {
           "asset": "QQQ",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
               "strength": "Veri eksik",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "tier1": {},
@@ -9982,7 +10107,7 @@
         {
           "asset": "DIA",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -10066,12 +10191,15 @@
         {
           "asset": "DIA",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Zayıf çıkış",
               "magnitude_percentile": 21.2,
               "reference_count": 52,
+              "robust_z_signed": -0.20549,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": -0.16979298745836427,
               "aum_asof": "2026-11-24",
               "net_usd_m": -74.94963,
@@ -10121,7 +10249,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -10158,13 +10286,16 @@
         {
           "asset": "DIA",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 284.093,
               "strength": "Zayıf giriş",
               "magnitude_percentile": 25.0,
               "reference_count": 52,
+              "robust_z_signed": 0.435019,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 34.6579,
               "directional_sessions": 5,
               "positive_sessions_pct": 20.0,
@@ -10219,7 +10350,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -10256,13 +10387,16 @@
         {
           "asset": "DIA",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 209.909,
               "strength": "Yatay",
               "magnitude_percentile": 11.1,
               "reference_count": 18,
+              "robust_z_signed": 0.342047,
+              "robust_z_reference_count": 18,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 3.113,
               "directional_sessions": 23,
               "positive_sessions_pct": 39.1304,
@@ -10317,7 +10451,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -10354,13 +10488,16 @@
         {
           "asset": "DIA",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 1727.978,
               "strength": "Olağanüstü giriş",
               "magnitude_percentile": 100.0,
               "reference_count": 5,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 5,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 8.839,
               "directional_sessions": 65,
               "positive_sessions_pct": 44.6154,
@@ -10452,13 +10589,16 @@
         {
           "asset": "DIA",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 93.48,
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 0.0997,
               "directional_sessions": 251,
               "positive_sessions_pct": 42.2311,
@@ -10550,7 +10690,7 @@
         {
           "asset": "IWM",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -10634,12 +10774,15 @@
         {
           "asset": "IWM",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Zayıf çıkış",
               "magnitude_percentile": 34.6,
               "reference_count": 52,
+              "robust_z_signed": -0.737522,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": -0.4733715157867488,
               "aum_asof": "2026-11-25",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -10690,7 +10833,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -10727,13 +10870,16 @@
         {
           "asset": "IWM",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -154.954,
               "strength": "Yatay",
               "magnitude_percentile": 3.8,
               "reference_count": 52,
+              "robust_z_signed": -0.001835,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -4.8285,
               "directional_sessions": 4,
               "positive_sessions_pct": 25.0,
@@ -10789,7 +10935,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -10826,13 +10972,16 @@
         {
           "asset": "IWM",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 2267.282,
               "strength": "Olağan giriş",
               "magnitude_percentile": 73.1,
               "reference_count": 52,
+              "robust_z_signed": 1.234523,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 21.4407,
               "directional_sessions": 22,
               "positive_sessions_pct": 54.5455,
@@ -10888,7 +11037,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -10925,13 +11074,16 @@
         {
           "asset": "IWM",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 978.085,
               "strength": "Zayıf giriş",
               "magnitude_percentile": 28.8,
               "reference_count": 52,
+              "robust_z_signed": 0.666823,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 2.4836,
               "directional_sessions": 64,
               "positive_sessions_pct": 51.5625,
@@ -10987,7 +11139,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -11024,13 +11176,16 @@
         {
           "asset": "IWM",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -3072.597,
               "strength": "Olağan çıkış",
               "magnitude_percentile": 70.8,
               "reference_count": 24,
+              "robust_z_signed": -3.290911,
+              "robust_z_reference_count": 24,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -2.0549,
               "directional_sessions": 251,
               "positive_sessions_pct": 46.6135,
@@ -11086,7 +11241,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -11123,7 +11278,7 @@
         {
           "asset": "SGOV",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -11207,12 +11362,15 @@
         {
           "asset": "SGOV",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Olağanüstü giriş",
               "magnitude_percentile": 94.2,
               "reference_count": 52,
+              "robust_z_signed": 3.270652,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": 0.7760969918538903,
               "aum_asof": "2026-11-25",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -11263,7 +11421,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "LONG_CANDIDATE",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -11300,13 +11458,16 @@
         {
           "asset": "SGOV",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 2079.04,
               "strength": "Olağanüstü giriş",
               "magnitude_percentile": 92.3,
               "reference_count": 52,
+              "robust_z_signed": 1.178656,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 82.439,
               "directional_sessions": 4,
               "positive_sessions_pct": 75.0,
@@ -11362,7 +11523,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -11399,13 +11560,16 @@
         {
           "asset": "SGOV",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 4618.437,
               "strength": "Güçlü giriş",
               "magnitude_percentile": 88.5,
               "reference_count": 52,
+              "robust_z_signed": 1.810707,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 49.6535,
               "directional_sessions": 22,
               "positive_sessions_pct": 72.7273,
@@ -11461,7 +11625,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -11498,13 +11662,16 @@
         {
           "asset": "SGOV",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 15961.42,
               "strength": "Olağanüstü giriş",
               "magnitude_percentile": 96.0,
               "reference_count": 25,
+              "robust_z_signed": 4.051085,
+              "robust_z_reference_count": 25,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 68.1914,
               "directional_sessions": 64,
               "positive_sessions_pct": 82.8125,
@@ -11560,7 +11727,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "LONG_CANDIDATE",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -11597,13 +11764,16 @@
         {
           "asset": "SGOV",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 56979.948,
               "strength": "Olağanüstü giriş",
               "magnitude_percentile": 100.0,
               "reference_count": 5,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 5,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 66.786,
               "directional_sessions": 251,
               "positive_sessions_pct": 84.4622,
@@ -11696,7 +11866,7 @@
         {
           "asset": "SHY",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -11780,12 +11950,15 @@
         {
           "asset": "SHY",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Olağanüstü giriş",
               "magnitude_percentile": 98.1,
               "reference_count": 52,
+              "robust_z_signed": 2.818855,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": 0.9725793851012633,
               "aum_asof": "2026-11-25",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -11836,7 +12009,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "LONG_CANDIDATE",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -11873,13 +12046,16 @@
         {
           "asset": "SHY",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 383.357,
               "strength": "Güçlü giriş",
               "magnitude_percentile": 82.7,
               "reference_count": 52,
+              "robust_z_signed": 2.088785,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 92.1584,
               "directional_sessions": 4,
               "positive_sessions_pct": 75.0,
@@ -11935,7 +12111,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "LONG_CANDIDATE",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -11972,13 +12148,16 @@
         {
           "asset": "SHY",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -354.307,
               "strength": "Olağan çıkış",
               "magnitude_percentile": 40.4,
               "reference_count": 52,
+              "robust_z_signed": -0.425341,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -12.8137,
               "directional_sessions": 22,
               "positive_sessions_pct": 63.6364,
@@ -12034,7 +12213,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12071,13 +12250,16 @@
         {
           "asset": "SHY",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 1435.372,
               "strength": "Olağan giriş",
               "magnitude_percentile": 65.4,
               "reference_count": 52,
+              "robust_z_signed": 0.79143,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 23.7166,
               "directional_sessions": 64,
               "positive_sessions_pct": 60.9375,
@@ -12133,7 +12315,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12170,13 +12352,16 @@
         {
           "asset": "SHY",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 3742.837,
               "strength": "Güçlü giriş",
               "magnitude_percentile": 87.0,
               "reference_count": 23,
+              "robust_z_signed": 2.321599,
+              "robust_z_reference_count": 23,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 20.4705,
               "directional_sessions": 251,
               "positive_sessions_pct": 44.6215,
@@ -12232,7 +12417,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "LONG_CANDIDATE",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12269,7 +12454,7 @@
         {
           "asset": "GLD",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -12309,8 +12494,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 23,
-              "asset_polls": 47,
-              "coverage": 0.48936170212765956
+              "asset_polls": 48,
+              "coverage": 0.4791666666666667
             },
             "tier1_key": "XAU",
             "methods": [
@@ -12392,12 +12577,15 @@
         {
           "asset": "GLD",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Yatay",
               "magnitude_percentile": 13.5,
               "reference_count": 52,
+              "robust_z_signed": 0.190787,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": 0.05308603512554676,
               "aum_asof": "2026-11-24",
               "net_usd_m": 63.5156364259491,
@@ -12440,8 +12628,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 23,
-              "asset_polls": 47,
-              "coverage": 0.48936170212765956
+              "asset_polls": 48,
+              "coverage": 0.4791666666666667
             },
             "tier1_key": "XAU",
             "methods": [
@@ -12486,7 +12674,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12523,13 +12711,16 @@
         {
           "asset": "GLD",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1909.838,
               "strength": "Olağanüstü çıkış",
               "magnitude_percentile": 90.4,
               "reference_count": 52,
+              "robust_z_signed": -2.058939,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -93.7634,
               "directional_sessions": 5,
               "positive_sessions_pct": 20.0,
@@ -12585,7 +12776,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12622,13 +12813,16 @@
         {
           "asset": "GLD",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1524.124,
               "strength": "Olağan çıkış",
               "magnitude_percentile": 61.5,
               "reference_count": 52,
+              "robust_z_signed": -0.951251,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -26.6617,
               "directional_sessions": 23,
               "positive_sessions_pct": 47.8261,
@@ -12684,7 +12878,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12721,13 +12915,16 @@
         {
           "asset": "GLD",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -2275.983,
               "strength": "Olağan çıkış",
               "magnitude_percentile": 51.9,
               "reference_count": 52,
+              "robust_z_signed": -0.795014,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -11.8736,
               "directional_sessions": 65,
               "positive_sessions_pct": 46.1538,
@@ -12783,7 +12980,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12820,13 +13017,16 @@
         {
           "asset": "GLD",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -872.903,
               "strength": "Yatay",
               "magnitude_percentile": 5.6,
               "reference_count": 18,
+              "robust_z_signed": -0.274245,
+              "robust_z_reference_count": 18,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -1.0339,
               "directional_sessions": 251,
               "positive_sessions_pct": 47.4104,
@@ -12882,7 +13082,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12919,7 +13119,7 @@
         {
           "asset": "SLV",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -12959,8 +13159,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 23,
-              "asset_polls": 47,
-              "coverage": 0.48936170212765956
+              "asset_polls": 48,
+              "coverage": 0.4791666666666667
             },
             "tier1_key": "XAG",
             "methods": [
@@ -13042,12 +13242,15 @@
         {
           "asset": "SLV",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Zayıf giriş",
               "magnitude_percentile": 38.5,
               "reference_count": 52,
+              "robust_z_signed": 0.510548,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": 0.12036493390536689,
               "aum_asof": "2026-11-25",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -13091,8 +13294,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 23,
-              "asset_polls": 47,
-              "coverage": 0.48936170212765956
+              "asset_polls": 48,
+              "coverage": 0.4791666666666667
             },
             "tier1_key": "XAG",
             "methods": [
@@ -13137,7 +13340,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -13174,13 +13377,16 @@
         {
           "asset": "SLV",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 43.285,
               "strength": "Zayıf giriş",
               "magnitude_percentile": 19.2,
               "reference_count": 52,
+              "robust_z_signed": 0.182433,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 19.0765,
               "directional_sessions": 4,
               "positive_sessions_pct": 50.0,
@@ -13236,7 +13442,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -13273,13 +13479,16 @@
         {
           "asset": "SLV",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 264.111,
               "strength": "Olağan giriş",
               "magnitude_percentile": 57.7,
               "reference_count": 52,
+              "robust_z_signed": 0.689898,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 23.3854,
               "directional_sessions": 22,
               "positive_sessions_pct": 36.3636,
@@ -13335,7 +13544,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -13372,13 +13581,16 @@
         {
           "asset": "SLV",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 585.76,
               "strength": "Olağan giriş",
               "magnitude_percentile": 74.5,
               "reference_count": 51,
+              "robust_z_signed": 1.645583,
+              "robust_z_reference_count": 51,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": 19.6021,
               "directional_sessions": 64,
               "positive_sessions_pct": 32.8125,
@@ -13434,7 +13646,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -13471,13 +13683,16 @@
         {
           "asset": "SLV",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1055.923,
               "strength": "Olağan çıkış",
               "magnitude_percentile": 66.7,
               "reference_count": 12,
+              "robust_z_signed": -1.207607,
+              "robust_z_reference_count": 12,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -3.5004,
               "directional_sessions": 251,
               "positive_sessions_pct": 31.4741,
@@ -13533,7 +13748,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -13570,7 +13785,7 @@
         {
           "asset": "CPER",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -13654,7 +13869,7 @@
         {
           "asset": "CPER",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -13738,7 +13953,7 @@
         {
           "asset": "CPER",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -13822,7 +14037,7 @@
         {
           "asset": "CPER",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -13906,7 +14121,7 @@
         {
           "asset": "CPER",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -13990,7 +14205,7 @@
         {
           "asset": "CPER",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -14074,7 +14289,7 @@
         {
           "asset": "USO",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -14158,12 +14373,15 @@
         {
           "asset": "USO",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 4,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 4,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": 3.643289678716378,
               "aum_asof": "2026-11-24",
               "net_usd_m": 68.225,
@@ -14250,13 +14468,16 @@
         {
           "asset": "USO",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -392.147,
               "strength": "Veri eksik",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -52.7515,
               "directional_sessions": 5,
               "positive_sessions_pct": 60.0,
@@ -14348,13 +14569,16 @@
         {
           "asset": "USO",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
               "strength": "Veri eksik",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "tier1": {},
@@ -14438,13 +14662,16 @@
         {
           "asset": "USO",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
               "strength": "Veri eksik",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "tier1": {},
@@ -14528,13 +14755,16 @@
         {
           "asset": "USO",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
               "strength": "Veri eksik",
               "magnitude_percentile": null,
               "reference_count": 0,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 0,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "tier1": {},
@@ -14618,7 +14848,7 @@
         {
           "asset": "IBIT",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -14657,8 +14887,8 @@
               "paired_one_sided_p_unadjusted": 0.0625,
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 47,
-              "asset_polls": 47,
+              "asset_valid": 48,
+              "asset_polls": 48,
               "coverage": 1.0
             },
             "tier1_key": "BTC",
@@ -14741,12 +14971,15 @@
         {
           "asset": "IBIT",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Güçlü çıkış",
               "magnitude_percentile": 84.6,
               "reference_count": 52,
+              "robust_z_signed": -1.530613,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": -0.7311960752331222,
               "aum_asof": "2026-11-25",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -14789,8 +15022,8 @@
               "paired_one_sided_p_unadjusted": 0.019287,
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 47,
-              "asset_polls": 47,
+              "asset_valid": 48,
+              "asset_polls": 48,
               "coverage": 1.0
             },
             "tier1_key": "BTC",
@@ -14836,7 +15069,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -14873,13 +15106,16 @@
         {
           "asset": "IBIT",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1571.387,
               "strength": "Olağanüstü çıkış",
               "magnitude_percentile": 100.0,
               "reference_count": 52,
+              "robust_z_signed": -2.434508,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -100.0,
               "directional_sessions": 4,
               "positive_sessions_pct": 0.0,
@@ -14935,7 +15171,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -14972,13 +15208,16 @@
         {
           "asset": "IBIT",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -4373.699,
               "strength": "Güçlü çıkış",
               "magnitude_percentile": 81.8,
               "reference_count": 33,
+              "robust_z_signed": -3.263303,
+              "robust_z_reference_count": 33,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -85.3588,
               "directional_sessions": 22,
               "positive_sessions_pct": 18.1818,
@@ -15034,7 +15273,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -15071,13 +15310,16 @@
         {
           "asset": "IBIT",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1267.907,
               "strength": "Yatay",
               "magnitude_percentile": 10.0,
               "reference_count": 10,
+              "robust_z_signed": -1.377807,
+              "robust_z_reference_count": 10,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -11.4204,
               "directional_sessions": 64,
               "positive_sessions_pct": 48.4375,
@@ -15133,7 +15375,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -15170,13 +15412,16 @@
         {
           "asset": "IBIT",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -637.087,
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 1,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 1,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -1.6645,
               "directional_sessions": 251,
               "positive_sessions_pct": 48.6056,
@@ -15269,7 +15514,7 @@
         {
           "asset": "ETHA",
           "horizon": "4S",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -15308,8 +15553,8 @@
               "paired_one_sided_p_unadjusted": 0.0625,
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 47,
-              "asset_polls": 47,
+              "asset_valid": 48,
+              "asset_polls": 48,
               "coverage": 1.0
             },
             "tier1_key": "ETH",
@@ -15392,12 +15637,15 @@
         {
           "asset": "ETHA",
           "horizon": "1G",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "strength": "Olağan çıkış",
               "magnitude_percentile": 50.0,
               "reference_count": 52,
+              "robust_z_signed": -0.33844,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "flow_aum_pct": -1.5611754370450728,
               "aum_asof": "2026-11-25",
               "aum_basis": "official shares outstanding times NAV; estimated net assets",
@@ -15440,8 +15688,8 @@
               "paired_one_sided_p_unadjusted": 0.019287,
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 47,
-              "asset_polls": 47,
+              "asset_valid": 48,
+              "asset_polls": 48,
               "coverage": 1.0
             },
             "tier1_key": "ETH",
@@ -15487,7 +15735,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -15524,13 +15772,16 @@
         {
           "asset": "ETHA",
           "horizon": "1H",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -259.132,
               "strength": "Güçlü çıkış",
               "magnitude_percentile": 78.8,
               "reference_count": 52,
+              "robust_z_signed": -1.205959,
+              "robust_z_reference_count": 52,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -100.0,
               "directional_sessions": 4,
               "positive_sessions_pct": 0.0,
@@ -15586,7 +15837,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -15623,13 +15874,16 @@
         {
           "asset": "ETHA",
           "horizon": "1A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1351.304,
               "strength": "Güçlü çıkış",
               "magnitude_percentile": 89.3,
               "reference_count": 28,
+              "robust_z_signed": -2.459923,
+              "robust_z_reference_count": 28,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -95.6825,
               "directional_sessions": 22,
               "positive_sessions_pct": 4.5455,
@@ -15685,7 +15939,7 @@
                 "name": "Robust z-score",
                 "family": "normalization",
                 "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-                "signal": "REQUIRES_HISTORY",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -15722,13 +15976,16 @@
         {
           "asset": "ETHA",
           "horizon": "3A",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1722.947,
               "strength": "Güçlü çıkış",
               "magnitude_percentile": 75.0,
               "reference_count": 8,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 8,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -43.4123,
               "directional_sessions": 64,
               "positive_sessions_pct": 25.0,
@@ -15821,13 +16078,16 @@
         {
           "asset": "ETHA",
           "horizon": "1Y",
-          "as_of": "2026-11-29T03:52:49.299919+00:00",
+          "as_of": "2026-11-29T18:46:38.914498+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -2178.999,
               "strength": "Geçmiş yetersiz",
               "magnitude_percentile": null,
               "reference_count": 1,
+              "robust_z_signed": null,
+              "robust_z_reference_count": 1,
+              "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
               "directional_pressure_pct": -18.1908,
               "directional_sessions": 251,
               "positive_sessions_pct": 39.0438,
