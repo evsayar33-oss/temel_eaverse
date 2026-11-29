@@ -39,3 +39,14 @@ def test_long_horizon_uses_radar_observation():
     assert cell.flow_usd_m == 10
     assert cell.reference_count == 52
 
+
+
+def test_market_regime_only_uses_fresh_published_price():
+    from datetime import datetime, timezone
+    from engine import observed_market_regime
+    now = datetime(2026, 11, 29, tzinfo=timezone.utc)
+    radar = {"seen_at": "2026-11-28T00:00:00+00:00", "assets": [
+        {"symbol": "SPY", "price_asof": "2026-11-27", "horizons": {"1A": {"total_return_pct": -5.3}}}]}
+    assert observed_market_regime(radar, now)["regime"] == "DOWN"
+    radar["assets"][0]["price_asof"] = "2026-11-01"
+    assert observed_market_regime(radar, now) is None

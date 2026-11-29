@@ -6,7 +6,7 @@ stale prices remain pending. The ledger never fabricates an outcome.
 from __future__ import annotations
 
 import json
-import time
+import math
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
@@ -17,75 +17,125 @@ from config import HORIZONS
 
 STATE_DIR = Path("state")
 COST_BPS = 10.0
+QUALIFICATION_VERSION = "FORWARD_V2_OBSERVED_OPEN"
 HOURS = {"4S": 4, "1G": 24, "1H": 24 * 7, "1A": 24 * 30, "3A": 24 * 91, "1Y": 24 * 365}
 
 
 def _epoch(value: str) -> int:
-    return int(datetime.fromisoformat(value.replace("Z", "+00:00")).timestamp())
+    parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+    if parsed.tzinfo is None:
+        raise ValueError("timestamp must include timezone")
+    return int(parsed.timestamp())
 
 
 def _prices(symbol: str, start: int, end: int, interval: str) -> list[tuple[int, float]]:
-    url = f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}"
-    response = requests.get(url, params={"period1": start, "period2": end, "interval": interval, "events": "div,splits"}, timeout=20,
-                            headers={"User-Agent": "temel-eaverse/0.1"})
-    response.raise_for_status()
-    result = response.json().get("chart", {}).get("result") or []
-    if not result:
-        return []
-    timestamps = result[0].get("timestamp") or []
-    closes = ((result[0].get("indicators") or {}).get("quote") or [{}])[0].get("close") or []
-    return [(int(ts), float(close)) for ts, close in zip(timestamps, closes) if close is not None and close > 0]
+    # The chart timestamps denote bar OPENS. Never use a future close at
+    # that timestamp. Daily adjusted opens retain corporate-action handling.
+    for host in ("query1.finance.yahoo.com", "query2.finance.yahoo.com"):
+        try:
+            url = f"https://{host}/v8/finance/chart/{symbol}"
+            response = requests.get(url, params={"period1": start, "period2": end, "interval": interval,
+                                                  "events": "div,splits"}, timeout=20,
+                                    headers={"User-Agent": "temel-eaverse/0.1"})
+            response.raise_for_status()
+            chart = response.json()["chart"]
+            data = chart["result"][0]
+            if chart.get("error") or data["meta"]["symbol"] != symbol:
+                raise ValueError("wrong or unavailable price series")
+            stamps = data["timestamp"]
+            quote = data["indicators"]["quote"][0]
+            opens = quote["open"]
+            # Daily returns include splits/dividends; intraday opens are
+            # explicitly reference prices, not executable fills.
+            closes = quote["close"] if interval == "1d" else opens
+            adjusted = data["indicators"]["adjclose"][0]["adjclose"] if interval == "1d" else opens
+            rows = []
+            previous = None
+            for ts, op, cl, adj in zip(stamps, opens, closes, adjusted, strict=True):
+                ts = int(ts)
+                if previous is not None and ts <= previous:
+                    raise ValueError("unordered or duplicate price bars")
+                previous = ts
+                if not start <= ts <= end:
+                    continue
+                if any(not isinstance(v, (int, float)) or isinstance(v, bool)
+                       or not math.isfinite(v) or v <= 0 for v in (op, cl, adj)):
+                    continue
+                rows.append((ts, float(op * adj / cl)))
+            if rows:
+                return rows
+        except (requests.RequestException, KeyError, IndexError, TypeError, ValueError):
+            continue
+    return []
 
 
-def _at_or_after(rows: list[tuple[int, float]], target: int) -> tuple[int, float] | None:
-    return next((row for row in rows if row[0] >= target), None)
-
-
-def _settled(record: dict[str, Any], now: datetime) -> list[dict[str, Any]]:
+def _settled(record: dict[str, Any], now: datetime, existing=None, cache=None) -> list[dict[str, Any]]:
     results = []
+    existing = set() if existing is None else existing
+    cache = {} if cache is None else cache
+    metadata = record.get("metadata") or {}
+    try:
+        observed_at = _epoch(metadata["observed_at"])
+    except (KeyError, TypeError, ValueError):
+        # Old source timestamps alone cannot prove this combination was
+        # actually observed at that time. Preserve old ledger as archive.
+        return results
+    now_epoch = int(now.timestamp())
+    regime_info = metadata.get("market_regime") or {}
+    regime = regime_info.get("regime")
     for cell in record.get("cells", []):
         horizon = cell.get("horizon")
         if horizon not in HOURS:
             continue
         asof = cell.get("as_of")
         try:
-            start = _epoch(asof)
+            source_stamp = _epoch(asof)
         except (TypeError, ValueError):
             continue
-        end = start + HOURS[horizon] * 3600
-        if end > int(now.timestamp()):
+        if source_stamp > observed_at or observed_at > now_epoch:
+            continue
+        start = observed_at
+        duration = HOURS[horizon] * 3600
+        if start + duration > now_epoch:
+            continue
+        methods = [(m, f"{record.get('fingerprint')}:{cell['asset']}:{horizon}:{m.get('method_id')}")
+                   for m in (cell.get("evidence") or {}).get("methods", [])
+                   if m.get("method_id") and m.get("signal") == "LONG_CANDIDATE"]
+        methods = [(m, oid) for m, oid in methods if oid not in existing]
+        if not methods:
             continue
         interval = "1h" if horizon in ("4S", "1G") else "1d"
-        window_end = end + 3 * 86400
-        try:
-            asset_rows = _prices(cell["asset"], start - 86400, window_end, interval)
-            cash_rows = _prices("SGOV", start - 86400, window_end, interval)
-        except (requests.RequestException, ValueError, KeyError):
+        window_end = min(now_epoch, start + duration + 6 * 86400)
+        def get(symbol):
+            key = (symbol, start, window_end, interval)
+            if key not in cache:
+                cache[key] = dict(_prices(*key))
+            return cache[key]
+        asset_rows, cash_rows = get(cell["asset"]), get("SGOV")
+        common = sorted(t for t in asset_rows.keys() & cash_rows.keys() if start <= t <= now_epoch)
+        if not common:
             continue
-        entry = _at_or_after(asset_rows, start)
-        exit_ = _at_or_after(asset_rows, end)
-        cash_entry = _at_or_after(cash_rows, start)
-        cash_exit = _at_or_after(cash_rows, end)
-        if not all((entry, exit_, cash_entry, cash_exit)):
+        entry = common[0]
+        target = entry + duration
+        exit_ = next((t for t in common if t >= target), None)
+        if exit_ is None or entry-start > 3*86400 or exit_-target > 3*86400:
             continue
-        asset_return = exit_[1] / entry[1] - 1
-        cash_return = cash_exit[1] / cash_entry[1] - 1
-        for method in (cell.get("evidence") or {}).get("methods", []):
-            method_id = method.get("method_id")
-            signal = method.get("signal")
-            if not method_id or signal in ("REQUIRES_HISTORY", None):
-                continue
-            active = signal == "LONG_CANDIDATE"
-            gross = asset_return - cash_return if active else 0.0
-            net = gross - COST_BPS / 10000 if active else gross
+        asset_return = asset_rows[exit_] / asset_rows[entry] - 1
+        cash_return = cash_rows[exit_] / cash_rows[entry] - 1
+        gross = asset_return - cash_return
+        for method, oid in methods:
             results.append({
-                "observation_id": f"{record.get('fingerprint')}:{cell['asset']}:{horizon}:{method_id}",
-                "method_id": method_id, "asset": cell["asset"], "horizon": horizon,
-                "signal": signal, "as_of": asof, "settled_at": now.isoformat(),
-                "entry_price": entry[1], "exit_price": exit_[1], "cash_entry": cash_entry[1],
-                "cash_exit": cash_exit[1], "gross_excess_return": gross,
-                "cost_bps": COST_BPS if active else 0.0, "net_excess_return": net,
-                "coverage": 1.0, "price_source": "YAHOO_CHART_REFERENCE",
+                "observation_id": oid, "qualification_version": QUALIFICATION_VERSION,
+                "method_id": method["method_id"], "asset": cell["asset"], "horizon": horizon,
+                "signal": method["signal"], "as_of": asof, "observed_at": metadata["observed_at"],
+                "settled_at": now.isoformat(), "entry_ts": entry, "exit_ts": exit_,
+                "entry_price": asset_rows[entry], "exit_price": asset_rows[exit_],
+                "cash_entry": cash_rows[entry], "cash_exit": cash_rows[exit_],
+                "gross_excess_return": gross, "cost_bps": COST_BPS,
+                "net_excess_return": gross - COST_BPS / 10000,
+                "coverage": 1.0, "price_source": "YAHOO_CHART_MATCHED_OPEN_REFERENCE",
+                "regime": regime if regime in ("UP", "DOWN", "SIDEWAYS") else None,
+                "regime_evidence": regime_info or None,
             })
     return results
 
@@ -102,10 +152,11 @@ def settle_forward() -> int:
                 existing.add(json.loads(line).get("observation_id"))
     added = 0
     now = datetime.now(timezone.utc)
+    cache = {}
     for line in observations.read_text().splitlines():
         if not line.strip():
             continue
-        for result in _settled(json.loads(line), now):
+        for result in _settled(json.loads(line), now, existing, cache):
             if result["observation_id"] in existing:
                 continue
             with ledger.open("a") as handle:

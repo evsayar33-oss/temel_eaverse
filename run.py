@@ -2,8 +2,9 @@ from __future__ import annotations
 
 import argparse
 from pathlib import Path
+from datetime import datetime, timezone
 
-from engine import build_matrix, summary
+from engine import build_matrix, summary, observed_market_regime
 from forward import settle_forward
 from sources import load_sources
 from storage import persist
@@ -16,9 +17,12 @@ def main() -> None:
     parser.add_argument("--fixtures", type=Path)
     args = parser.parse_args()
     radar, tier = load_sources(args.fixtures)
+    observed_at = datetime.now(timezone.utc)
     cells = build_matrix(radar, tier)
     settled = settle_forward()
-    metadata = summary(cells) | {"source_as_of": max(cell.as_of for cell in cells)}
+    metadata = summary(cells) | {"source_as_of": max(cell.as_of for cell in cells),
+                                 "observed_at": observed_at.isoformat(),
+                                 "market_regime": observed_market_regime(radar, observed_at)}
     metadata["forward_results_added"] = settled
     persist(cells, metadata)
     latest = load_latest()
