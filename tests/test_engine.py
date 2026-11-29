@@ -50,3 +50,22 @@ def test_market_regime_only_uses_fresh_published_price():
     assert observed_market_regime(radar, now)["regime"] == "DOWN"
     radar["assets"][0]["price_asof"] = "2026-11-01"
     assert observed_market_regime(radar, now) is None
+
+def test_robust_z_new_forward_only_and_stale_or_rounded_blocked():
+    from datetime import datetime, timezone
+    radar,tier=fixtures()
+    source=radar["continuity"]["assets"]["SPY"]["selected"]
+    source.update(status="OBSERVED",stale=False,provider="ETFIQ_HISTORY",flow_asof="2026-11-25")
+    source["daily_observation"].update(robust_z_signed=2.5,robust_z_reference_count=20,
+                                  robust_z_basis="SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1")
+    def signal(now=None):
+        cells=build_matrix(radar,tier,observed_at=now)
+        c=next(c for c in cells if c.asset=="SPY" and c.horizon=="1G")
+        return next(x["signal"] for x in c.evidence["methods"] if x["method_id"]=="robust_z")
+    assert signal()=="LONG_CANDIDATE"
+    source["daily_flow_usd"]=-2_000_000
+    assert signal()=="WAIT"
+    source["daily_flow_usd"]=2_000_000
+    assert signal(datetime(2026,12,10,tzinfo=timezone.utc))=="REQUIRES_HISTORY"
+    source["provider"]="FARSIDE_DAILY"
+    assert signal()=="REQUIRES_HISTORY"

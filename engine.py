@@ -78,7 +78,32 @@ def _combined(radar_h: dict[str, Any], tier_h: dict[str, Any], horizon: str) -> 
     return "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor"
 
 
-def build_matrix(radar: dict[str, Any], tier: dict[str, Any]) -> list[Cell]:
+def robust_reference(selected: dict | None, rh: dict, as_of: str,
+                     observed_at: datetime | None) -> float | None:
+    """Only accept prospective, same-source observed signed MAD evidence."""
+    if not selected or selected.get("status") != "OBSERVED" or selected.get("stale") is not False:
+        return None
+    if selected.get("provider") not in {"ETFIQ_HISTORY","ETFIQ_DAILY","USCF_CREATION","ISHARES_HISTORY","SPDR_GOLD_HISTORY"}:
+        return None
+    if (selected.get("provenance") or {}).get("precision") == "PUBLISHER_ROUNDED":
+        return None
+    try:
+        seen = datetime.fromisoformat(as_of.replace("Z", "+00:00"))
+        day = date.fromisoformat(selected["flow_asof"])
+        now = observed_at or seen
+        if seen.tzinfo is None or now < seen or not 0 <= (now.date()-day).days <= 7:
+            return None
+        z, count = rh["robust_z_signed"], rh["robust_z_reference_count"]
+        if (rh.get("robust_z_basis") != "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1"
+                or type(count) is not int or count < 10
+                or not isinstance(z, (float,int)) or isinstance(z,bool) or not math.isfinite(z)):
+            return None
+        return float(z)
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+def build_matrix(radar: dict[str, Any], tier: dict[str, Any], *, observed_at: datetime | None = None) -> list[Cell]:
     as_of = str(radar.get("seen_at") or tier.get("as_of_utc") or datetime.now(timezone.utc).isoformat())
     cells: list[Cell] = []
     for asset in ASSETS:
@@ -108,6 +133,7 @@ def build_matrix(radar: dict[str, Any], tier: dict[str, Any]) -> list[Cell]:
                               "flow_percentile": rh.get("magnitude_percentile"),
                               "flow_pressure_pct": rh.get("directional_pressure_pct"),
                               "tier1_hit": th.get("model_hit"), "tier1_n": int(th.get("independent_by_asset_n") or 0),
+                              "robust_z": robust_reference(selected, rh, as_of, observed_at), "flow": flow,
                           })())},
             ))
     return cells
