@@ -18,7 +18,7 @@ def main() -> None:
     args = parser.parse_args()
     radar, tier = load_sources(args.fixtures)
     observed_at = datetime.now(timezone.utc)
-    cells = build_matrix(radar, tier)
+    cells = build_matrix(radar, tier, observed_at=observed_at)
     settled = settle_forward()
     metadata = summary(cells) | {"source_as_of": max(cell.as_of for cell in cells),
                                  "observed_at": observed_at.isoformat(),

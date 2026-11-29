@@ -37,10 +37,10 @@ METHODS = (
 
 
 def _num(value: Any) -> float | None:
-    return float(value) if isinstance(value, (int, float)) else None
+    return float(value) if isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value) else None
 
 
-def current_signal(method_id: str, flow_percentile: Any, pressure: Any, tier_hit: Any, tier_n: int) -> str:
+def current_signal(method_id: str, flow_percentile: Any, pressure: Any, tier_hit: Any, tier_n: int, *, robust_z: Any = None, flow: Any = None) -> str:
     pct, press, hit = _num(flow_percentile), _num(pressure), _num(tier_hit)
     if method_id == "flow_percentile":
         return "LONG_CANDIDATE" if pct is not None and pct >= 75 else "WAIT"
@@ -49,7 +49,11 @@ def current_signal(method_id: str, flow_percentile: Any, pressure: Any, tier_hit
     if method_id == "flow_percentile_pressure":
         return "LONG_CANDIDATE" if pct is not None and pct >= 75 and press is not None and press > 0 else "WAIT"
     if method_id == "robust_z":
-        return "REQUIRES_HISTORY"
+        z, net = _num(robust_z), _num(flow)
+        if z is None or net is None:
+            return "REQUIRES_HISTORY"
+        # Frozen challenger: positive net inflow AND positive signed surprise.
+        return "LONG_CANDIDATE" if z >= 2.0 and net > 0 else "WAIT"
     if method_id == "tier1_gate":
         return "LONG_CANDIDATE" if tier_n >= MIN_TEST_OBSERVATIONS and hit is not None and hit >= 0.55 else "WAIT"
     if method_id == "flow_then_tier1":
@@ -112,7 +116,8 @@ def compare_methods(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
 def method_snapshot(cell: Any) -> list[dict[str, Any]]:
     return [{
         **asdict(spec),
-        "signal": current_signal(spec.method_id, cell.flow_percentile, cell.flow_pressure_pct, cell.tier1_hit, cell.tier1_n),
+        "signal": current_signal(spec.method_id, cell.flow_percentile, cell.flow_pressure_pct, cell.tier1_hit, cell.tier1_n,
+                                 robust_z=getattr(cell, "robust_z", None), flow=getattr(cell, "flow", None)),
         "status": "PENDING · ileri test günlüğü bekleniyor",
         "observations": 0,
         "coverage": 0.0,
