@@ -1,11 +1,32 @@
 from __future__ import annotations
 
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
+import math
 from typing import Any
 
 from config import ASSETS, HORIZONS
 from models import Cell
 from methods import method_snapshot
+
+
+def observed_market_regime(radar: dict[str, Any], observed_at: datetime) -> dict[str, Any] | None:
+    """Frozen regime from the already-published SPY one-month price return."""
+    try:
+        seen = datetime.fromisoformat(radar["seen_at"].replace("Z", "+00:00"))
+        if seen.tzinfo is None or seen > observed_at:
+            return None
+        spy = next(a for a in radar.get("assets", []) if a.get("symbol") == "SPY")
+        asof = date.fromisoformat(spy["price_asof"])
+        change = spy["horizons"]["1A"]["total_return_pct"]
+        if (not isinstance(change, (int, float)) or isinstance(change, bool)
+                or not math.isfinite(change) or not 0 <= (seen.date() - asof).days <= 5
+                or (observed_at.date() - asof).days > 5):
+            return None
+    except (KeyError, TypeError, ValueError, StopIteration):
+        return None
+    return {"regime": "UP" if change >= 2 else "DOWN" if change <= -2 else "SIDEWAYS",
+            "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN", "price_asof": str(asof),
+            "source_observed_at": seen.isoformat(), "return_pct": change}
 
 
 def _selected(radar: dict[str, Any], symbol: str) -> dict[str, Any] | None:

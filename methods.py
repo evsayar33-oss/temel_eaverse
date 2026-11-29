@@ -8,6 +8,8 @@ from __future__ import annotations
 
 from dataclasses import asdict, dataclass
 from typing import Any
+import math
+from forward import QUALIFICATION_VERSION
 from validation import validation_gate, validation_metrics
 
 
@@ -64,8 +66,25 @@ def compare_methods(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
     results = []
     for spec in METHODS:
         rows = [r for r in records if r.get("method_id") == spec.method_id]
-        valid = [r for r in rows if isinstance(r.get("net_excess_return"), (int, float))]
-        coverage = min((float(r.get("coverage", 0)) for r in rows), default=0.0)
+        # Old archived records have no decision-time regime or aligned entry
+        # timestamps. WAIT is a decision, not a completed risk-taking sample.
+        candidates = [r for r in rows
+                      if r.get("qualification_version") == QUALIFICATION_VERSION
+                      and r.get("signal") == "LONG_CANDIDATE"
+                      and isinstance(r.get("net_excess_return"), (int, float))
+                      and math.isfinite(r["net_excess_return"])
+                      and isinstance(r.get("entry_ts"), int) and isinstance(r.get("exit_ts"), int)
+                      and r["entry_ts"] < r["exit_ts"] and r.get("asset") and r.get("horizon")]
+        valid, last_exit, seen = [], {}, set()
+        for r in sorted(candidates, key=lambda row: (row["entry_ts"], row["exit_ts"], row.get("observation_id", ""))):
+            track = (r["asset"], r["horizon"])
+            oid = r.get("observation_id")
+            if not oid or oid in seen or r["entry_ts"] <= last_exit.get(track, -1):
+                continue
+            valid.append(r)
+            seen.add(oid)
+            last_exit[track] = r["exit_ts"]
+        coverage = min((float(r.get("coverage", 0)) for r in valid), default=0.0)
         metrics = validation_metrics(valid, len(METHODS))
         gate, failures = validation_gate(metrics, len(valid), coverage)
         mean_bps = metrics.get("mean_excess_bps")
@@ -79,6 +98,7 @@ def compare_methods(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
             status = "PENDING · " + "; ".join(failures)
         results.append({
             **asdict(spec), "observations": len(valid), "coverage": coverage,
+            "archived_or_overlapping_records": len(rows) - len(valid),
             "mean_excess_bps": round(mean_bps, 4) if mean_bps is not None else None,
             "status": status, "selected": False, "validation": metrics,
         })

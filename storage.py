@@ -29,7 +29,8 @@ def persist(cells: list[Cell], metadata: dict) -> None:
     evidence = [{"asset": c.asset, "horizon": c.horizon, "as_of": c.as_of,
                  "evidence": c.evidence} for c in cells]
     fingerprint = hashlib.sha256(
-        json.dumps(evidence, ensure_ascii=False, sort_keys=True).encode()
+        json.dumps({"cells": evidence, "market_regime": metadata.get("market_regime")},
+                   ensure_ascii=False, sort_keys=True).encode()
     ).hexdigest()
     ledger = STATE_DIR / "observations.jsonl"
     previous = ""
