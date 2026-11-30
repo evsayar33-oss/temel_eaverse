@@ -6,13 +6,13 @@
     "tier1_observed": 12,
     "observable_cells": 56,
     "proven_cells": 0,
-    "source_as_of": "2026-11-29T18:46:38.914498+00:00",
-    "observed_at": "2026-11-29T22:44:03.801773+00:00",
+    "source_as_of": "2026-11-30T04:24:34.734073+00:00",
+    "observed_at": "2026-11-30T08:37:26.378622+00:00",
     "market_regime": {
       "regime": "DOWN",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
       "price_asof": "2026-11-27",
-      "source_observed_at": "2026-11-29T18:46:38.914498+00:00",
+      "source_observed_at": "2026-11-30T04:24:34.734073+00:00",
       "return_pct": -5.371198615333139
     },
     "forward_results_added": 0
@@ -33,7 +33,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -58,7 +58,7 @@
           },
           "independent_assets_assumption_verified": false,
           "independent_by_asset_n": 4,
-          "missing_labels": 97,
+          "missing_labels": 101,
           "model_hit": 1.0,
           "model_wilson_95": [
             0.5101,
@@ -70,11 +70,11 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 4,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 48,
-          "coverage": 0.14583333333333334
+          "asset_polls": 49,
+          "coverage": 0.14285714285714285
         },
         "tier1_key": "SPX",
         "methods": [
@@ -168,7 +168,7 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Olağan çıkış",
@@ -219,8 +219,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 48,
-          "coverage": 0.14583333333333334
+          "asset_polls": 49,
+          "coverage": 0.14285714285714285
         },
         "tier1_key": "SPX",
         "methods": [
@@ -314,7 +314,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -6263.095,
@@ -427,7 +427,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 490.321,
@@ -540,7 +540,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 7635.144,
@@ -653,7 +653,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 28072.63,
@@ -766,7 +766,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -791,7 +791,7 @@
           },
           "independent_assets_assumption_verified": false,
           "independent_by_asset_n": 4,
-          "missing_labels": 97,
+          "missing_labels": 101,
           "model_hit": 1.0,
           "model_wilson_95": [
             0.5101,
@@ -803,11 +803,11 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 4,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 48,
-          "coverage": 0.14583333333333334
+          "asset_polls": 49,
+          "coverage": 0.14285714285714285
         },
         "tier1_key": "NQ",
         "methods": [
@@ -901,7 +901,7 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Güçlü giriş",
@@ -952,8 +952,8 @@
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 48,
-          "coverage": 0.14583333333333334
+          "asset_polls": 49,
+          "coverage": 0.14285714285714285
         },
         "tier1_key": "NQ",
         "methods": [
@@ -1047,7 +1047,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 3061.257,
@@ -1160,7 +1160,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
@@ -1265,7 +1265,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
@@ -1370,7 +1370,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
@@ -1475,7 +1475,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -1571,7 +1571,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Zayıf çıkış",
@@ -1678,7 +1678,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 284.093,
@@ -1791,7 +1791,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 209.909,
@@ -1904,7 +1904,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 1727.978,
@@ -2017,7 +2017,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 93.48,
@@ -2130,7 +2130,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -2226,7 +2226,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Zayıf çıkış",
@@ -2334,7 +2334,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -154.954,
@@ -2448,7 +2448,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 2267.282,
@@ -2562,7 +2562,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 978.085,
@@ -2676,7 +2676,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -3072.597,
@@ -2790,7 +2790,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -2886,7 +2886,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Olağanüstü giriş",
@@ -2994,7 +2994,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 2079.04,
@@ -3108,7 +3108,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 4618.437,
@@ -3222,7 +3222,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 15961.42,
@@ -3336,7 +3336,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 56979.948,
@@ -3450,7 +3450,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -3546,7 +3546,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Olağanüstü giriş",
@@ -3654,7 +3654,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 383.357,
@@ -3768,7 +3768,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -354.307,
@@ -3882,7 +3882,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 1435.372,
@@ -3996,7 +3996,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 3742.837,
@@ -4110,7 +4110,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -4135,7 +4135,7 @@
           },
           "independent_assets_assumption_verified": false,
           "independent_by_asset_n": 4,
-          "missing_labels": 97,
+          "missing_labels": 101,
           "model_hit": 1.0,
           "model_wilson_95": [
             0.5101,
@@ -4147,11 +4147,11 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 4,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 23,
-          "asset_polls": 48,
-          "coverage": 0.4791666666666667
+          "asset_valid": 24,
+          "asset_polls": 49,
+          "coverage": 0.4897959183673469
         },
         "tier1_key": "XAU",
         "methods": [
@@ -4237,26 +4237,26 @@
       "horizon_label": "1 gün",
       "radar_status": "VAR",
       "radar_action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-      "flow_usd_m": 63.5156364259491,
-      "flow_percentile": 13.5,
+      "flow_usd_m": 2.3139541625976562e-05,
+      "flow_percentile": 0.0,
       "flow_pressure_pct": null,
       "reference_count": 52,
       "tier1_status": "INSUFFICIENT",
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Yatay",
-          "magnitude_percentile": 13.5,
+          "magnitude_percentile": 0.0,
           "reference_count": 52,
-          "robust_z_signed": 0.190787,
+          "robust_z_signed": 0.0,
           "robust_z_reference_count": 52,
           "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "flow_aum_pct": 0.05308603512554676,
-          "aum_asof": "2026-11-24",
-          "net_usd_m": 63.5156364259491,
+          "flow_aum_pct": 2.0205968491437153e-08,
+          "aum_asof": "2026-11-25",
+          "net_usd_m": 2.3139541625976562e-05,
           "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini"
         },
         "tier1": {
@@ -4295,9 +4295,9 @@
           "paired_one_sided_p_unadjusted": 0.019287,
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 23,
-          "asset_polls": 48,
-          "coverage": 0.4791666666666667
+          "asset_valid": 24,
+          "asset_polls": 49,
+          "coverage": 0.4897959183673469
         },
         "tier1_key": "XAU",
         "methods": [
@@ -4383,33 +4383,33 @@
       "horizon_label": "1 hafta",
       "radar_status": "VAR",
       "radar_action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-      "flow_usd_m": -1909.838,
-      "flow_percentile": 90.4,
-      "flow_pressure_pct": -93.7634,
+      "flow_usd_m": -770.886,
+      "flow_percentile": 51.9,
+      "flow_pressure_pct": -85.8527,
       "reference_count": 52,
       "tier1_status": "VADE YOK",
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
-          "net_usd_m": -1909.838,
-          "strength": "Olağanüstü çıkış",
-          "magnitude_percentile": 90.4,
+          "net_usd_m": -770.886,
+          "strength": "Olağan çıkış",
+          "magnitude_percentile": 51.9,
           "reference_count": 52,
-          "robust_z_signed": -2.058939,
+          "robust_z_signed": -0.669414,
           "robust_z_reference_count": 52,
           "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "directional_pressure_pct": -93.7634,
-          "directional_sessions": 5,
-          "positive_sessions_pct": 20.0,
+          "directional_pressure_pct": -85.8527,
+          "directional_sessions": 4,
+          "positive_sessions_pct": 50.0,
           "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-          "pressure_start": "2026-11-18",
-          "pressure_end": "2026-11-25",
+          "pressure_start": "2026-11-20",
+          "pressure_end": "2026-11-27",
           "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-          "flow_aum_pct": -1.513657552453662,
-          "aum_asof": "2026-11-18",
+          "flow_aum_pct": -0.6494632700714617,
+          "aum_asof": "2026-11-20",
           "aum_basis": "issuer published total net assets"
         },
         "tier1": {},
@@ -4420,7 +4420,7 @@
             "name": "Akış yüzdeliği",
             "family": "flow",
             "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-            "signal": "LONG_CANDIDATE",
+            "signal": "WAIT",
             "status": "PENDING · ileri test günlüğü bekleniyor",
             "observations": 0,
             "coverage": 0.0,
@@ -4497,33 +4497,33 @@
       "horizon_label": "1 ay",
       "radar_status": "VAR",
       "radar_action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-      "flow_usd_m": -1524.124,
+      "flow_usd_m": -1525.046,
       "flow_percentile": 61.5,
-      "flow_pressure_pct": -26.6617,
+      "flow_pressure_pct": -27.7567,
       "reference_count": 52,
       "tier1_status": "VADE YOK",
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
-          "net_usd_m": -1524.124,
+          "net_usd_m": -1525.046,
           "strength": "Olağan çıkış",
           "magnitude_percentile": 61.5,
           "reference_count": 52,
-          "robust_z_signed": -0.951251,
+          "robust_z_signed": -1.045591,
           "robust_z_reference_count": 52,
           "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "directional_pressure_pct": -26.6617,
-          "directional_sessions": 23,
-          "positive_sessions_pct": 47.8261,
+          "directional_pressure_pct": -27.7567,
+          "directional_sessions": 22,
+          "positive_sessions_pct": 50.0,
           "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-          "pressure_start": "2026-10-25",
-          "pressure_end": "2026-11-25",
+          "pressure_start": "2026-10-27",
+          "pressure_end": "2026-11-27",
           "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-          "flow_aum_pct": -1.1342686378461715,
-          "aum_asof": "2026-10-23",
+          "flow_aum_pct": -1.1227060782230294,
+          "aum_asof": "2026-10-27",
           "aum_basis": "issuer published total net assets"
         },
         "tier1": {},
@@ -4611,33 +4611,33 @@
       "horizon_label": "3 ay",
       "radar_status": "VAR",
       "radar_action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-      "flow_usd_m": -2275.983,
-      "flow_percentile": 51.9,
-      "flow_pressure_pct": -11.8736,
+      "flow_usd_m": -2018.815,
+      "flow_percentile": 46.2,
+      "flow_pressure_pct": -10.8678,
       "reference_count": 52,
       "tier1_status": "VADE YOK",
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
-          "net_usd_m": -2275.983,
+          "net_usd_m": -2018.815,
           "strength": "Olağan çıkış",
-          "magnitude_percentile": 51.9,
+          "magnitude_percentile": 46.2,
           "reference_count": 52,
-          "robust_z_signed": -0.795014,
+          "robust_z_signed": -0.74049,
           "robust_z_reference_count": 52,
           "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "directional_pressure_pct": -11.8736,
-          "directional_sessions": 65,
-          "positive_sessions_pct": 46.1538,
+          "directional_pressure_pct": -10.8678,
+          "directional_sessions": 64,
+          "positive_sessions_pct": 46.875,
           "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-          "pressure_start": "2026-08-25",
-          "pressure_end": "2026-11-25",
+          "pressure_start": "2026-08-27",
+          "pressure_end": "2026-11-27",
           "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-          "flow_aum_pct": -1.4634065001570769,
-          "aum_asof": "2026-08-25",
+          "flow_aum_pct": -1.313441291218313,
+          "aum_asof": "2026-08-27",
           "aum_basis": "issuer published total net assets"
         },
         "tier1": {},
@@ -4725,33 +4725,33 @@
       "horizon_label": "1 yıl",
       "radar_status": "VAR",
       "radar_action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-      "flow_usd_m": -872.903,
-      "flow_percentile": 5.6,
-      "flow_pressure_pct": -1.0339,
+      "flow_usd_m": -1482.157,
+      "flow_percentile": 22.2,
+      "flow_pressure_pct": -1.7683,
       "reference_count": 18,
       "tier1_status": "VADE YOK",
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
-          "net_usd_m": -872.903,
-          "strength": "Yatay",
-          "magnitude_percentile": 5.6,
+          "net_usd_m": -1482.157,
+          "strength": "Zayıf çıkış",
+          "magnitude_percentile": 22.2,
           "reference_count": 18,
-          "robust_z_signed": -0.274245,
+          "robust_z_signed": -0.348295,
           "robust_z_reference_count": 18,
           "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "directional_pressure_pct": -1.0339,
+          "directional_pressure_pct": -1.7683,
           "directional_sessions": 251,
           "positive_sessions_pct": 47.4104,
           "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-          "pressure_start": "2025-11-25",
-          "pressure_end": "2026-11-25",
+          "pressure_start": "2025-11-27",
+          "pressure_end": "2026-11-27",
           "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-          "flow_aum_pct": -0.6322971966161711,
-          "aum_asof": "2025-11-25",
+          "flow_aum_pct": -1.06553005610126,
+          "aum_asof": "2025-11-26",
           "aum_basis": "issuer published total net assets"
         },
         "tier1": {},
@@ -4847,7 +4847,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -4872,7 +4872,7 @@
           },
           "independent_assets_assumption_verified": false,
           "independent_by_asset_n": 4,
-          "missing_labels": 97,
+          "missing_labels": 101,
           "model_hit": 1.0,
           "model_wilson_95": [
             0.5101,
@@ -4884,11 +4884,11 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 4,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 23,
-          "asset_polls": 48,
-          "coverage": 0.4791666666666667
+          "asset_valid": 24,
+          "asset_polls": 49,
+          "coverage": 0.4897959183673469
         },
         "tier1_key": "XAG",
         "methods": [
@@ -4982,7 +4982,7 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Zayıf giriş",
@@ -5033,9 +5033,9 @@
           "paired_one_sided_p_unadjusted": 0.019287,
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 23,
-          "asset_polls": 48,
-          "coverage": 0.4791666666666667
+          "asset_valid": 24,
+          "asset_polls": 49,
+          "coverage": 0.4897959183673469
         },
         "tier1_key": "XAG",
         "methods": [
@@ -5129,7 +5129,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 43.285,
@@ -5243,7 +5243,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 264.111,
@@ -5357,7 +5357,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": 585.76,
@@ -5471,7 +5471,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1055.923,
@@ -5585,7 +5585,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5681,7 +5681,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5777,7 +5777,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · temel akış yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5873,7 +5873,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · temel akış yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -5969,7 +5969,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · temel akış yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -6065,7 +6065,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · temel akış yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -6161,7 +6161,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {},
@@ -6257,7 +6257,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Geçmiş yetersiz",
@@ -6364,7 +6364,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -392.147,
@@ -6477,7 +6477,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
@@ -6582,7 +6582,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
@@ -6687,7 +6687,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": null,
@@ -6792,7 +6792,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -6817,7 +6817,7 @@
           },
           "independent_assets_assumption_verified": false,
           "independent_by_asset_n": 4,
-          "missing_labels": 97,
+          "missing_labels": 101,
           "model_hit": 1.0,
           "model_wilson_95": [
             0.5101,
@@ -6829,10 +6829,10 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 4,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 48,
-          "asset_polls": 48,
+          "asset_valid": 49,
+          "asset_polls": 49,
           "coverage": 1.0
         },
         "tier1_key": "BTC",
@@ -6927,7 +6927,7 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Güçlü çıkış",
@@ -6978,8 +6978,8 @@
           "paired_one_sided_p_unadjusted": 0.019287,
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 48,
-          "asset_polls": 48,
+          "asset_valid": 49,
+          "asset_polls": 49,
           "coverage": 1.0
         },
         "tier1_key": "BTC",
@@ -7074,7 +7074,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1571.387,
@@ -7188,7 +7188,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -4373.699,
@@ -7302,7 +7302,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1267.907,
@@ -7416,7 +7416,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -637.087,
@@ -7530,7 +7530,7 @@
       "tier1_n": 4,
       "tier1_hit": 1.0,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {},
         "tier1": {
@@ -7555,7 +7555,7 @@
           },
           "independent_assets_assumption_verified": false,
           "independent_by_asset_n": 4,
-          "missing_labels": 97,
+          "missing_labels": 101,
           "model_hit": 1.0,
           "model_wilson_95": [
             0.5101,
@@ -7567,10 +7567,10 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 4,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 48,
-          "asset_polls": 48,
+          "asset_valid": 49,
+          "asset_polls": 49,
           "coverage": 1.0
         },
         "tier1_key": "ETH",
@@ -7665,7 +7665,7 @@
       "tier1_n": 12,
       "tier1_hit": 0.8333,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "strength": "Olağan çıkış",
@@ -7716,8 +7716,8 @@
           "paired_one_sided_p_unadjusted": 0.019287,
           "pending_labels": 4,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 48,
-          "asset_polls": 48,
+          "asset_valid": 49,
+          "asset_polls": 49,
           "coverage": 1.0
         },
         "tier1_key": "ETH",
@@ -7812,7 +7812,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -259.132,
@@ -7926,7 +7926,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1351.304,
@@ -8040,7 +8040,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "TEMEL GÖZLEM VAR · sonuç vadesi bekleniyor",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -1722.947,
@@ -8154,7 +8154,7 @@
       "tier1_n": 0,
       "tier1_hit": null,
       "combined_status": "KANIT YETERSİZ · tarihsel dönem az",
-      "as_of": "2026-11-29T18:46:38.914498+00:00",
+      "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
         "radar": {
           "net_usd_m": -2178.999,
@@ -8363,7 +8363,7 @@
       "status": "PASS",
       "issues": [],
       "tier1_unavailable_assets": [],
-      "checked_at": "2026-11-29T22:44:03.863022+00:00"
+      "checked_at": "2026-11-30T08:37:26.447740+00:00"
     },
     "corroboration": {
       "status": "PARTIAL",
@@ -8372,7 +8372,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-11-29T22:44:03.863039+00:00",
+      "checked_at": "2026-11-30T08:37:26.447762+00:00",
       "sources": {
         "radar_primary": {
           "role": "primary_flow",
@@ -8809,7 +8809,7 @@
         {
           "asset": "SPY",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -8834,7 +8834,7 @@
               },
               "independent_assets_assumption_verified": false,
               "independent_by_asset_n": 4,
-              "missing_labels": 97,
+              "missing_labels": 101,
               "model_hit": 1.0,
               "model_wilson_95": [
                 0.5101,
@@ -8846,11 +8846,11 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 4,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 48,
-              "coverage": 0.14583333333333334
+              "asset_polls": 49,
+              "coverage": 0.14285714285714285
             },
             "tier1_key": "SPX",
             "methods": [
@@ -8932,7 +8932,7 @@
         {
           "asset": "SPY",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Olağan çıkış",
@@ -8983,8 +8983,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 48,
-              "coverage": 0.14583333333333334
+              "asset_polls": 49,
+              "coverage": 0.14285714285714285
             },
             "tier1_key": "SPX",
             "methods": [
@@ -9066,7 +9066,7 @@
         {
           "asset": "SPY",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -6263.095,
@@ -9167,7 +9167,7 @@
         {
           "asset": "SPY",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 490.321,
@@ -9268,7 +9268,7 @@
         {
           "asset": "SPY",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 7635.144,
@@ -9369,7 +9369,7 @@
         {
           "asset": "SPY",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 28072.63,
@@ -9470,7 +9470,7 @@
         {
           "asset": "QQQ",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -9495,7 +9495,7 @@
               },
               "independent_assets_assumption_verified": false,
               "independent_by_asset_n": 4,
-              "missing_labels": 97,
+              "missing_labels": 101,
               "model_hit": 1.0,
               "model_wilson_95": [
                 0.5101,
@@ -9507,11 +9507,11 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 4,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 48,
-              "coverage": 0.14583333333333334
+              "asset_polls": 49,
+              "coverage": 0.14285714285714285
             },
             "tier1_key": "NQ",
             "methods": [
@@ -9593,7 +9593,7 @@
         {
           "asset": "QQQ",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Güçlü giriş",
@@ -9644,8 +9644,8 @@
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 48,
-              "coverage": 0.14583333333333334
+              "asset_polls": 49,
+              "coverage": 0.14285714285714285
             },
             "tier1_key": "NQ",
             "methods": [
@@ -9727,7 +9727,7 @@
         {
           "asset": "QQQ",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 3061.257,
@@ -9828,7 +9828,7 @@
         {
           "asset": "QQQ",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
@@ -9921,7 +9921,7 @@
         {
           "asset": "QQQ",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
@@ -10014,7 +10014,7 @@
         {
           "asset": "QQQ",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
@@ -10107,7 +10107,7 @@
         {
           "asset": "DIA",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -10191,7 +10191,7 @@
         {
           "asset": "DIA",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Zayıf çıkış",
@@ -10286,7 +10286,7 @@
         {
           "asset": "DIA",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 284.093,
@@ -10387,7 +10387,7 @@
         {
           "asset": "DIA",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 209.909,
@@ -10488,7 +10488,7 @@
         {
           "asset": "DIA",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 1727.978,
@@ -10589,7 +10589,7 @@
         {
           "asset": "DIA",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 93.48,
@@ -10690,7 +10690,7 @@
         {
           "asset": "IWM",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -10774,7 +10774,7 @@
         {
           "asset": "IWM",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Zayıf çıkış",
@@ -10870,7 +10870,7 @@
         {
           "asset": "IWM",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -154.954,
@@ -10972,7 +10972,7 @@
         {
           "asset": "IWM",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 2267.282,
@@ -11074,7 +11074,7 @@
         {
           "asset": "IWM",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 978.085,
@@ -11176,7 +11176,7 @@
         {
           "asset": "IWM",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -3072.597,
@@ -11278,7 +11278,7 @@
         {
           "asset": "SGOV",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -11362,7 +11362,7 @@
         {
           "asset": "SGOV",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Olağanüstü giriş",
@@ -11458,7 +11458,7 @@
         {
           "asset": "SGOV",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 2079.04,
@@ -11560,7 +11560,7 @@
         {
           "asset": "SGOV",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 4618.437,
@@ -11662,7 +11662,7 @@
         {
           "asset": "SGOV",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 15961.42,
@@ -11764,7 +11764,7 @@
         {
           "asset": "SGOV",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 56979.948,
@@ -11866,7 +11866,7 @@
         {
           "asset": "SHY",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -11950,7 +11950,7 @@
         {
           "asset": "SHY",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Olağanüstü giriş",
@@ -12046,7 +12046,7 @@
         {
           "asset": "SHY",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 383.357,
@@ -12148,7 +12148,7 @@
         {
           "asset": "SHY",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -354.307,
@@ -12250,7 +12250,7 @@
         {
           "asset": "SHY",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 1435.372,
@@ -12352,7 +12352,7 @@
         {
           "asset": "SHY",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 3742.837,
@@ -12454,7 +12454,7 @@
         {
           "asset": "GLD",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -12479,7 +12479,7 @@
               },
               "independent_assets_assumption_verified": false,
               "independent_by_asset_n": 4,
-              "missing_labels": 97,
+              "missing_labels": 101,
               "model_hit": 1.0,
               "model_wilson_95": [
                 0.5101,
@@ -12491,11 +12491,11 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 4,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 23,
-              "asset_polls": 48,
-              "coverage": 0.4791666666666667
+              "asset_valid": 24,
+              "asset_polls": 49,
+              "coverage": 0.4897959183673469
             },
             "tier1_key": "XAU",
             "methods": [
@@ -12577,18 +12577,18 @@
         {
           "asset": "GLD",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Yatay",
-              "magnitude_percentile": 13.5,
+              "magnitude_percentile": 0.0,
               "reference_count": 52,
-              "robust_z_signed": 0.190787,
+              "robust_z_signed": 0.0,
               "robust_z_reference_count": 52,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "flow_aum_pct": 0.05308603512554676,
-              "aum_asof": "2026-11-24",
-              "net_usd_m": 63.5156364259491,
+              "flow_aum_pct": 2.0205968491437153e-08,
+              "aum_asof": "2026-11-25",
+              "net_usd_m": 2.3139541625976562e-05,
               "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini"
             },
             "tier1": {
@@ -12627,9 +12627,9 @@
               "paired_one_sided_p_unadjusted": 0.019287,
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 23,
-              "asset_polls": 48,
-              "coverage": 0.4791666666666667
+              "asset_valid": 24,
+              "asset_polls": 49,
+              "coverage": 0.4897959183673469
             },
             "tier1_key": "XAU",
             "methods": [
@@ -12711,25 +12711,25 @@
         {
           "asset": "GLD",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
-              "net_usd_m": -1909.838,
-              "strength": "Olağanüstü çıkış",
-              "magnitude_percentile": 90.4,
+              "net_usd_m": -770.886,
+              "strength": "Olağan çıkış",
+              "magnitude_percentile": 51.9,
               "reference_count": 52,
-              "robust_z_signed": -2.058939,
+              "robust_z_signed": -0.669414,
               "robust_z_reference_count": 52,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": -93.7634,
-              "directional_sessions": 5,
-              "positive_sessions_pct": 20.0,
+              "directional_pressure_pct": -85.8527,
+              "directional_sessions": 4,
+              "positive_sessions_pct": 50.0,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-11-18",
-              "pressure_end": "2026-11-25",
+              "pressure_start": "2026-11-20",
+              "pressure_end": "2026-11-27",
               "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-              "flow_aum_pct": -1.513657552453662,
-              "aum_asof": "2026-11-18",
+              "flow_aum_pct": -0.6494632700714617,
+              "aum_asof": "2026-11-20",
               "aum_basis": "issuer published total net assets"
             },
             "tier1": {},
@@ -12740,7 +12740,7 @@
                 "name": "Akış yüzdeliği",
                 "family": "flow",
                 "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-                "signal": "LONG_CANDIDATE",
+                "signal": "WAIT",
                 "status": "PENDING · ileri test günlüğü bekleniyor",
                 "observations": 0,
                 "coverage": 0.0,
@@ -12813,25 +12813,25 @@
         {
           "asset": "GLD",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
-              "net_usd_m": -1524.124,
+              "net_usd_m": -1525.046,
               "strength": "Olağan çıkış",
               "magnitude_percentile": 61.5,
               "reference_count": 52,
-              "robust_z_signed": -0.951251,
+              "robust_z_signed": -1.045591,
               "robust_z_reference_count": 52,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": -26.6617,
-              "directional_sessions": 23,
-              "positive_sessions_pct": 47.8261,
+              "directional_pressure_pct": -27.7567,
+              "directional_sessions": 22,
+              "positive_sessions_pct": 50.0,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-10-25",
-              "pressure_end": "2026-11-25",
+              "pressure_start": "2026-10-27",
+              "pressure_end": "2026-11-27",
               "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-              "flow_aum_pct": -1.1342686378461715,
-              "aum_asof": "2026-10-23",
+              "flow_aum_pct": -1.1227060782230294,
+              "aum_asof": "2026-10-27",
               "aum_basis": "issuer published total net assets"
             },
             "tier1": {},
@@ -12915,25 +12915,25 @@
         {
           "asset": "GLD",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
-              "net_usd_m": -2275.983,
+              "net_usd_m": -2018.815,
               "strength": "Olağan çıkış",
-              "magnitude_percentile": 51.9,
+              "magnitude_percentile": 46.2,
               "reference_count": 52,
-              "robust_z_signed": -0.795014,
+              "robust_z_signed": -0.74049,
               "robust_z_reference_count": 52,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": -11.8736,
-              "directional_sessions": 65,
-              "positive_sessions_pct": 46.1538,
+              "directional_pressure_pct": -10.8678,
+              "directional_sessions": 64,
+              "positive_sessions_pct": 46.875,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2026-08-25",
-              "pressure_end": "2026-11-25",
+              "pressure_start": "2026-08-27",
+              "pressure_end": "2026-11-27",
               "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-              "flow_aum_pct": -1.4634065001570769,
-              "aum_asof": "2026-08-25",
+              "flow_aum_pct": -1.313441291218313,
+              "aum_asof": "2026-08-27",
               "aum_basis": "issuer published total net assets"
             },
             "tier1": {},
@@ -13017,25 +13017,25 @@
         {
           "asset": "GLD",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
-              "net_usd_m": -872.903,
-              "strength": "Yatay",
-              "magnitude_percentile": 5.6,
+              "net_usd_m": -1482.157,
+              "strength": "Zayıf çıkış",
+              "magnitude_percentile": 22.2,
               "reference_count": 18,
-              "robust_z_signed": -0.274245,
+              "robust_z_signed": -0.348295,
               "robust_z_reference_count": 18,
               "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-              "directional_pressure_pct": -1.0339,
+              "directional_pressure_pct": -1.7683,
               "directional_sessions": 251,
               "positive_sessions_pct": 47.4104,
               "pressure_basis": "DAILY_NET_OVER_ABSOLUTE_DAILY_NET",
-              "pressure_start": "2025-11-25",
-              "pressure_end": "2026-11-25",
+              "pressure_start": "2025-11-27",
+              "pressure_end": "2026-11-27",
               "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini",
-              "flow_aum_pct": -0.6322971966161711,
-              "aum_asof": "2025-11-25",
+              "flow_aum_pct": -1.06553005610126,
+              "aum_asof": "2025-11-26",
               "aum_basis": "issuer published total net assets"
             },
             "tier1": {},
@@ -13119,7 +13119,7 @@
         {
           "asset": "SLV",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -13144,7 +13144,7 @@
               },
               "independent_assets_assumption_verified": false,
               "independent_by_asset_n": 4,
-              "missing_labels": 97,
+              "missing_labels": 101,
               "model_hit": 1.0,
               "model_wilson_95": [
                 0.5101,
@@ -13156,11 +13156,11 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 4,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 23,
-              "asset_polls": 48,
-              "coverage": 0.4791666666666667
+              "asset_valid": 24,
+              "asset_polls": 49,
+              "coverage": 0.4897959183673469
             },
             "tier1_key": "XAG",
             "methods": [
@@ -13242,7 +13242,7 @@
         {
           "asset": "SLV",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Zayıf giriş",
@@ -13293,9 +13293,9 @@
               "paired_one_sided_p_unadjusted": 0.019287,
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 23,
-              "asset_polls": 48,
-              "coverage": 0.4791666666666667
+              "asset_valid": 24,
+              "asset_polls": 49,
+              "coverage": 0.4897959183673469
             },
             "tier1_key": "XAG",
             "methods": [
@@ -13377,7 +13377,7 @@
         {
           "asset": "SLV",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 43.285,
@@ -13479,7 +13479,7 @@
         {
           "asset": "SLV",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 264.111,
@@ -13581,7 +13581,7 @@
         {
           "asset": "SLV",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": 585.76,
@@ -13683,7 +13683,7 @@
         {
           "asset": "SLV",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1055.923,
@@ -13785,7 +13785,7 @@
         {
           "asset": "CPER",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -13869,7 +13869,7 @@
         {
           "asset": "CPER",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -13953,7 +13953,7 @@
         {
           "asset": "CPER",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -14037,7 +14037,7 @@
         {
           "asset": "CPER",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -14121,7 +14121,7 @@
         {
           "asset": "CPER",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -14205,7 +14205,7 @@
         {
           "asset": "CPER",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -14289,7 +14289,7 @@
         {
           "asset": "USO",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {},
@@ -14373,7 +14373,7 @@
         {
           "asset": "USO",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Geçmiş yetersiz",
@@ -14468,7 +14468,7 @@
         {
           "asset": "USO",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -392.147,
@@ -14569,7 +14569,7 @@
         {
           "asset": "USO",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
@@ -14662,7 +14662,7 @@
         {
           "asset": "USO",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
@@ -14755,7 +14755,7 @@
         {
           "asset": "USO",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": null,
@@ -14848,7 +14848,7 @@
         {
           "asset": "IBIT",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -14873,7 +14873,7 @@
               },
               "independent_assets_assumption_verified": false,
               "independent_by_asset_n": 4,
-              "missing_labels": 97,
+              "missing_labels": 101,
               "model_hit": 1.0,
               "model_wilson_95": [
                 0.5101,
@@ -14885,10 +14885,10 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 4,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 48,
-              "asset_polls": 48,
+              "asset_valid": 49,
+              "asset_polls": 49,
               "coverage": 1.0
             },
             "tier1_key": "BTC",
@@ -14971,7 +14971,7 @@
         {
           "asset": "IBIT",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Güçlü çıkış",
@@ -15022,8 +15022,8 @@
               "paired_one_sided_p_unadjusted": 0.019287,
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 48,
-              "asset_polls": 48,
+              "asset_valid": 49,
+              "asset_polls": 49,
               "coverage": 1.0
             },
             "tier1_key": "BTC",
@@ -15106,7 +15106,7 @@
         {
           "asset": "IBIT",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1571.387,
@@ -15208,7 +15208,7 @@
         {
           "asset": "IBIT",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -4373.699,
@@ -15310,7 +15310,7 @@
         {
           "asset": "IBIT",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1267.907,
@@ -15412,7 +15412,7 @@
         {
           "asset": "IBIT",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -637.087,
@@ -15514,7 +15514,7 @@
         {
           "asset": "ETHA",
           "horizon": "4S",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {},
             "tier1": {
@@ -15539,7 +15539,7 @@
               },
               "independent_assets_assumption_verified": false,
               "independent_by_asset_n": 4,
-              "missing_labels": 97,
+              "missing_labels": 101,
               "model_hit": 1.0,
               "model_wilson_95": [
                 0.5101,
@@ -15551,10 +15551,10 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 4,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 48,
-              "asset_polls": 48,
+              "asset_valid": 49,
+              "asset_polls": 49,
               "coverage": 1.0
             },
             "tier1_key": "ETH",
@@ -15637,7 +15637,7 @@
         {
           "asset": "ETHA",
           "horizon": "1G",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "strength": "Olağan çıkış",
@@ -15688,8 +15688,8 @@
               "paired_one_sided_p_unadjusted": 0.019287,
               "pending_labels": 4,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 48,
-              "asset_polls": 48,
+              "asset_valid": 49,
+              "asset_polls": 49,
               "coverage": 1.0
             },
             "tier1_key": "ETH",
@@ -15772,7 +15772,7 @@
         {
           "asset": "ETHA",
           "horizon": "1H",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -259.132,
@@ -15874,7 +15874,7 @@
         {
           "asset": "ETHA",
           "horizon": "1A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1351.304,
@@ -15976,7 +15976,7 @@
         {
           "asset": "ETHA",
           "horizon": "3A",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -1722.947,
@@ -16078,7 +16078,7 @@
         {
           "asset": "ETHA",
           "horizon": "1Y",
-          "as_of": "2026-11-29T18:46:38.914498+00:00",
+          "as_of": "2026-11-30T04:24:34.734073+00:00",
           "evidence": {
             "radar": {
               "net_usd_m": -2178.999,
