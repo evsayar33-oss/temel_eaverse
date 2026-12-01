@@ -1,11 +1,108 @@
 # Veri eksikleri ve bağımsız ileri test kontrolü
 
-İlk gerçek gözlem bekleniyor. Bu dosya her başarılı birleşik gözlemde otomatik güncellenir.
+Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-- Kapsam: 2.126 kayıtlı yöntem × 72 varlık/vade = 153.072 eşleşme.
-- [Gözlem çalışması ve hata kayıtları](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml)
-- [Mevcut genel durum](STATUS.md)
-- [Kontrol alanı ve değerlendirme kuralları](README.md#kontrol-alanı)
+Son gözlem (UTC): 2026-12-01T12:39:18+00:00
 
-Kayıtlı ancak verisi bulunmayan yöntemler her gözlemde yeniden kontrol edilir.
-İlk gerçek fiyat penceresi tamamlanmadan başarı veya sonuç varsayılmaz.
+| Ölçüm | Eşleşme |
+|---|---:|
+| Kayıtlı | 153,072 |
+| Şu anda hesaplanabilir | 56,386 |
+| Şu anda veri eksik | 96,686 |
+| En az bir kez hesaplanabilir | 56,386 |
+| İleri fiyat bekliyor | 56,386 |
+| Gerçek fiyatla sonuçlanmış yöntem | 0 |
+| Henüz fiyatlı sonucu olmayan | 153,072 |
+| Yalnız fiyatlanamayan pencere | 0 |
+| Toplam fiyatlı yöntem-pencere | 0 |
+
+Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
+SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
+Eksik faktör nötr/başarısız sayılmaz; her gözlemde yeniden kontrol edilir.
+Her yöntem ayrı ilerler, kendi bekleyen fiyat penceresi bitmeden yeni pencere açmaz.
+Gerçekçi referans fiyat sonuçları 5/10/20/40 bp maliyet senaryosuyla ayrı gösterilir.
+Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı değildir.
+
+| Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
+|---|---:|---:|---:|---:|---:|---:|
+| SPY/4S | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| SPY/1G | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| SPY/1H | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
+| SPY/1A | 2126 | 1086 | 1040 | 1086 | 0 | 2126 |
+| SPY/3A | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
+| SPY/1Y | 2126 | 1070 | 1056 | 1070 | 0 | 2126 |
+| QQQ/4S | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| QQQ/1G | 2126 | 568 | 1558 | 568 | 0 | 2126 |
+| QQQ/1H | 2126 | 1074 | 1052 | 1074 | 0 | 2126 |
+| QQQ/1A | 2126 | 174 | 1952 | 174 | 0 | 2126 |
+| QQQ/3A | 2126 | 174 | 1952 | 174 | 0 | 2126 |
+| QQQ/1Y | 2126 | 168 | 1958 | 168 | 0 | 2126 |
+| DIA/4S | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| DIA/1G | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| DIA/1H | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
+| DIA/1A | 2126 | 1086 | 1040 | 1086 | 0 | 2126 |
+| DIA/3A | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
+| DIA/1Y | 2126 | 1070 | 1056 | 1070 | 0 | 2126 |
+| IWM/4S | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| IWM/1G | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| IWM/1H | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| IWM/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| IWM/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| IWM/1Y | 2126 | 570 | 1556 | 570 | 0 | 2126 |
+| SGOV/4S | 2126 | 186 | 1940 | 186 | 0 | 2126 |
+| SGOV/1G | 2126 | 186 | 1940 | 186 | 0 | 2126 |
+| SGOV/1H | 2126 | 576 | 1550 | 576 | 0 | 2126 |
+| SGOV/1A | 2126 | 576 | 1550 | 576 | 0 | 2126 |
+| SGOV/3A | 2126 | 576 | 1550 | 576 | 0 | 2126 |
+| SGOV/1Y | 2126 | 566 | 1560 | 566 | 0 | 2126 |
+| SHY/4S | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| SHY/1G | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| SHY/1H | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| SHY/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| SHY/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| SHY/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
+| GLD/4S | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| GLD/1G | 2126 | 568 | 1558 | 568 | 0 | 2126 |
+| GLD/1H | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| GLD/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| GLD/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| GLD/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
+| SLV/4S | 2126 | 312 | 1814 | 312 | 0 | 2126 |
+| SLV/1G | 2126 | 568 | 1558 | 568 | 0 | 2126 |
+| SLV/1H | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| SLV/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| SLV/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| SLV/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
+| CPER/4S | 2126 | 300 | 1826 | 300 | 0 | 2126 |
+| CPER/1G | 2126 | 300 | 1826 | 300 | 0 | 2126 |
+| CPER/1H | 2126 | 302 | 1824 | 302 | 0 | 2126 |
+| CPER/1A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
+| CPER/3A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
+| CPER/1Y | 2126 | 296 | 1830 | 296 | 0 | 2126 |
+| USO/4S | 2126 | 300 | 1826 | 300 | 0 | 2126 |
+| USO/1G | 2126 | 300 | 1826 | 300 | 0 | 2126 |
+| USO/1H | 2126 | 1072 | 1054 | 1072 | 0 | 2126 |
+| USO/1A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
+| USO/3A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
+| USO/1Y | 2126 | 296 | 1830 | 296 | 0 | 2126 |
+| IBIT/4S | 2126 | 570 | 1556 | 570 | 0 | 2126 |
+| IBIT/1G | 2126 | 570 | 1556 | 570 | 0 | 2126 |
+| IBIT/1H | 2126 | 2114 | 12 | 2114 | 0 | 2126 |
+| IBIT/1A | 2126 | 2114 | 12 | 2114 | 0 | 2126 |
+| IBIT/3A | 2126 | 2114 | 12 | 2114 | 0 | 2126 |
+| IBIT/1Y | 2126 | 1074 | 1052 | 1074 | 0 | 2126 |
+| ETHA/4S | 2126 | 570 | 1556 | 570 | 0 | 2126 |
+| ETHA/1G | 2126 | 570 | 1556 | 570 | 0 | 2126 |
+| ETHA/1H | 2126 | 2114 | 12 | 2114 | 0 | 2126 |
+| ETHA/1A | 2126 | 2114 | 12 | 2114 | 0 | 2126 |
+| ETHA/3A | 2126 | 2110 | 16 | 2110 | 0 | 2126 |
+| ETHA/1Y | 2126 | 1074 | 1052 | 1074 | 0 | 2126 |
+
+## Ayrıntı
+
+- [Yöntem listesi, durum grupları ve eksik faktör kodları](state/coverage_forward/report.json)
+- [Değiştirilmeyen gerçek karar ve sonuç kayıtları](state/coverage_forward/events)
+- [Ana durum merkezi](STATUS.md)
+- [Gözlem çalışmaları ve hatalar](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml)
+
+Streamlit'te 'Eksik veri ve bağımsız ileri test' alanında varlık/vade seçerek her yöntemin durumunu, eksik faktörünü ve maliyet sonrası getirilerini gör.
