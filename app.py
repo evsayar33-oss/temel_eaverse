@@ -1,58 +1,87 @@
 from __future__ import annotations
-
 import pandas as pd
 import streamlit as st
-
 from config import HORIZONS
 from storage import load_latest
 
-
-st.set_page_config(page_title="Temel Eaverse", layout="wide")
+st.set_page_config(page_title="Temel Eaverse",layout="wide")
 st.title("Temel Eaverse")
-st.caption("Global Capital Radar temel akışı × Tier-1 kısa vadeli zamanlama kanıtı")
-
-payload = load_latest()
-cells = payload.get("cells", [])
-meta = payload.get("metadata", {})
+st.caption("Sermaye akışı · makro · likidite · kurumsal pozisyon · teknik zamanlama")
+payload=load_latest()
+cells=payload.get("cells",[])
+meta=payload.get("metadata",{})
+research=payload.get("fusion_research",{})
 if not cells:
-    st.warning("Henüz gözlem yok. `python run.py` çalıştırılmalı.")
+    st.warning("Henüz gözlem yok.")
     st.stop()
+if not research:
+    st.info("Eski araştırma arşivi görüntüleniyor. Birleşik V1 gözlemi henüz çalışmadı.")
+st.caption("Araştırma/Paper gözlemidir. Canlı işlem izni veya kanıtlanmış kazanç değildir.")
+c1,c2,c3,c4=st.columns(4)
+c1.metric("Varlık × vade",len(cells))
+c2.metric("Kayıtlı hipotez",research.get("registered_methods",0))
+c3.metric("İleri karar",research.get("decision_count",0))
+c4.metric("Ölçülmüş sonuç",research.get("outcome_count",0))
+st.caption(f"Son gözlem: {meta.get('observed_at','—')} UTC")
+labels={key:item["label"] for key,item in HORIZONS.items()}
 
-c1, c2, c3, c4 = st.columns(4)
-c1.metric("Toplam hücre", meta.get("cell_count", 0))
-c2.metric("Radar gözlemi", meta.get("radar_observed", 0))
-c3.metric("Tier-1 gözlemi", meta.get("tier1_observed", 0))
-c4.metric("Kanıtlanmış hücre", meta.get("proven_cells", 0))
+def family(cell):
+    f=(cell.get("evidence") or {}).get("fusion") or {}
+    return f.get("families",{})
 
-df = pd.DataFrame(cells)
-labels = {key: item["label"] for key, item in HORIZONS.items()}
-selected_horizon = st.selectbox("Vade", list(HORIZONS), format_func=labels.get)
-view = df[df.horizon == selected_horizon].copy()
-view["Akış (mn USD)"] = view.flow_usd_m
-view["Akış yüzdeliği"] = view.flow_percentile
-view["Referans dönem"] = view.reference_count
-view["Tier-1 N"] = view.tier1_n
-view["Sonuç"] = view.combined_status
-st.dataframe(
-    view[["asset", "label", "Akış (mn USD)", "Akış yüzdeliği", "Referans dönem", "Tier-1 N", "Sonuç"]],
-    use_container_width=True,
-    hide_index=True,
-)
+def direction(v):
+    return {1:"Pozitif",-1:"Negatif",0:"Nötr",None:"Veri yok"}.get(v,"Veri yok")
 
-st.subheader("Tüm varlık × vade matrisi")
-matrix = df.pivot(index="asset", columns="horizon", values="combined_status")
-matrix = matrix.reindex(columns=list(HORIZONS))
-st.dataframe(matrix, use_container_width=True)
-
-st.subheader("Yöntem keşfi ve model karşılaştırması")
-st.caption("İleri örnek oluşmadan yöntem seçilmez. Tüm adaylar aynı anda gölge olarak izlenir.")
-st.dataframe(pd.DataFrame(payload.get("methods", [])), use_container_width=True, hide_index=True)
-st.subheader("Otomatik araştırma kontrolleri")
-controls = payload.get("controls", {})
-st.json({"data_quality": controls.get("data_quality"), "promotion": controls.get("promotion")})
-
-with st.expander("Kaynak ve kanıt ayrıntıları"):
-    asset = st.selectbox("Varlık", sorted(df.asset.unique()))
-    row = df[(df.asset == asset) & (df.horizon == selected_horizon)].iloc[0]
-    st.json(row.evidence)
-
+def overview(c):
+    f=family(c);coverage=(c.get("evidence") or {}).get("fusion_coverage") or {}
+    return {"Varlık":c["asset"],"Vade":labels.get(c["horizon"],c["horizon"]),
+            "Akış (mn USD)":c.get("flow_usd_m"),"Akış vadesi":"1 gün bağlamı" if c["horizon"]=="4S" else labels.get(c["horizon"]),
+            "Sermaye":direction(f.get("flow")),"İstatistik":direction(f.get("statistics")),
+            "Likidite":direction(f.get("liquidity")),"Makro":direction(f.get("macro")),
+            "Pozisyon":direction(f.get("position")),"Rotasyon":direction(f.get("rotation")),
+            "Teknik":direction(f.get("technical")),"Yerel piyasa":direction(f.get("native")),
+            "Rejim":direction(f.get("regime")),"Hesaplandı":coverage.get("evaluated"),"Eksik":coverage.get("missing")}
+st.subheader("Tüm varlıklar ve tüm vadeler")
+df=pd.DataFrame([overview(c) for c in cells])
+h=st.selectbox("Vade",["Tümü",*labels.values()])
+st.dataframe(df if h=="Tümü" else df[df["Vade"]==h],hide_index=True,use_container_width=True)
+st.subheader("İleri test ve yöntem karşılaştırması")
+st.caption("Aynı varlık, vade, karar zamanı ve referans fiyatlarla karşılaştırılır. Bekle/azaltma nakit (SGOV) anlamına gelir; açığa satış yok.")
+tracks=research.get("tracks",[])
+if tracks:
+    summary=[{"Varlık/vade":r["track"],"Durum":r["status"],"Karar":r["scheduled"],"Sonuç":r["priced"],
+              "Kilitli hipotez":r.get("candidate") or "Henüz yok","Holdout":r.get("holdout_windows",0)} for r in tracks]
+    st.dataframe(pd.DataFrame(summary),hide_index=True,use_container_width=True)
+    choice=st.selectbox("İleri test ayrıntısı", [r["track"] for r in tracks])
+    r=next(r for r in tracks if r["track"]==choice)
+    if r.get("controls"):
+        st.dataframe(pd.DataFrame([{"Karşılaştırma":k,"Eş örnek":v["n"],"Kapsam":v["coverage"],
+          "Maliyet sonrası ek getiri":v["mean_delta"],"Güven aralığı":v["ci95"]} for k,v in r["controls"].items()]),hide_index=True)
+    st.json({k:v for k,v in r.items() if k not in ("controls","shadow_methods","training_lock")})
+    shadow=r.get("shadow_methods",{})
+    if shadow:
+        st.dataframe(pd.DataFrame([{"Yöntem":k,"Örnek":v[0],"Net fark (20bp)":v[1]} for k,v in shadow["results"].items()]),hide_index=True)
+else:
+    st.info("İlk gerçek vade sonuçları bekleniyor. Veri eksikliği sıfır getiri sayılmaz.")
+with st.expander("Geçmiş arşiv araştırması (yalnız keşif)"):
+    from pathlib import Path
+    import json
+    rpath=Path("state/fusion_replay.json")
+    if rpath.exists():
+        r=json.loads(rpath.read_text())
+        st.caption(r["note"])
+        tracks=r.get("tracks",[])
+        if tracks:
+            chosen=st.selectbox("Arşiv varlık/vade",[x["track"] for x in tracks])
+            item=next(x for x in tracks if x["track"]==chosen)
+            st.json({k:v for k,v in item.items() if k!="results"})
+            st.dataframe(pd.DataFrame(item["results"],columns=r["format"]),hide_index=True)
+    else:st.info("İlk sınırlı arşiv taraması henüz tamamlanmadı.")
+with st.expander("Kaynak tarihi ve kanıt"):
+    st.json({"source_manifest":meta.get("source_manifest"),"unavailable":meta.get("source_unavailable"),
+             "data_quality":(payload.get("controls") or {}).get("data_quality"),
+             "corroboration":(payload.get("controls") or {}).get("corroboration"),
+             "context":payload.get("source_context")})
+    asset=st.selectbox("Varlık",sorted({c["asset"] for c in cells}))
+    horizon=st.selectbox("Ayrıntı vadesi",list(labels),format_func=labels.get)
+    st.json(next(c["evidence"] for c in cells if c["asset"]==asset and c["horizon"]==horizon))

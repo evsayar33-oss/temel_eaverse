@@ -7,6 +7,7 @@ def fixtures():
         "seen_at": "2026-11-26T00:00:00+00:00",
         "continuity": {"assets": {"SPY": {"selected": {
             "daily_flow_usd": 2_000_000,
+            "status":"OBSERVED", "stale":False, "flow_asof":"2026-11-25",
             "daily_observation": {"magnitude_percentile": 80, "reference_count": 52},
             "horizons": {"1H": {"net_usd_m": 10, "reference_count": 52, "action": "ALIM ADAYI"}},
         }}}},
@@ -29,8 +30,8 @@ def test_builds_every_asset_horizon_cell():
 def test_does_not_promote_insufficient_tier_evidence():
     radar, tier = fixtures()
     cell = next(c for c in build_matrix(radar, tier) if c.asset == "SPY" and c.horizon == "4S")
-    assert cell.tier1_n == 4
-    assert "KANIT YETERSİZ" in cell.combined_status
+    assert cell.tier1_n == 0
+    assert "ÖLÇÜLEMEDİ" in cell.combined_status
 
 
 def test_long_horizon_uses_radar_observation():

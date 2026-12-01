@@ -40,24 +40,28 @@ def _num(value: Any) -> float | None:
     return float(value) if isinstance(value, (int, float)) and not isinstance(value, bool) and math.isfinite(value) else None
 
 
-def current_signal(method_id: str, flow_percentile: Any, pressure: Any, tier_hit: Any, tier_n: int, *, robust_z: Any = None, flow: Any = None) -> str:
-    pct, press, hit = _num(flow_percentile), _num(pressure), _num(tier_hit)
+def current_signal(method_id: str, flow_percentile: Any, pressure: Any, tier_hit: Any, tier_n: int, *, robust_z: Any = None, flow: Any = None, tier_side: Any = None) -> str:
+    """Signed direction; aggregate hit rates are not timing signals."""
+    pct, press, net = _num(flow_percentile), _num(pressure), _num(flow)
+    from fusion import LONG, REDUCE, WAIT, MISSING, sign
+    def direction(value):
+        return LONG if value > 0 else REDUCE if value < 0 else WAIT
     if method_id == "flow_percentile":
-        return "LONG_CANDIDATE" if pct is not None and pct >= 75 else "WAIT"
+        return MISSING if pct is None or net is None else direction(net) if pct >= 75 else WAIT
     if method_id == "directional_pressure":
-        return "LONG_CANDIDATE" if press is not None and press >= 20 else "WAIT"
+        return MISSING if press is None else direction(press) if abs(press)>=20 else WAIT
     if method_id == "flow_percentile_pressure":
-        return "LONG_CANDIDATE" if pct is not None and pct >= 75 and press is not None and press > 0 else "WAIT"
+        if pct is None or net is None or press is None: return MISSING
+        return direction(net) if pct >= 75 and sign(net)==sign(press) else WAIT
     if method_id == "robust_z":
-        z, net = _num(robust_z), _num(flow)
-        if z is None or net is None:
-            return "REQUIRES_HISTORY"
-        # Frozen challenger: positive net inflow AND positive signed surprise.
-        return "LONG_CANDIDATE" if z >= 2.0 and net > 0 else "WAIT"
+        z = _num(robust_z)
+        if z is None or net is None: return "REQUIRES_HISTORY"
+        return direction(net) if abs(z)>=2 and sign(z)==sign(net) else WAIT
     if method_id == "tier1_gate":
-        return "LONG_CANDIDATE" if tier_n >= MIN_TEST_OBSERVATIONS and hit is not None and hit >= 0.55 else "WAIT"
+        return direction(tier_side) if type(tier_side) is int and tier_side in (-1,0,1) else MISSING
     if method_id == "flow_then_tier1":
-        return "LONG_CANDIDATE" if pct is not None and pct >= 75 and tier_n >= MIN_TEST_OBSERVATIONS and hit is not None and hit >= 0.55 else "WAIT"
+        if pct is None or net is None or type(tier_side) is not int or tier_side not in (-1,0,1): return MISSING
+        return direction(net) if pct>=75 and sign(net)==tier_side else WAIT
     raise KeyError(method_id)
 
 
@@ -117,7 +121,7 @@ def method_snapshot(cell: Any) -> list[dict[str, Any]]:
     return [{
         **asdict(spec),
         "signal": current_signal(spec.method_id, cell.flow_percentile, cell.flow_pressure_pct, cell.tier1_hit, cell.tier1_n,
-                                 robust_z=getattr(cell, "robust_z", None), flow=getattr(cell, "flow", None)),
+                                 robust_z=getattr(cell, "robust_z", None), flow=getattr(cell, "flow", None), tier_side=getattr(cell,"tier_side",None)),
         "status": "PENDING · ileri test günlüğü bekleniyor",
         "observations": 0,
         "coverage": 0.0,

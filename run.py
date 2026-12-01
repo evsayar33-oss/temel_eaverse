@@ -1,38 +1,89 @@
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 from datetime import datetime, timezone
+import sys
+import os
 
 from engine import build_matrix, summary, observed_market_regime
-from forward import settle_forward
-from sources import load_sources
-from storage import persist
+from sources import load_bundle, git_sha
+from storage import persist, load_latest
 from orchestrator import build_research_controls
-from storage import load_latest
+from fusion import source, VERSION, CATALOGUE
+from fusion_forward import register, settle
+from fusion_evaluate import evaluate
+from archive_replay import replay, REPLAY_SCHEMA
+
+
+def superlab(path):
+    if not path:
+        return None
+    sys.path.insert(0,str(path.resolve()))
+    from research.portfolio_qualification.eaverse_bridge import reproduce_pbo,reproduce_dsr
+    from research.portfolio_qualification.robustness import review
+    return {"sha":git_sha(path),"pbo":reproduce_pbo,"dsr":reproduce_dsr,"review":review}
+
+
+def atomic(path,payload):
+    tmp=path.with_suffix(".tmp")
+    tmp.write_text(json.dumps(payload,ensure_ascii=False,indent=2,allow_nan=False)+"\n")
+    os.replace(tmp,path)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--fixtures", type=Path)
+    parser.add_argument("--radar-dir", type=Path)
+    parser.add_argument("--tier-dir", type=Path)
+    parser.add_argument("--superlab-dir", type=Path)
+    parser.add_argument("--exporter-dir", type=Path)
+    parser.add_argument("--offline", action="store_true", help="Never register or settle synthetic/local fixtures")
+    parser.add_argument("--as-of", help="Fixed timestamp for offline reproduction only")
     args = parser.parse_args()
-    radar, tier = load_sources(args.fixtures)
-    observed_at = datetime.now(timezone.utc)
-    cells = build_matrix(radar, tier, observed_at=observed_at)
-    settled = settle_forward()
-    metadata = summary(cells) | {"source_as_of": max(cell.as_of for cell in cells),
-                                 "observed_at": observed_at.isoformat(),
-                                 "market_regime": observed_market_regime(radar, observed_at)}
-    metadata["forward_results_added"] = settled
-    persist(cells, metadata)
-    latest = load_latest()
-    latest["controls"] = build_research_controls(radar, tier, cells, latest.get("methods", []))
-    import json
-    Path("state/latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=2) + "\n")
-    Path("state/superlab_package.json").write_text(json.dumps(latest["controls"]["superlab_package"], ensure_ascii=False, indent=2) + "\n")
-    print(metadata)
+    bundle,tier=load_bundle(args.fixtures,args.radar_dir,args.tier_dir,args.exporter_dir)
+    offline=args.offline or args.fixtures is not None
+    if args.as_of and not offline:parser.error("--as-of requires offline mode")
+    observed_at=datetime.fromisoformat(args.as_of.replace("Z","+00:00")) if args.as_of else datetime.now(timezone.utc)
+    if observed_at.tzinfo is None:parser.error("timezone required")
+    radar,_=source(bundle,"rotation",observed_at,7)
+    cells=build_matrix(radar,tier,observed_at=observed_at,bundle=bundle)
+    settled=0 if offline else settle(observed_at)
+    registered=register(cells,observed_at,source_sha=bundle.get("source_sha"),
+                        tier_sha=tier.get("_source_sha"),engine_sha=git_sha(Path(__file__).parent) if not offline else None,
+                        fixture=offline)
+    research={"version":VERSION,"registered_methods":len(CATALOGUE),"tracks":[],"decision_count":0,"outcome_count":0,"paper_approved":False,"live_allowed":False} if offline else evaluate(qs=superlab(args.superlab_dir),now=observed_at)
+    replay_path=Path("state/fusion_replay.json")
+    archived=json.loads(replay_path.read_text()) if replay_path.exists() else {}
+    if (not offline and args.radar_dir and (archived.get("schema")!=REPLAY_SCHEMA or
+            archived.get("as_of","")[:10]!=observed_at.date().isoformat())):
+        archived=replay(args.radar_dir,tier,bundle["source_sha"],observed_at)
+        replay_path.parent.mkdir(exist_ok=True)
+        atomic(replay_path,archived)
+    meta=summary(cells)|{"source_as_of":radar.get("seen_at"),"observed_at":observed_at.isoformat(),
+                         "market_regime":observed_market_regime(radar,observed_at),
+                         "fusion_version":VERSION,"fusion_registered":registered,"fusion_settled":settled,
+                         "source_sha":bundle.get("source_sha"),"tier_sha":tier.get("_source_sha"),
+                         "source_manifest":{k:{kk:vv for kk,vv in v.items() if kk!="data"} for k,v in bundle.get("sources",{}).items()},
+                         "source_unavailable":bundle.get("unavailable",{}),"offline":offline}
+    persist(cells,meta)
+    latest=load_latest()
+    latest["controls"]=build_research_controls(radar,tier,cells,latest.get("methods",[]))
+    latest["controls"]["promotion"]={"status":"RESEARCH_ONLY","reason":"Only locked matched holdouts can request independent review; no automatic live/paper approval"}
+    latest["fusion_research"]=research
+    latest["archive_replay"]={k:v for k,v in archived.items() if k!="tracks"}
+    macro_context,_=source(bundle,"macro",observed_at,10)
+    latest["source_context"]={"macro_expectations":macro_context.get("expectations",{}),
+                              "note":"Published level/snapshot context only; not a tested directional change unless specified in the factor."}
+    latest["methods_legacy_archive"]=latest.pop("methods")
+    from fusion import FAMILIES
+    latest["methods"]= [{"method_id":family,"status":"REGISTERED_FAMILY_SHADOW_ONLY"} for family in FAMILIES]
+    atomic(Path("state/latest.json"),latest)
+    # Full evidence remains in the immutable observation ledger. The current
+    # report includes independent receipt and compact method-level results.
+    print(meta | {"registered_methods":len(CATALOGUE),"tracks":len(research["tracks"]) })
 
 
-if __name__ == "__main__":
+if __name__=="__main__":
     main()
-

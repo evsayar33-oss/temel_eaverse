@@ -38,7 +38,7 @@ def persist(cells: list[Cell], metadata: dict) -> None:
         lines = [line for line in ledger.read_text().splitlines() if line.strip()]
         if lines:
             previous = json.loads(lines[-1]).get("fingerprint", "")
-    if fingerprint != previous:
+    if fingerprint != previous and not metadata.get("offline") and not metadata.get("fusion_version"):
         record = {"fingerprint": fingerprint, "metadata": metadata,
                   "cells": [cell.to_dict() for cell in cells]}
         with ledger.open("a") as handle:
