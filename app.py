@@ -64,6 +64,29 @@ if tracks:
         st.dataframe(pd.DataFrame([{"Yöntem":k,"Örnek":v[0],"Net fark (20bp)":v[1]} for k,v in shadow["results"].items()]),hide_index=True)
 else:
     st.info("İlk gerçek vade sonuçları bekleniyor. Veri eksikliği sıfır getiri sayılmaz.")
+st.subheader("Eksik veri ve bağımsız ileri test")
+st.caption("Her yöntem için ayrı vade penceresi; veri geldiğinde yeniden değerlendirme. Onay veya terfi değildir.")
+st.markdown("[Ayrıntılı kontrol raporu](https://github.com/evsayar33-oss/temel_eaverse/blob/main/COVERAGE.md)")
+from pathlib import Path
+import json
+from fusion_coverage import method_details, summary as coverage_summary
+coverage_path=Path("state/coverage_forward/report.json")
+if coverage_path.exists():
+    state=json.loads(coverage_path.read_text())
+    st.dataframe(pd.DataFrame(coverage_summary(state)),hide_index=True)
+    cov_choice=st.selectbox("Eksik veri / ileri test varlık-vade",list(state["tracks"]))
+    cov_filter=st.selectbox("Yöntem filtresi",["Tümü","Şu an veri eksik","Henüz fiyatlı sonucu yok","İleri fiyat bekliyor","Fiyatla ölçülmüş"])
+    details=method_details(state,cov_choice)
+    if cov_filter=="Şu an veri eksik":details=[d for d in details if not d["available_now"]]
+    elif cov_filter=="Henüz fiyatlı sonucu yok":details=[d for d in details if not d["priced_windows"]]
+    elif cov_filter=="İleri fiyat bekliyor":details=[d for d in details if d["pending"]]
+    elif cov_filter=="Fiyatla ölçülmüş":details=[d for d in details if d["priced_windows"]]
+    st.dataframe(pd.DataFrame([{"Yöntem":d["method"],"Mevcut veri":"Var" if d["available_now"] else "Eksik",
+        "Eksik faktör":", ".join(d["missing_factors"]),"İleri pencere":"Bekliyor" if d["pending"] else "—",
+        "Fiyatlı":d["priced_windows"],"Fiyatlanamadı":d["unpriceable_windows"],
+        **{f"Net fark {c}bp":v for c,v in d["mean_excess_by_cost_bps"].items()}} for d in details]),hide_index=True)
+else:
+    st.info("Ayrı ileri araştırmanın ilk gerçek gözlemi bekleniyor.")
 with st.expander("Geçmiş arşiv araştırması (yalnız keşif)"):
     from pathlib import Path
     import json
@@ -86,3 +109,4 @@ with st.expander("Kaynak tarihi ve kanıt"):
     asset=st.selectbox("Varlık",sorted({c["asset"] for c in cells}))
     horizon=st.selectbox("Ayrıntı vadesi",list(labels),format_func=labels.get)
     st.json(next(c["evidence"] for c in cells if c["asset"]==asset and c["horizon"]==horizon))
+

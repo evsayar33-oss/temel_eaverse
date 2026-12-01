@@ -2,6 +2,48 @@
 
 **[Tek durum merkezi: testler, kaynak eksikleri ve çalışma hataları → STATUS.md](STATUS.md)**
 
+## Kontrol alanı
+
+| Neyi kontrol edeceğim? | Doğrudan bağlantı |
+|---|---|
+| Genel sonuç, kaynak eksikleri, araştırma ve bağımsız doğrulama | [STATUS.md](STATUS.md) |
+| Veri eksik olan tüm yöntemler ve kombinasyonlar; ayrı ileri test kapsamı | [COVERAGE.md](COVERAGE.md) |
+| Geçmiş arşiv testi (yalnızca keşif) | [fusion_replay.json](state/fusion_replay.json) |
+| Kilitli ileri test kararları | [fusion_decisions.jsonl](state/fusion_decisions.jsonl) |
+| En son veri ve sonuçlar | [latest.json](state/latest.json) |
+| Gözlem hataları ve manuel çalıştırma | [Actions → Birleşik gözlem](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) |
+| CI doğrulaması | [Actions → CI](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/ci.yml) |
+| Radar kaynak/rotasyon araştırması | [Makro](https://github.com/evsayar33-oss/global_capital_radar/blob/main/LATEST.md) · [Rotasyon](https://github.com/evsayar33-oss/global_capital_radar/blob/main/ROTATION.md) · [Native](https://github.com/evsayar33-oss/global_capital_radar/blob/main/NATIVE_RESEARCH.md) · [Bağımsız strateji araştırması](https://github.com/evsayar33-oss/global_capital_radar/actions/workflows/native_strategy_research.yml) |
+
+### Eksik veri nedeniyle hiçbir kayıtlı yöntem unutulmaz
+
+- Katalog: **2.126 yöntem × 72 varlık/vade hücresi = 153.072 eşleşme**.
+  9 ailenin 511 boş olmayan altkümesi, AND/çoğunluk ve ters yönleri,
+  49 ölçümün tekil/ters hipotezleri ve iki kontrol dahil.
+- Her 4 saatlik gerçek gözlemde tüm katalog tekrar kontrol edilir; eksik
+  her kombinasyonun hangi faktörü beklediği kayıtlıdır.
+- Veri geldiğinde ilgili yöntem, diğer yöntemlerin vadesini beklemeden
+  kendi bağımsız ileri penceresine girer. Bir yöntem için eşzamanlı
+  örtüşen pencere açılmaz; sonuçlanır veya fiyatlanamazsa yeniden izlenir.
+- Hesaplanamayan veri uydurulmaz; uygulanamaz kaynak/varlık eşleşmeleri
+  de eksik olarak görünür. Hiçbir hesaplanamaz yöntem sıfır getiri, başarısız
+  yöntem veya onaylanmış strateji sayılmaz.
+- Gerçek fiyat referansı ile her yöntem için 5/10/20/40 bp maliyet sonrası
+  SGOV farkı ayrı ölçülür. SGOV kendi nakit referansına karşı kontrol
+  olarak izlenir. Bu ayrı hat seçim/terfi yapmaz; kilitli eğitim/holdout
+  ve Superlab kapısı aynen korunur.
+- 4 saat, 1 gün, 1 hafta, 1 ay, 3 ay ve 1 yıl vadeleri kendi gerçek
+  fiyat penceresini bekler. Gerçek yıllık sonuç bir yıl dolmadan oluşmaz.
+- Aylık parçalı, değiştirilmeyen karar/sonuç günlüğü ve bit maskeli
+  yöntem grupları tekrar eden satırları azaltır. Katalog kimliği
+  değişirse eski kanıtlar yeni araştırmayla karıştırılmaz.
+- [COVERAGE.md](COVERAGE.md) her başarılı çalışmada otomatik güncellenir.
+  Streamlit'te **Eksik veri ve bağımsız ileri test** bölümünde her
+  varlık/vade için tüm yöntemler, eksik faktör ve sonuçlar bulunur.
+  Sonsuz matematiksel formüller ve bütün olası sürekli parametre değerleri
+  değil, tanımlı sonlu katalog izlenir.
+
+
 Global Capital Radar ve Tier-1 ayrı kalır. Radar, salt okunur sürümlü kaynak
 paketini sağlar; burada bütün varlık/vade analizi ve gölge yöntem araştırması
 yapılır. 12 ETF × 6 vade (72 hücre), SGOV nakit karşılaştırma aracıdır.
@@ -73,3 +115,4 @@ referansıyla 20 bp sonrası sonucu ayrı `state/fusion_replay.json` dosyasına
 yazılır. Araştırma önceden kayıtlı olmadığı için hiçbir geçmiş sonuç
 ileriye dönük kanıt veya terfi olamaz. Yıllık vade için 45 günlük arşiv
 sonuç vermiyorsa açıkça ölçülemez. Bu, uzun tarihli PIT backtest değildir.
+

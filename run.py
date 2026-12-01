@@ -16,6 +16,7 @@ from fusion_forward import register, settle
 from fusion_evaluate import evaluate
 from archive_replay import replay, REPLAY_SCHEMA
 from status_report import write as write_status
+from fusion_coverage import run as coverage_run
 
 
 def superlab(path):
@@ -50,9 +51,11 @@ def main() -> None:
     if observed_at.tzinfo is None:parser.error("timezone required")
     radar,_=source(bundle,"rotation",observed_at,7)
     cells=build_matrix(radar,tier,observed_at=observed_at,bundle=bundle)
+    engine_sha=git_sha(Path(__file__).parent) if not offline else None
+    coverage_tracks=coverage_run(cells,observed_at,bundle.get('source_sha'),tier.get('_source_sha'),engine_sha,fixture=offline)
     settled=0 if offline else settle(observed_at)
     registered=register(cells,observed_at,source_sha=bundle.get("source_sha"),
-                        tier_sha=tier.get("_source_sha"),engine_sha=git_sha(Path(__file__).parent) if not offline else None,
+                        tier_sha=tier.get("_source_sha"),engine_sha=engine_sha,
                         fixture=offline)
     research={"version":VERSION,"registered_methods":len(CATALOGUE),"tracks":[],"decision_count":0,"outcome_count":0,"paper_approved":False,"live_allowed":False} if offline else evaluate(qs=superlab(args.superlab_dir),now=observed_at)
     replay_path=Path("state/fusion_replay.json")
@@ -73,6 +76,7 @@ def main() -> None:
     latest["controls"]=build_research_controls(radar,tier,cells,latest.get("methods",[]))
     latest["controls"]["promotion"]={"status":"RESEARCH_ONLY","reason":"Only locked matched holdouts can request independent review; no automatic live/paper approval"}
     latest["fusion_research"]=research
+    latest["coverage_forward"]={"tracks":coverage_tracks or [],"research_only":True,"offline":offline}
     latest["archive_replay"]={k:v for k,v in archived.items() if k!="tracks"}
     macro_context,_=source(bundle,"macro",observed_at,10)
     latest["source_context"]={"macro_expectations":macro_context.get("expectations",{}),
@@ -89,3 +93,4 @@ def main() -> None:
 
 if __name__=="__main__":
     main()
+
