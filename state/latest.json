@@ -7,7 +7,7 @@
     "observable_cells": 56,
     "proven_cells": 0,
     "source_as_of": "2026-11-30T04:24:34.734073+00:00",
-    "observed_at": "2026-11-30T08:37:26.378622+00:00",
+    "observed_at": "2026-12-01T02:27:57.319004+00:00",
     "market_regime": {
       "regime": "DOWN",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
@@ -70,11 +70,11 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 0,
+          "pending_labels": 6,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 49,
-          "coverage": 0.14285714285714285
+          "asset_polls": 51,
+          "coverage": 0.13725490196078433
         },
         "tier1_key": "SPX",
         "methods": [
@@ -165,8 +165,8 @@
       "flow_pressure_pct": null,
       "reference_count": 52,
       "tier1_status": "INSUFFICIENT",
-      "tier1_n": 12,
-      "tier1_hit": 0.8333,
+      "tier1_n": 15,
+      "tier1_hit": 0.8,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
       "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
@@ -183,44 +183,44 @@
           "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "tier1": {
-          "always_long_hit": 0.1667,
+          "always_long_hit": 0.2,
           "hypothetical_cost_scenarios_bps": {
             "0": {
-              "hypothetical_mean_bps": 97.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 109.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "10": {
-              "hypothetical_mean_bps": 87.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 99.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "20": {
-              "hypothetical_mean_bps": 77.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 89.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "40": {
-              "hypothetical_mean_bps": 57.22,
-              "hypothetical_positive_fraction": 0.75
+              "hypothetical_mean_bps": 69.31,
+              "hypothetical_positive_fraction": 0.7333
             }
           },
           "independent_assets_assumption_verified": false,
-          "independent_by_asset_n": 12,
-          "missing_labels": 86,
-          "model_hit": 0.8333,
+          "independent_by_asset_n": 15,
+          "missing_labels": 90,
+          "model_hit": 0.8,
           "model_wilson_95": [
-            0.552,
-            0.953
+            0.5481,
+            0.9295
           ],
-          "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+          "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
           "paired_discordance": {
-            "baseline_only": 2,
-            "model_only": 10
+            "baseline_only": 3,
+            "model_only": 12
           },
-          "paired_one_sided_p_unadjusted": 0.019287,
-          "pending_labels": 4,
+          "paired_one_sided_p_unadjusted": 0.017578,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 49,
-          "coverage": 0.14285714285714285
+          "asset_polls": 51,
+          "coverage": 0.13725490196078433
         },
         "tier1_key": "SPX",
         "methods": [
@@ -803,11 +803,11 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 0,
+          "pending_labels": 6,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 49,
-          "coverage": 0.14285714285714285
+          "asset_polls": 51,
+          "coverage": 0.13725490196078433
         },
         "tier1_key": "NQ",
         "methods": [
@@ -898,8 +898,8 @@
       "flow_pressure_pct": null,
       "reference_count": 15,
       "tier1_status": "INSUFFICIENT",
-      "tier1_n": 12,
-      "tier1_hit": 0.8333,
+      "tier1_n": 15,
+      "tier1_hit": 0.8,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
       "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
@@ -916,44 +916,44 @@
           "action": "BEKLE · alternatif kaynak araştırma aşamasında"
         },
         "tier1": {
-          "always_long_hit": 0.1667,
+          "always_long_hit": 0.2,
           "hypothetical_cost_scenarios_bps": {
             "0": {
-              "hypothetical_mean_bps": 97.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 109.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "10": {
-              "hypothetical_mean_bps": 87.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 99.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "20": {
-              "hypothetical_mean_bps": 77.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 89.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "40": {
-              "hypothetical_mean_bps": 57.22,
-              "hypothetical_positive_fraction": 0.75
+              "hypothetical_mean_bps": 69.31,
+              "hypothetical_positive_fraction": 0.7333
             }
           },
           "independent_assets_assumption_verified": false,
-          "independent_by_asset_n": 12,
-          "missing_labels": 86,
-          "model_hit": 0.8333,
+          "independent_by_asset_n": 15,
+          "missing_labels": 90,
+          "model_hit": 0.8,
           "model_wilson_95": [
-            0.552,
-            0.953
+            0.5481,
+            0.9295
           ],
-          "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+          "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
           "paired_discordance": {
-            "baseline_only": 2,
-            "model_only": 10
+            "baseline_only": 3,
+            "model_only": 12
           },
-          "paired_one_sided_p_unadjusted": 0.019287,
-          "pending_labels": 4,
+          "paired_one_sided_p_unadjusted": 0.017578,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
           "asset_valid": 7,
-          "asset_polls": 49,
-          "coverage": 0.14285714285714285
+          "asset_polls": 51,
+          "coverage": 0.13725490196078433
         },
         "tier1_key": "NQ",
         "methods": [
@@ -4147,11 +4147,11 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 0,
+          "pending_labels": 6,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 24,
-          "asset_polls": 49,
-          "coverage": 0.4897959183673469
+          "asset_valid": 26,
+          "asset_polls": 51,
+          "coverage": 0.5098039215686274
         },
         "tier1_key": "XAU",
         "methods": [
@@ -4242,8 +4242,8 @@
       "flow_pressure_pct": null,
       "reference_count": 52,
       "tier1_status": "INSUFFICIENT",
-      "tier1_n": 12,
-      "tier1_hit": 0.8333,
+      "tier1_n": 15,
+      "tier1_hit": 0.8,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
       "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
@@ -4260,44 +4260,44 @@
           "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini"
         },
         "tier1": {
-          "always_long_hit": 0.1667,
+          "always_long_hit": 0.2,
           "hypothetical_cost_scenarios_bps": {
             "0": {
-              "hypothetical_mean_bps": 97.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 109.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "10": {
-              "hypothetical_mean_bps": 87.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 99.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "20": {
-              "hypothetical_mean_bps": 77.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 89.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "40": {
-              "hypothetical_mean_bps": 57.22,
-              "hypothetical_positive_fraction": 0.75
+              "hypothetical_mean_bps": 69.31,
+              "hypothetical_positive_fraction": 0.7333
             }
           },
           "independent_assets_assumption_verified": false,
-          "independent_by_asset_n": 12,
-          "missing_labels": 86,
-          "model_hit": 0.8333,
+          "independent_by_asset_n": 15,
+          "missing_labels": 90,
+          "model_hit": 0.8,
           "model_wilson_95": [
-            0.552,
-            0.953
+            0.5481,
+            0.9295
           ],
-          "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+          "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
           "paired_discordance": {
-            "baseline_only": 2,
-            "model_only": 10
+            "baseline_only": 3,
+            "model_only": 12
           },
-          "paired_one_sided_p_unadjusted": 0.019287,
-          "pending_labels": 4,
+          "paired_one_sided_p_unadjusted": 0.017578,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 24,
-          "asset_polls": 49,
-          "coverage": 0.4897959183673469
+          "asset_valid": 26,
+          "asset_polls": 51,
+          "coverage": 0.5098039215686274
         },
         "tier1_key": "XAU",
         "methods": [
@@ -4884,11 +4884,11 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 0,
+          "pending_labels": 6,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 24,
-          "asset_polls": 49,
-          "coverage": 0.4897959183673469
+          "asset_valid": 26,
+          "asset_polls": 51,
+          "coverage": 0.5098039215686274
         },
         "tier1_key": "XAG",
         "methods": [
@@ -4979,8 +4979,8 @@
       "flow_pressure_pct": null,
       "reference_count": 52,
       "tier1_status": "INSUFFICIENT",
-      "tier1_n": 12,
-      "tier1_hit": 0.8333,
+      "tier1_n": 15,
+      "tier1_hit": 0.8,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
       "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
@@ -4998,44 +4998,44 @@
           "action": "BEKLE · resmî pay/NAV kaynaklı akış tahmini"
         },
         "tier1": {
-          "always_long_hit": 0.1667,
+          "always_long_hit": 0.2,
           "hypothetical_cost_scenarios_bps": {
             "0": {
-              "hypothetical_mean_bps": 97.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 109.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "10": {
-              "hypothetical_mean_bps": 87.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 99.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "20": {
-              "hypothetical_mean_bps": 77.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 89.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "40": {
-              "hypothetical_mean_bps": 57.22,
-              "hypothetical_positive_fraction": 0.75
+              "hypothetical_mean_bps": 69.31,
+              "hypothetical_positive_fraction": 0.7333
             }
           },
           "independent_assets_assumption_verified": false,
-          "independent_by_asset_n": 12,
-          "missing_labels": 86,
-          "model_hit": 0.8333,
+          "independent_by_asset_n": 15,
+          "missing_labels": 90,
+          "model_hit": 0.8,
           "model_wilson_95": [
-            0.552,
-            0.953
+            0.5481,
+            0.9295
           ],
-          "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+          "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
           "paired_discordance": {
-            "baseline_only": 2,
-            "model_only": 10
+            "baseline_only": 3,
+            "model_only": 12
           },
-          "paired_one_sided_p_unadjusted": 0.019287,
-          "pending_labels": 4,
+          "paired_one_sided_p_unadjusted": 0.017578,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 24,
-          "asset_polls": 49,
-          "coverage": 0.4897959183673469
+          "asset_valid": 26,
+          "asset_polls": 51,
+          "coverage": 0.5098039215686274
         },
         "tier1_key": "XAG",
         "methods": [
@@ -6829,10 +6829,10 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 0,
+          "pending_labels": 6,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 49,
-          "asset_polls": 49,
+          "asset_valid": 51,
+          "asset_polls": 51,
           "coverage": 1.0
         },
         "tier1_key": "BTC",
@@ -6924,8 +6924,8 @@
       "flow_pressure_pct": null,
       "reference_count": 52,
       "tier1_status": "INSUFFICIENT",
-      "tier1_n": 12,
-      "tier1_hit": 0.8333,
+      "tier1_n": 15,
+      "tier1_hit": 0.8,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
       "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
@@ -6943,43 +6943,43 @@
           "action": "BEKLE · resmî pay/NAV kaynaklı akış tahmini"
         },
         "tier1": {
-          "always_long_hit": 0.1667,
+          "always_long_hit": 0.2,
           "hypothetical_cost_scenarios_bps": {
             "0": {
-              "hypothetical_mean_bps": 97.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 109.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "10": {
-              "hypothetical_mean_bps": 87.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 99.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "20": {
-              "hypothetical_mean_bps": 77.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 89.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "40": {
-              "hypothetical_mean_bps": 57.22,
-              "hypothetical_positive_fraction": 0.75
+              "hypothetical_mean_bps": 69.31,
+              "hypothetical_positive_fraction": 0.7333
             }
           },
           "independent_assets_assumption_verified": false,
-          "independent_by_asset_n": 12,
-          "missing_labels": 86,
-          "model_hit": 0.8333,
+          "independent_by_asset_n": 15,
+          "missing_labels": 90,
+          "model_hit": 0.8,
           "model_wilson_95": [
-            0.552,
-            0.953
+            0.5481,
+            0.9295
           ],
-          "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+          "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
           "paired_discordance": {
-            "baseline_only": 2,
-            "model_only": 10
+            "baseline_only": 3,
+            "model_only": 12
           },
-          "paired_one_sided_p_unadjusted": 0.019287,
-          "pending_labels": 4,
+          "paired_one_sided_p_unadjusted": 0.017578,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 49,
-          "asset_polls": 49,
+          "asset_valid": 51,
+          "asset_polls": 51,
           "coverage": 1.0
         },
         "tier1_key": "BTC",
@@ -7567,10 +7567,10 @@
             "model_only": 4
           },
           "paired_one_sided_p_unadjusted": 0.0625,
-          "pending_labels": 0,
+          "pending_labels": 6,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 49,
-          "asset_polls": 49,
+          "asset_valid": 51,
+          "asset_polls": 51,
           "coverage": 1.0
         },
         "tier1_key": "ETH",
@@ -7662,8 +7662,8 @@
       "flow_pressure_pct": null,
       "reference_count": 52,
       "tier1_status": "INSUFFICIENT",
-      "tier1_n": 12,
-      "tier1_hit": 0.8333,
+      "tier1_n": 15,
+      "tier1_hit": 0.8,
       "combined_status": "KANIT YETERSİZ · kısa vade gözlemi sürüyor",
       "as_of": "2026-11-30T04:24:34.734073+00:00",
       "evidence": {
@@ -7681,43 +7681,43 @@
           "action": "BEKLE · resmî pay/NAV kaynaklı akış tahmini"
         },
         "tier1": {
-          "always_long_hit": 0.1667,
+          "always_long_hit": 0.2,
           "hypothetical_cost_scenarios_bps": {
             "0": {
-              "hypothetical_mean_bps": 97.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 109.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "10": {
-              "hypothetical_mean_bps": 87.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 99.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "20": {
-              "hypothetical_mean_bps": 77.22,
-              "hypothetical_positive_fraction": 0.8333
+              "hypothetical_mean_bps": 89.31,
+              "hypothetical_positive_fraction": 0.8
             },
             "40": {
-              "hypothetical_mean_bps": 57.22,
-              "hypothetical_positive_fraction": 0.75
+              "hypothetical_mean_bps": 69.31,
+              "hypothetical_positive_fraction": 0.7333
             }
           },
           "independent_assets_assumption_verified": false,
-          "independent_by_asset_n": 12,
-          "missing_labels": 86,
-          "model_hit": 0.8333,
+          "independent_by_asset_n": 15,
+          "missing_labels": 90,
+          "model_hit": 0.8,
           "model_wilson_95": [
-            0.552,
-            0.953
+            0.5481,
+            0.9295
           ],
-          "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+          "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
           "paired_discordance": {
-            "baseline_only": 2,
-            "model_only": 10
+            "baseline_only": 3,
+            "model_only": 12
           },
-          "paired_one_sided_p_unadjusted": 0.019287,
-          "pending_labels": 4,
+          "paired_one_sided_p_unadjusted": 0.017578,
+          "pending_labels": 0,
           "verdict": "INSUFFICIENT",
-          "asset_valid": 49,
-          "asset_polls": 49,
+          "asset_valid": 51,
+          "asset_polls": 51,
           "coverage": 1.0
         },
         "tier1_key": "ETH",
@@ -8363,7 +8363,7 @@
       "status": "PASS",
       "issues": [],
       "tier1_unavailable_assets": [],
-      "checked_at": "2026-11-30T08:37:26.447740+00:00"
+      "checked_at": "2026-12-01T02:27:57.685033+00:00"
     },
     "corroboration": {
       "status": "PARTIAL",
@@ -8372,7 +8372,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-11-30T08:37:26.447762+00:00",
+      "checked_at": "2026-12-01T02:27:57.685058+00:00",
       "sources": {
         "radar_primary": {
           "role": "primary_flow",
@@ -8846,11 +8846,11 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 0,
+              "pending_labels": 6,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 49,
-              "coverage": 0.14285714285714285
+              "asset_polls": 51,
+              "coverage": 0.13725490196078433
             },
             "tier1_key": "SPX",
             "methods": [
@@ -8947,44 +8947,44 @@
               "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "tier1": {
-              "always_long_hit": 0.1667,
+              "always_long_hit": 0.2,
               "hypothetical_cost_scenarios_bps": {
                 "0": {
-                  "hypothetical_mean_bps": 97.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 109.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "10": {
-                  "hypothetical_mean_bps": 87.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 99.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "20": {
-                  "hypothetical_mean_bps": 77.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 89.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "40": {
-                  "hypothetical_mean_bps": 57.22,
-                  "hypothetical_positive_fraction": 0.75
+                  "hypothetical_mean_bps": 69.31,
+                  "hypothetical_positive_fraction": 0.7333
                 }
               },
               "independent_assets_assumption_verified": false,
-              "independent_by_asset_n": 12,
-              "missing_labels": 86,
-              "model_hit": 0.8333,
+              "independent_by_asset_n": 15,
+              "missing_labels": 90,
+              "model_hit": 0.8,
               "model_wilson_95": [
-                0.552,
-                0.953
+                0.5481,
+                0.9295
               ],
-              "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+              "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
               "paired_discordance": {
-                "baseline_only": 2,
-                "model_only": 10
+                "baseline_only": 3,
+                "model_only": 12
               },
-              "paired_one_sided_p_unadjusted": 0.019287,
-              "pending_labels": 4,
+              "paired_one_sided_p_unadjusted": 0.017578,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 49,
-              "coverage": 0.14285714285714285
+              "asset_polls": 51,
+              "coverage": 0.13725490196078433
             },
             "tier1_key": "SPX",
             "methods": [
@@ -9507,11 +9507,11 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 0,
+              "pending_labels": 6,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 49,
-              "coverage": 0.14285714285714285
+              "asset_polls": 51,
+              "coverage": 0.13725490196078433
             },
             "tier1_key": "NQ",
             "methods": [
@@ -9608,44 +9608,44 @@
               "action": "BEKLE · alternatif kaynak araştırma aşamasında"
             },
             "tier1": {
-              "always_long_hit": 0.1667,
+              "always_long_hit": 0.2,
               "hypothetical_cost_scenarios_bps": {
                 "0": {
-                  "hypothetical_mean_bps": 97.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 109.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "10": {
-                  "hypothetical_mean_bps": 87.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 99.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "20": {
-                  "hypothetical_mean_bps": 77.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 89.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "40": {
-                  "hypothetical_mean_bps": 57.22,
-                  "hypothetical_positive_fraction": 0.75
+                  "hypothetical_mean_bps": 69.31,
+                  "hypothetical_positive_fraction": 0.7333
                 }
               },
               "independent_assets_assumption_verified": false,
-              "independent_by_asset_n": 12,
-              "missing_labels": 86,
-              "model_hit": 0.8333,
+              "independent_by_asset_n": 15,
+              "missing_labels": 90,
+              "model_hit": 0.8,
               "model_wilson_95": [
-                0.552,
-                0.953
+                0.5481,
+                0.9295
               ],
-              "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+              "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
               "paired_discordance": {
-                "baseline_only": 2,
-                "model_only": 10
+                "baseline_only": 3,
+                "model_only": 12
               },
-              "paired_one_sided_p_unadjusted": 0.019287,
-              "pending_labels": 4,
+              "paired_one_sided_p_unadjusted": 0.017578,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
               "asset_valid": 7,
-              "asset_polls": 49,
-              "coverage": 0.14285714285714285
+              "asset_polls": 51,
+              "coverage": 0.13725490196078433
             },
             "tier1_key": "NQ",
             "methods": [
@@ -12491,11 +12491,11 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 0,
+              "pending_labels": 6,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 24,
-              "asset_polls": 49,
-              "coverage": 0.4897959183673469
+              "asset_valid": 26,
+              "asset_polls": 51,
+              "coverage": 0.5098039215686274
             },
             "tier1_key": "XAU",
             "methods": [
@@ -12592,44 +12592,44 @@
               "action": "BEKLE · resmî NAV/varlık kaynaklı akış tahmini"
             },
             "tier1": {
-              "always_long_hit": 0.1667,
+              "always_long_hit": 0.2,
               "hypothetical_cost_scenarios_bps": {
                 "0": {
-                  "hypothetical_mean_bps": 97.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 109.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "10": {
-                  "hypothetical_mean_bps": 87.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 99.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "20": {
-                  "hypothetical_mean_bps": 77.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 89.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "40": {
-                  "hypothetical_mean_bps": 57.22,
-                  "hypothetical_positive_fraction": 0.75
+                  "hypothetical_mean_bps": 69.31,
+                  "hypothetical_positive_fraction": 0.7333
                 }
               },
               "independent_assets_assumption_verified": false,
-              "independent_by_asset_n": 12,
-              "missing_labels": 86,
-              "model_hit": 0.8333,
+              "independent_by_asset_n": 15,
+              "missing_labels": 90,
+              "model_hit": 0.8,
               "model_wilson_95": [
-                0.552,
-                0.953
+                0.5481,
+                0.9295
               ],
-              "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+              "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
               "paired_discordance": {
-                "baseline_only": 2,
-                "model_only": 10
+                "baseline_only": 3,
+                "model_only": 12
               },
-              "paired_one_sided_p_unadjusted": 0.019287,
-              "pending_labels": 4,
+              "paired_one_sided_p_unadjusted": 0.017578,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 24,
-              "asset_polls": 49,
-              "coverage": 0.4897959183673469
+              "asset_valid": 26,
+              "asset_polls": 51,
+              "coverage": 0.5098039215686274
             },
             "tier1_key": "XAU",
             "methods": [
@@ -13156,11 +13156,11 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 0,
+              "pending_labels": 6,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 24,
-              "asset_polls": 49,
-              "coverage": 0.4897959183673469
+              "asset_valid": 26,
+              "asset_polls": 51,
+              "coverage": 0.5098039215686274
             },
             "tier1_key": "XAG",
             "methods": [
@@ -13258,44 +13258,44 @@
               "action": "BEKLE · resmî pay/NAV kaynaklı akış tahmini"
             },
             "tier1": {
-              "always_long_hit": 0.1667,
+              "always_long_hit": 0.2,
               "hypothetical_cost_scenarios_bps": {
                 "0": {
-                  "hypothetical_mean_bps": 97.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 109.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "10": {
-                  "hypothetical_mean_bps": 87.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 99.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "20": {
-                  "hypothetical_mean_bps": 77.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 89.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "40": {
-                  "hypothetical_mean_bps": 57.22,
-                  "hypothetical_positive_fraction": 0.75
+                  "hypothetical_mean_bps": 69.31,
+                  "hypothetical_positive_fraction": 0.7333
                 }
               },
               "independent_assets_assumption_verified": false,
-              "independent_by_asset_n": 12,
-              "missing_labels": 86,
-              "model_hit": 0.8333,
+              "independent_by_asset_n": 15,
+              "missing_labels": 90,
+              "model_hit": 0.8,
               "model_wilson_95": [
-                0.552,
-                0.953
+                0.5481,
+                0.9295
               ],
-              "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+              "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
               "paired_discordance": {
-                "baseline_only": 2,
-                "model_only": 10
+                "baseline_only": 3,
+                "model_only": 12
               },
-              "paired_one_sided_p_unadjusted": 0.019287,
-              "pending_labels": 4,
+              "paired_one_sided_p_unadjusted": 0.017578,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 24,
-              "asset_polls": 49,
-              "coverage": 0.4897959183673469
+              "asset_valid": 26,
+              "asset_polls": 51,
+              "coverage": 0.5098039215686274
             },
             "tier1_key": "XAG",
             "methods": [
@@ -14885,10 +14885,10 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 0,
+              "pending_labels": 6,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 49,
-              "asset_polls": 49,
+              "asset_valid": 51,
+              "asset_polls": 51,
               "coverage": 1.0
             },
             "tier1_key": "BTC",
@@ -14987,43 +14987,43 @@
               "action": "BEKLE · resmî pay/NAV kaynaklı akış tahmini"
             },
             "tier1": {
-              "always_long_hit": 0.1667,
+              "always_long_hit": 0.2,
               "hypothetical_cost_scenarios_bps": {
                 "0": {
-                  "hypothetical_mean_bps": 97.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 109.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "10": {
-                  "hypothetical_mean_bps": 87.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 99.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "20": {
-                  "hypothetical_mean_bps": 77.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 89.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "40": {
-                  "hypothetical_mean_bps": 57.22,
-                  "hypothetical_positive_fraction": 0.75
+                  "hypothetical_mean_bps": 69.31,
+                  "hypothetical_positive_fraction": 0.7333
                 }
               },
               "independent_assets_assumption_verified": false,
-              "independent_by_asset_n": 12,
-              "missing_labels": 86,
-              "model_hit": 0.8333,
+              "independent_by_asset_n": 15,
+              "missing_labels": 90,
+              "model_hit": 0.8,
               "model_wilson_95": [
-                0.552,
-                0.953
+                0.5481,
+                0.9295
               ],
-              "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+              "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
               "paired_discordance": {
-                "baseline_only": 2,
-                "model_only": 10
+                "baseline_only": 3,
+                "model_only": 12
               },
-              "paired_one_sided_p_unadjusted": 0.019287,
-              "pending_labels": 4,
+              "paired_one_sided_p_unadjusted": 0.017578,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 49,
-              "asset_polls": 49,
+              "asset_valid": 51,
+              "asset_polls": 51,
               "coverage": 1.0
             },
             "tier1_key": "BTC",
@@ -15551,10 +15551,10 @@
                 "model_only": 4
               },
               "paired_one_sided_p_unadjusted": 0.0625,
-              "pending_labels": 0,
+              "pending_labels": 6,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 49,
-              "asset_polls": 49,
+              "asset_valid": 51,
+              "asset_polls": 51,
               "coverage": 1.0
             },
             "tier1_key": "ETH",
@@ -15653,43 +15653,43 @@
               "action": "BEKLE · resmî pay/NAV kaynaklı akış tahmini"
             },
             "tier1": {
-              "always_long_hit": 0.1667,
+              "always_long_hit": 0.2,
               "hypothetical_cost_scenarios_bps": {
                 "0": {
-                  "hypothetical_mean_bps": 97.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 109.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "10": {
-                  "hypothetical_mean_bps": 87.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 99.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "20": {
-                  "hypothetical_mean_bps": 77.22,
-                  "hypothetical_positive_fraction": 0.8333
+                  "hypothetical_mean_bps": 89.31,
+                  "hypothetical_positive_fraction": 0.8
                 },
                 "40": {
-                  "hypothetical_mean_bps": 57.22,
-                  "hypothetical_positive_fraction": 0.75
+                  "hypothetical_mean_bps": 69.31,
+                  "hypothetical_positive_fraction": 0.7333
                 }
               },
               "independent_assets_assumption_verified": false,
-              "independent_by_asset_n": 12,
-              "missing_labels": 86,
-              "model_hit": 0.8333,
+              "independent_by_asset_n": 15,
+              "missing_labels": 90,
+              "model_hit": 0.8,
               "model_wilson_95": [
-                0.552,
-                0.953
+                0.5481,
+                0.9295
               ],
-              "multiple_testing_adjusted_p_bonferroni_12": 0.231445,
+              "multiple_testing_adjusted_p_bonferroni_12": 0.210938,
               "paired_discordance": {
-                "baseline_only": 2,
-                "model_only": 10
+                "baseline_only": 3,
+                "model_only": 12
               },
-              "paired_one_sided_p_unadjusted": 0.019287,
-              "pending_labels": 4,
+              "paired_one_sided_p_unadjusted": 0.017578,
+              "pending_labels": 0,
               "verdict": "INSUFFICIENT",
-              "asset_valid": 49,
-              "asset_polls": 49,
+              "asset_valid": 51,
+              "asset_polls": 51,
               "coverage": 1.0
             },
             "tier1_key": "ETH",
