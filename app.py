@@ -63,6 +63,20 @@ if tracks:
         st.dataframe(pd.DataFrame([{"Yöntem":k,"Örnek":v[0],"Net fark (20bp)":v[1]} for k,v in shadow["results"].items()]),hide_index=True)
 else:
     st.info("İlk gerçek vade sonuçları bekleniyor. Veri eksikliği sıfır getiri sayılmaz.")
+with st.expander("Geçmiş arşiv araştırması (yalnız keşif)"):
+    from pathlib import Path
+    import json
+    rpath=Path("state/fusion_replay.json")
+    if rpath.exists():
+        r=json.loads(rpath.read_text())
+        st.caption(r["note"])
+        tracks=r.get("tracks",[])
+        if tracks:
+            chosen=st.selectbox("Arşiv varlık/vade",[x["track"] for x in tracks])
+            item=next(x for x in tracks if x["track"]==chosen)
+            st.json({k:v for k,v in item.items() if k!="results"})
+            st.dataframe(pd.DataFrame(item["results"],columns=r["format"]),hide_index=True)
+    else:st.info("İlk sınırlı arşiv taraması henüz tamamlanmadı.")
 with st.expander("Kaynak tarihi ve kanıt"):
     st.json({"source_manifest":meta.get("source_manifest"),"unavailable":meta.get("source_unavailable"),
              "data_quality":(payload.get("controls") or {}).get("data_quality"),

@@ -63,3 +63,11 @@ faktörler, kaynak commit'leri, yöntem commit'i ve kanıt özeti içerir. Ham
 kaynak Git SHA ile yeniden okunabilir. Son panel atomik yenilenir.
 Tamamlanan kilitli testler saklanır; yeni eğitim kohortu önceki sonuçları
 yeniden kullanmaz. Veri yetersiz ilk blok sonraki kohortları engellemez.
+
+Ayrıca günlük arşiv keşfi son 45 gün / en fazla 120 tarihli rotasyon
+anlık görüntüsünü, yalnız o tarihten önce kaydedilmiş diğer kaynaklarla
+birleştirir. Her hesaplanabilir hipotezin aynı tarihli gerçek fiyat
+referansıyla 20 bp sonrası sonucu ayrı `state/fusion_replay.json` dosyasına
+yazılır. Araştırma önceden kayıtlı olmadığı için hiçbir geçmiş sonuç
+ileriye dönük kanıt veya terfi olamaz. Yıllık vade için 45 günlük arşiv
+sonuç vermiyorsa açıkça ölçülemez. Bu, uzun tarihli PIT backtest değildir.

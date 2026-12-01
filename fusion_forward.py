@@ -62,10 +62,11 @@ def register(cells,observed_at, *, root=STATE, source_sha=None, tier_sha=None, e
         snap=cell.evidence.get("fusion")
         if not snap or snap["version"]!=VERSION:continue
         track=(cell.asset,cell.horizon)
-        if now<next_slot.get(track,0):continue
+        slot=now//14400*14400 if cell.horizon=="4S" else now//86400*86400
+        if slot<next_slot.get(track,0):continue
         # The clock is fixed before settlement, not based on observed returns.
         # Extra cushion keeps sequential scheduled windows independent of market closure.
-        due=add_horizon(now,cell.horizon)
+        due=add_horizon(slot,cell.horizon)
         next_=due
         row={"schema":SCHEMA,"version":VERSION,"asset":cell.asset,"horizon":cell.horizon,
              "observed_ts":now,"next_slot":next_,"source_sha":source_sha,"tier_sha":tier_sha,"engine_sha":engine_sha,

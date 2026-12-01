@@ -14,6 +14,7 @@ from orchestrator import build_research_controls
 from fusion import source, VERSION, CATALOGUE
 from fusion_forward import register, settle
 from fusion_evaluate import evaluate
+from archive_replay import replay, REPLAY_SCHEMA
 
 
 def superlab(path):
@@ -52,7 +53,14 @@ def main() -> None:
     registered=register(cells,observed_at,source_sha=bundle.get("source_sha"),
                         tier_sha=tier.get("_source_sha"),engine_sha=git_sha(Path(__file__).parent) if not offline else None,
                         fixture=offline)
-    research=evaluate(qs=superlab(args.superlab_dir),now=observed_at)
+    research={"version":VERSION,"registered_methods":len(CATALOGUE),"tracks":[],"decision_count":0,"outcome_count":0,"paper_approved":False,"live_allowed":False} if offline else evaluate(qs=superlab(args.superlab_dir),now=observed_at)
+    replay_path=Path("state/fusion_replay.json")
+    archived=json.loads(replay_path.read_text()) if replay_path.exists() else {}
+    if (not offline and args.radar_dir and (archived.get("schema")!=REPLAY_SCHEMA or
+            archived.get("as_of","")[:10]!=observed_at.date().isoformat())):
+        archived=replay(args.radar_dir,tier,bundle["source_sha"],observed_at)
+        replay_path.parent.mkdir(exist_ok=True)
+        atomic(replay_path,archived)
     meta=summary(cells)|{"source_as_of":radar.get("seen_at"),"observed_at":observed_at.isoformat(),
                          "market_regime":observed_market_regime(radar,observed_at),
                          "fusion_version":VERSION,"fusion_registered":registered,"fusion_settled":settled,
@@ -64,6 +72,7 @@ def main() -> None:
     latest["controls"]=build_research_controls(radar,tier,cells,latest.get("methods",[]))
     latest["controls"]["promotion"]={"status":"RESEARCH_ONLY","reason":"Only locked matched holdouts can request independent review; no automatic live/paper approval"}
     latest["fusion_research"]=research
+    latest["archive_replay"]={k:v for k,v in archived.items() if k!="tracks"}
     macro_context,_=source(bundle,"macro",observed_at,10)
     latest["source_context"]={"macro_expectations":macro_context.get("expectations",{}),
                               "note":"Published level/snapshot context only; not a tested directional change unless specified in the factor."}

@@ -154,3 +154,20 @@ def test_pinned_superlab_actual_math_when_available():
     assert rec["dsr"] is not None
     assert rec["path_diagnostic"]["status"]=="resampling_diagnostic"
     assert not rec["official_accept"] and not report["live_allowed"]
+
+def test_archive_replay_does_not_use_later_sources_or_write_forward(tmp_path):
+    from archive_replay import archive_sets,build_archive_decisions,replay
+    root=tmp_path/"history";(root/"rotation").mkdir(parents=True)
+    past=NOW-timedelta(days=3)
+    r=radar();r["seen_at"]=past.isoformat()
+    r["continuity"]["assets"]["SPY"]["selected"]["flow_asof"]=(past-timedelta(days=1)).date().isoformat()
+    (root/"rotation/20261128T120000000000Z.json").write_text(json.dumps(r))
+    # A future macro publication must not be used by the earlier archived decision.
+    macro={"as_of":NOW.isoformat(),"indicators":[{"id":"M2SL","freq":"M","max_age":90,"stale":False,"period":"2026-11-01","changes":{"1A":1}}]}
+    (root/"2026-12-01.json").write_text(json.dumps(macro))
+    sets=archive_sets(tmp_path,NOW)
+    decisions=build_archive_decisions(sets,{"calls":[call()]}, "a"*40,NOW)
+    assert decisions and all(x["families"]["liquidity"] is None for x in decisions)
+    out=replay(tmp_path,{"calls":[call()]},"a"*40,NOW,price_reader=lambda *a:[])
+    assert out["decision_count"]>0 and not out["selection_permitted"] and out["priced_count"]==0
+    assert not list(tmp_path.glob("fusion_*.jsonl"))
