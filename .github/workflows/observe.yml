@@ -1,6 +1,14 @@
 name: Birleşik gözlem
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'fusion*.py'
+      - 'engine.py'
+      - 'run.py'
+      - 'sources.py'
+      - '.github/workflows/observe.yml'
   schedule:
     - cron: "17 */4 * * *"
 permissions:
@@ -11,21 +19,62 @@ concurrency:
 jobs:
   observe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/checkout@v4
+        with:
+          repository: evsayar33-oss/global_capital_radar
+          ref: main
+          path: .inputs/radar
+          persist-credentials: false
+          sparse-checkout: |
+            history
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: evsayar33-oss/global_capital_radar
+          ref: 8f4ec8c81365ba8fafc7e840bfcc40e992265f9e
+          path: .inputs/exporter
+          persist-credentials: false
+          sparse-checkout: research_export.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/checkout@v4
+        with:
+          repository: evsayar33-oss/tier1_quant_terminal
+          ref: audit/30d-evidence
+          path: .inputs/tier
+          persist-credentials: false
+          sparse-checkout: independent_audit
+      - uses: actions/checkout@v4
+        with:
+          repository: evsayar33-oss/quant_superlab
+          ref: 94c1f6ff27c903b2ccd61d4791024eab09af6f2c
+          path: .inputs/superlab
+          persist-credentials: false
+          sparse-checkout: research/portfolio_qualification
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
       - run: pip install -e .
-      - run: python run.py
+      - run: python run.py --radar-dir .inputs/radar --exporter-dir .inputs/exporter --tier-dir .inputs/tier --superlab-dir .inputs/superlab
       - name: Persist new observation only when changed
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add state/latest.json state/observations.jsonl
-          git add -f state/forward_ledger.jsonl 2>/dev/null || true
-          git diff --cached --quiet || git commit -m "data: birleşik gözlemi güncelle"
-          git push
-
+          git add state/latest.json
+          for file in state/observations.jsonl state/fusion_decisions.jsonl state/fusion_outcomes.jsonl state/fusion_locks.json state/fusion_trials.jsonl; do
+            if test -f "$file"; then git add "$file"; fi
+          done
+          if ! git diff --cached --quiet; then
+            git commit -m "data: birleşik gözlemi güncelle"
+            for attempt in 1 2 3; do
+              if git push; then exit 0; fi
+              git pull --rebase origin main || exit 1
+              sleep 2
+            done
+            exit 1
+          fi

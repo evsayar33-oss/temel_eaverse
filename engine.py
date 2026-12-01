@@ -7,6 +7,7 @@ from typing import Any
 from config import ASSETS, HORIZONS
 from models import Cell
 from methods import method_snapshot
+from fusion import factor_snapshot, tier_direction, coverage, selected_flow, sign, stamp, num
 
 
 def observed_market_regime(radar: dict[str, Any], observed_at: datetime) -> dict[str, Any] | None:
@@ -49,19 +50,13 @@ def _radar_data(selected: dict[str, Any] | None, horizon: str) -> dict[str, Any]
     return dict(((selected.get("horizons") or {}).get(key) or {})) if key else {}
 
 
-def _tier_data(tier: dict[str, Any], tier_key: str | None, horizon: str) -> dict[str, Any]:
-    hours = HORIZONS[horizon].get("tier_hours")
-    if tier_key is None or hours is None:
+def _tier_data(tier: dict, tier_key: str | None, horizon: str, now: datetime) -> dict:
+    direction = tier_direction(tier, tier_key, horizon, now)
+    if not direction:
         return {}
-    aggregate = dict(((tier.get("horizons") or {}).get(hours) or {}))
-    coverage = dict(((tier.get("price_coverage") or {}).get(tier_key) or {}))
-    if not aggregate or not coverage:
-        return {}
-    valid, polls = int(coverage.get("valid", 0)), int(coverage.get("polls", 0))
-    aggregate["asset_valid"] = valid
-    aggregate["asset_polls"] = polls
-    aggregate["coverage"] = valid / polls if polls else 0.0
-    return aggregate
+    # Only the actual contemporaneous asset direction is exposed. Whole
+    # universe hit rates must never be copied into an asset cell.
+    return dict(direction, verdict="DIRECTION_ONLY", independent_by_asset_n=0)
 
 
 def _combined(radar_h: dict[str, Any], tier_h: dict[str, Any], horizon: str) -> str:
@@ -69,7 +64,7 @@ def _combined(radar_h: dict[str, Any], tier_h: dict[str, Any], horizon: str) -> 
         if not tier_h:
             return "ÖLÇÜLEMEDİ · Tier-1 eşleşmesi yok"
         if tier_h.get("verdict") != "SUFFICIENT":
-            return "KANIT YETERSİZ · kısa vade gözlemi sürüyor"
+            return "YÖN GÖZLEMİ VAR · bağımsız başarı kanıtı değil"
         return "TIER-1 KISA VADE KANITI VAR"
     if not radar_h:
         return "ÖLÇÜLEMEDİ · temel akış yok"
@@ -103,14 +98,15 @@ def robust_reference(selected: dict | None, rh: dict, as_of: str,
         return None
 
 
-def build_matrix(radar: dict[str, Any], tier: dict[str, Any], *, observed_at: datetime | None = None) -> list[Cell]:
+def build_matrix(radar: dict[str, Any], tier: dict[str, Any], *, observed_at: datetime | None = None, bundle: dict | None = None) -> list[Cell]:
     as_of = str(radar.get("seen_at") or tier.get("as_of_utc") or datetime.now(timezone.utc).isoformat())
+    now = observed_at or stamp(as_of) or datetime.now(timezone.utc)
     cells: list[Cell] = []
     for asset in ASSETS:
-        selected = _selected(radar, asset.symbol)
         for horizon, spec in HORIZONS.items():
-            rh = _radar_data(selected, horizon)
-            th = _tier_data(tier, asset.tier1_key, horizon)
+            selected, rh = selected_flow(radar, asset.symbol, horizon, now)
+            th = _tier_data(tier, asset.tier1_key, horizon, now)
+            fusion = factor_snapshot(bundle, tier, asset, horizon, now) if bundle else None
             flow = rh.get("net_usd_m")
             cells.append(Cell(
                 asset=asset.symbol,
@@ -126,14 +122,15 @@ def build_matrix(radar: dict[str, Any], tier: dict[str, Any], *, observed_at: da
                 tier1_status=str(th.get("verdict") or ("EŞLEŞME YOK" if asset.tier1_key is None else "VADE YOK")),
                 tier1_n=int(th.get("independent_by_asset_n") or 0),
                 tier1_hit=th.get("model_hit"),
-                combined_status=_combined(rh, th, horizon),
+                combined_status=("FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor" if any(v is not None for v in fusion["families"].values()) else "ÖLÇÜLEMEDİ · geçerli faktör yok") if fusion else _combined(rh, th, horizon),
                 as_of=as_of,
                 evidence={"radar": rh, "tier1": th, "tier1_key": asset.tier1_key,
+                          "fusion": fusion, "fusion_coverage": coverage(fusion) if fusion else None,
                           "methods": method_snapshot(type("Signal", (), {
                               "flow_percentile": rh.get("magnitude_percentile"),
                               "flow_pressure_pct": rh.get("directional_pressure_pct"),
                               "tier1_hit": th.get("model_hit"), "tier1_n": int(th.get("independent_by_asset_n") or 0),
-                              "robust_z": robust_reference(selected, rh, as_of, observed_at), "flow": flow,
+                              "robust_z": robust_reference(selected, rh, as_of, observed_at), "flow": flow, "tier_side":th.get("side"),
                           })())},
             ))
     return cells
@@ -145,7 +142,7 @@ def summary(cells: list[Cell]) -> dict[str, Any]:
         "cell_count": len(cells),
         "expected_cell_count": expected,
         "radar_observed": sum(c.radar_status == "VAR" for c in cells),
-        "tier1_observed": sum(c.tier1_n > 0 for c in cells),
+        "tier1_observed": sum(bool(c.evidence.get("tier1")) for c in cells),
         "observable_cells": sum("ÖLÇÜLEMEDİ" not in c.combined_status for c in cells),
         "proven_cells": 0,
     }

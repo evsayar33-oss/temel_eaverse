@@ -4,8 +4,8 @@ from forward import QUALIFICATION_VERSION
 
 def test_catalog_runs_all_methods_without_promoting_snapshot():
     assert len(METHODS) == 6
-    assert current_signal("flow_percentile", 80, 10, None, 0) == "LONG_CANDIDATE"
-    assert current_signal("flow_then_tier1", 80, 10, 1.0, 4) == "WAIT"
+    assert current_signal("flow_percentile", 80, 10, None, 0, flow=10) == "LONG_CANDIDATE"
+    assert current_signal("flow_then_tier1", 80, 10, 1.0, 4) == "UNAVAILABLE"
 
 
 def test_comparison_fails_closed_until_sample_is_sufficient():
