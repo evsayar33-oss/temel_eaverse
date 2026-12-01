@@ -1,5 +1,7 @@
 # Temel Eaverse — Birleşik sermaye araştırması
 
+**[Tek durum merkezi: testler, kaynak eksikleri ve çalışma hataları → STATUS.md](STATUS.md)**
+
 Global Capital Radar ve Tier-1 ayrı kalır. Radar, salt okunur sürümlü kaynak
 paketini sağlar; burada bütün varlık/vade analizi ve gölge yöntem araştırması
 yapılır. 12 ETF × 6 vade (72 hücre), SGOV nakit karşılaştırma aracıdır.

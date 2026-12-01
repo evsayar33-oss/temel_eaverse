@@ -15,6 +15,7 @@ from fusion import source, VERSION, CATALOGUE
 from fusion_forward import register, settle
 from fusion_evaluate import evaluate
 from archive_replay import replay, REPLAY_SCHEMA
+from status_report import write as write_status
 
 
 def superlab(path):
@@ -80,6 +81,7 @@ def main() -> None:
     from fusion import FAMILIES
     latest["methods"]= [{"method_id":family,"status":"REGISTERED_FAMILY_SHADOW_ONLY"} for family in FAMILIES]
     atomic(Path("state/latest.json"),latest)
+    if not offline:write_status(latest,archived)
     # Full evidence remains in the immutable observation ledger. The current
     # report includes independent receipt and compact method-level results.
     print(meta | {"registered_methods":len(CATALOGUE),"tracks":len(research["tracks"]) })

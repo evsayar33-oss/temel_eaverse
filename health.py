@@ -2,9 +2,10 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
+from datetime import datetime, timezone
 
 
-def check_state(path: str = "state/latest.json") -> tuple[bool, list[str]]:
+def check_state(path: str = "state/latest.json", *, now=None) -> tuple[bool, list[str]]:
     errors: list[str] = []
     target = Path(path)
     if not target.exists():
@@ -20,6 +21,17 @@ def check_state(path: str = "state/latest.json") -> tuple[bool, list[str]]:
         errors.append("mükerrer varlık-vade hücresi var")
     if not isinstance(payload.get("methods"), list) or not payload["methods"]:
         errors.append("yöntem karşılaştırması yok")
+    metadata=payload.get("metadata") or {}
+    if metadata.get("fusion_version"):
+        if metadata.get("offline") is not False:
+            errors.append("Gerçek ileri gözlem değil")
+        try:
+            seen=datetime.fromisoformat(metadata["observed_at"].replace("Z","+00:00"))
+            clock=now or datetime.now(timezone.utc)
+            if seen.tzinfo is None or not 0 <= (clock-seen).total_seconds() <= 10*3600:
+                errors.append("Son gerçek gözlem 10 saatten eski veya geçersiz — gözlem akışını kontrol et")
+        except (KeyError,ValueError,TypeError,AttributeError):
+            errors.append("Gerçek gözlem zamanı okunamadı")
     return not errors, errors
 
 

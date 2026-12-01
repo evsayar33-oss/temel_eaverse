@@ -8,6 +8,7 @@ on:
       - 'archive_replay.py'
       - 'engine.py'
       - 'run.py'
+      - 'status_report.py'
       - 'sources.py'
       - '.github/workflows/observe.yml'
   schedule:
@@ -66,7 +67,7 @@ jobs:
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add state/latest.json
+          git add state/latest.json STATUS.md
           for file in state/observations.jsonl state/fusion_decisions.jsonl state/fusion_outcomes.jsonl state/fusion_locks.json state/fusion_trials.jsonl state/fusion_replay.json; do
             if test -f "$file"; then git add "$file"; fi
           done
