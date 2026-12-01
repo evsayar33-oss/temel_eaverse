@@ -49,7 +49,7 @@ def render(payload,history):
       f"**Son kayıtlı gözlem (UTC):** {clean(m.get('observed_at'))}  ",
       f"**Sürüm:** {clean(f.get('version'))} · **Tür:** {'Çevrimdışı kontrol, canlı gözlem değil' if m.get('offline') else 'İlk görülen gerçek kaynaklarla araştırma'}",
       "","> Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına]("+ROOT_URL+"/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.","",
-      "## 1. Özet","",
+      "## 1. Özet","","**[Eksik veri ve yöntem bazlı bağımsız ileri test → COVERAGE.md](COVERAGE.md)**","",
       "| Ölçüm | Durum |","|---|---:|",
       f"| Varlık × vade hücresi | {n(len(cells))} |",
       f"| Kayıtlı sonlu araştırma yöntemi | {n(f.get('registered_methods'))} |",
@@ -122,3 +122,4 @@ if __name__=="__main__":
     p=json.loads(Path("state/latest.json").read_text())
     path=Path("state/fusion_replay.json")
     write(p,json.loads(path.read_text()) if path.exists() else {})
+
