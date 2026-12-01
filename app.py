@@ -6,6 +6,7 @@ from storage import load_latest
 
 st.set_page_config(page_title="Temel Eaverse",layout="wide")
 st.title("Temel Eaverse")
+st.markdown("[Durum merkezi: testler ve veri kapsamı](https://github.com/evsayar33-oss/temel_eaverse/blob/main/STATUS.md) · [Çalışma hataları](https://github.com/evsayar33-oss/temel_eaverse/actions)")
 st.caption("Sermaye akışı · makro · likidite · kurumsal pozisyon · teknik zamanlama")
 payload=load_latest()
 cells=payload.get("cells",[])

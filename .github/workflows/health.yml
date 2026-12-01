@@ -20,3 +20,8 @@ jobs:
           cache: pip
       - run: pip install -e .
       - run: python health.py
+      - name: Last recorded research status
+        if: always()
+        run: |
+          echo '## Son kayıtlı durum (çalışma hataları için üstteki iş adımlarına bak)' >> "$GITHUB_STEP_SUMMARY"
+          if test -f STATUS.md; then head -80 STATUS.md >> "$GITHUB_STEP_SUMMARY"; fi
