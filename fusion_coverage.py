@@ -35,6 +35,7 @@ class CoverageLane:
     decide: object
     report_root: str
     note: str | None = None
+    sparse: bool = False
 
     @cached_property
     def methods(self):
@@ -125,6 +126,17 @@ def pending_mask(track):
     return result
 
 
+_SHARED_ROW_FIELDS = {"schema","version","asset","horizon","observed_ts","factor_code",
+                      "source_sha","tier_sha","engine_sha"}
+
+
+def _expand_row(row,track,code,event):
+    asset,horizon=track.split("/")
+    return dict(row,schema=SCHEMA,version=VERSION,asset=asset,horizon=horizon,
+                observed_ts=event["ts"],factor_code=code,source_sha=event["source_sha"],
+                tier_sha=event["tier_sha"],engine_sha=event["engine_sha"])
+
+
 def apply(state, event,lane=DEFAULT):
     """Replay events; decisions and outcomes are first-seen immutable."""
     if event["schema"] != lane.schema or event["catalogue_sha"] != lane.catalogue_sha:
@@ -132,12 +144,25 @@ def apply(state, event,lane=DEFAULT):
     if event["kind"] == "observation":
         if state["observed_at"] is not None and event["ts"] <= state["observed_at"]:
             raise ValueError("Out-of-order coverage observation")
+        sparse=event.get("sparse") is True
+        if sparse and not lane.sparse:
+            raise ValueError("Unexpected sparse coverage event")
+        if sparse:
+            # One event proves the complete input matrix was checked. Rows
+            # that did not change need no repeated encoded factors or masks.
+            for t in state["tracks"].values():
+                t.update(last_seen=event["ts"],observations=t["observations"]+1)
         for track, code, available, row in event["cells"]:
             t = state["tracks"][track]
             available = t["current"] if available is None else available
-            t.update(current=available, ever=hx(mask(t["ever"])|mask(available)), code=code,
-                     last_seen=event["ts"], observations=t["observations"]+1)
+            t.update(current=available, ever=hx(mask(t["ever"])|mask(available)), code=code)
+            if not sparse:
+                t.update(last_seen=event["ts"],observations=t["observations"]+1)
             if row:
+                if sparse:
+                    row=_expand_row(row,track,code,event)
+                    if digest({k:v for k,v in row.items() if k!="id"})!=row["id"]:
+                        raise ValueError("Sparse decision digest mismatch")
                 if mask(row["rules"]) & pending_mask(t):
                     raise ValueError("Duplicate pending window")
                 t["pending"].append(row)
@@ -221,10 +246,17 @@ def register(state, cells, now, source_sha, tier_sha, engine_sha,lane=DEFAULT):
                  "factor_code":code,"source_sha":source_sha,"tier_sha":tier_sha,"engine_sha":engine_sha,
                  "evidence_sha":digest(snap["evidence"])}
             row["id"]=digest(row)
+            if lane.sparse:
+                row={k:v for k,v in row.items() if k not in _SHARED_ROW_FIELDS}
         # Unchanged capability masks need not be repeated in the journal.
-        rows.append([track,code,None if available==mask(t["current"]) else hx(available),row])
-    return {"kind":"observation","ts":ts,"source_sha":source_sha,"tier_sha":tier_sha,
-            "engine_sha":engine_sha,"cells":rows}
+        unchanged=available==mask(t["current"])
+        if not lane.sparse or row is not None or not unchanged or code!=t["code"]:
+            rows.append([track,code,None if unchanged else hx(available),row])
+    event={"kind":"observation","ts":ts,"source_sha":source_sha,"tier_sha":tier_sha,
+           "engine_sha":engine_sha,"cells":rows}
+    if lane.sparse:
+        event["sparse"]=True
+    return event
 
 
 def settle(state, now, price_reader):

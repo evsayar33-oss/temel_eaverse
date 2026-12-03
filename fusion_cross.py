@@ -48,4 +48,5 @@ CROSS = CoverageLane(
     "CAPITAL_TECH_FUND_CROSS_FORWARD_V1", tuple(catalogue()), decide, ROOT.as_posix(),
     "Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters kontrol). "
     "Bu hat yalnız ileri gözlem; geçmiş arşiv bu kurallarla geriye dönük test sayılmaz.",
+    sparse=True,
 )

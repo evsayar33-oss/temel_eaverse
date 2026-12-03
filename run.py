@@ -86,7 +86,9 @@ def main() -> None:
     latest["controls"]["promotion"]={"status":"RESEARCH_ONLY","reason":"Only locked matched holdouts can request independent review; no automatic live/paper approval"}
     latest["fusion_research"]=research
     latest["coverage_forward"]={"tracks":coverage_tracks or [],"research_only":True,"offline":offline}
-    latest["coverage_cross"]={"tracks":cross_tracks or [],"catalogue_sha":CROSS.catalogue_sha,
+    fields=("registered","available_now","missing_now","pending","tested","priced_method_windows")
+    latest["coverage_cross"]={"totals":{key:sum(row[key] for row in cross_tracks or []) for key in fields},
+                              "report":CROSS_REPORT.as_posix(),"catalogue_sha":CROSS.catalogue_sha,
                               "research_only":True,"paper_approved":False,"live_allowed":False,"offline":offline}
     latest["archive_replay"]={k:v for k,v in archived.items() if k!="tracks"}
     macro_context,_=source(bundle,"macro",observed_at,10)

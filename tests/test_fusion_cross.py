@@ -54,7 +54,10 @@ def test_cross_catalogue_and_execution(tmp_path):
     assert not after["paper_approved"] and not after["live_allowed"]
     # First-seen records stay intact; replay finds the same independent result.
     journal=root/"events/2026-01.jsonl"
-    assert json.loads(journal.read_text().splitlines()[0])["cells"][coverage.TRACKS.index(key)][3]==before
+    entry=json.loads(journal.read_text().splitlines()[0])
+    _, code, _, compact=entry["cells"][coverage.TRACKS.index(key)]
+    assert "observed_ts" not in compact and "source_sha" not in compact
+    assert coverage._expand_row(compact,key,code,entry)==before
     (root/"report.json").unlink()
     assert coverage.restore(root,CROSS)==after
 
@@ -69,3 +72,18 @@ def test_cross_each_decision_operator():
     assert CROSS.decide(snap,specs[p+"opposed:reverse"])==LONG
     snap["families"]={}
     assert CROSS.decide(snap,specs[p+"opposed"])==MISSING
+
+
+def test_quiet_cross_cycle_has_no_repeated_cell_payload(tmp_path):
+    sha="a"*40
+    first=datetime(2026,1,1,12,tzinfo=timezone.utc)
+    root=tmp_path/"cross"
+    kw=dict(root=root,lane=CROSS,report_path=tmp_path/"cross.md",price_reader=lambda *a:[])
+    coverage.run(cells(),first,sha,None,sha,**kw)
+    coverage.run(cells(),first+timedelta(minutes=30),sha,None,sha,**kw)
+    journal=(root/"events/2026-01.jsonl").read_text().splitlines()
+    assert len(journal)==2 and len(journal[1].encode())<400
+    assert json.loads(journal[1])["cells"]==[]
+    state=coverage.restore(root,CROSS)
+    assert len(state["tracks"])==72 and all(t["observations"]==2 for t in state["tracks"].values())
+    assert state["tracks"]["SPY/4S"]["pending"][0]["observed_ts"]==int(first.timestamp())
