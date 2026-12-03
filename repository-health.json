@@ -1,0 +1,35 @@
+{
+  "repository": "evsayar33-oss/temel_eaverse",
+  "observed_at": "2026-12-03T10:29:46.177675+00:00",
+  "metrics": {
+    "repository_bytes": 861184,
+    "cache_bytes": 1564429946,
+    "artifact_bytes": 0,
+    "artifact_count": 0,
+    "release_count": 0,
+    "release_asset_bytes": 0
+  },
+  "alerts": [],
+  "errors": [],
+  "repaired": [],
+  "archives": [],
+  "billing_quota": "unknown: account billing permission required",
+  "archive_candidates": 0,
+  "archive_pending": 0,
+  "workflow_states": {
+    ".github/workflows/ci.yml": "active",
+    ".github/workflows/health.yml": "active",
+    ".github/workflows/observe.yml": "active",
+    ".github/workflows/repository_guardian.yml": "active",
+    "dynamic/dependabot/dependabot-updates": "active"
+  },
+  "operational_warning_budgets": {
+    "repository_bytes": 734003200,
+    "artifact_bytes": 419430400,
+    "cache_bytes": 8589934592,
+    "checkpoint_uncompressed_bytes": 603979776
+  },
+  "large_files": [],
+  "default_branch_commit_age_days": 0,
+  "status": "ok"
+}
