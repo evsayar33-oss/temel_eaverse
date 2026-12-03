@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-03T10:31:10.300907+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-03T11:36:27.417477+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -13,8 +13,8 @@
 |---|---:|
 | Varlık × vade hücresi | 72 |
 | Kayıtlı sonlu araştırma yöntemi | 2.126 |
-| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 37.780 / 153.072 (%24,7) |
-| Bu gözlemde hesaplanamayan eşleşme | 115.292 |
+| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 49.216 / 153.072 (%32,2) |
+| Bu gözlemde hesaplanamayan eşleşme | 103.856 |
 | Geçmiş arşiv kararları | 330 |
 | Fiyatla eşleşen geçmiş pencere (örtüşme dahil) | 275 |
 | Örtüşmeyen fiyatlı geçmiş pencere | 110 |
@@ -30,12 +30,12 @@
 
 | Vade | Hesaplanabilir / kayıtlı eşleşme | Geçmiş fiyatlı pencere (örtüşmeyen) | Geçmiş yöntem sonucu | İleri çalışma | İleri fiyatlı pencere |
 |---|---:|---:|---:|---:|---:|
-| 4 saat | 2.672 / 25.512 | 66 | 4.186 | 11 | 22 |
-| 1 gün | 3.312 / 25.512 | 33 | 3.122 | 11 | 11 |
-| 1 hafta | 9.126 / 25.512 | 11 | 1.210 | 11 | 0 |
-| 1 ay | 8.102 / 25.512 | 0 | 0 | 11 | 0 |
-| 3 ay | 8.098 / 25.512 | 0 | 0 | 11 | 0 |
-| 1 yıl | 6.470 / 25.512 | 0 | 0 | 11 | 0 |
+| 4 saat | 3.188 / 25.512 | 66 | 4.186 | 11 | 22 |
+| 1 gün | 3.828 / 25.512 | 33 | 3.122 | 11 | 11 |
+| 1 hafta | 12.082 / 25.512 | 11 | 1.210 | 11 | 0 |
+| 1 ay | 10.926 / 25.512 | 0 | 0 | 11 | 0 |
+| 3 ay | 10.922 / 25.512 | 0 | 0 | 11 | 0 |
+| 1 yıl | 8.270 / 25.512 | 0 | 0 | 11 | 0 |
 
 ## 3. Veri eksikleri ve hatalar
 
@@ -49,22 +49,22 @@
 | Analiz ailesi | Faktör bulunan hücre | Faktör bulunmayan hücre |
 |---|---:|---:|
 | Sermaye akışı | 42 | 30 |
-| İstatistik | 44 | 28 |
+| İstatistik | 52 | 20 |
 | Likidite | 72 | 0 |
 | Makro | 72 | 0 |
-| Pozisyon | 47 | 25 |
+| Pozisyon | 53 | 19 |
 | Rotasyon | 48 | 24 |
 | Teknik | 52 | 20 |
-| Yerel piyasa | 6 | 66 |
+| Yerel piyasa | 18 | 54 |
 | Rejim | 72 | 0 |
 
 ### Kaynak saatleri (UTC)
 
 | Kaynak | Alınan kaydın zamanı |
 |---|---|
-| adaptive | 2026-12-01T03:50:24.699193+00:00 |
+| adaptive | 2026-12-03T10:39:18.914544+00:00 |
 | macro | 2026-12-02T18:23:07.779041+00:00 |
-| native | 2026-12-01T03:50:24.699193+00:00 |
+| native | 2026-12-03T10:39:18.914544+00:00 |
 | rotation | 2026-12-02T21:38:27.019525+00:00 |
 
 ## 4. İleri test ve aday durumu
