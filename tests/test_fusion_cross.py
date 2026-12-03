@@ -1,5 +1,6 @@
 """Crossed methods execute through the real coverage runner and its journal."""
 import json
+from pathlib import Path
 from datetime import datetime, timedelta, timezone
 from types import SimpleNamespace
 
@@ -87,3 +88,43 @@ def test_quiet_cross_cycle_has_no_repeated_cell_payload(tmp_path):
     state=coverage.restore(root,CROSS)
     assert len(state["tracks"])==72 and all(t["observations"]==2 for t in state["tracks"].values())
     assert state["tracks"]["SPY/4S"]["pending"][0]["observed_ts"]==int(first.timestamp())
+
+
+def test_malformed_cross_journal_does_not_block_legacy_publication(tmp_path, monkeypatch):
+    import run as entry
+
+    monkeypatch.chdir(tmp_path)
+    root = tmp_path / "cross"
+    journal = root / "events" / "2026-01.jsonl"
+    journal.parent.mkdir(parents=True)
+    journal.write_bytes(b"bad json\n")
+    report = tmp_path / "cross.md"
+    monkeypatch.setattr(entry, "CROSS_ROOT", root)
+    monkeypatch.setattr(entry, "CROSS_REPORT", report)
+    monkeypatch.setattr(entry.sys, "argv", ["run.py"])
+    monkeypatch.setattr(entry, "load_bundle", lambda *a: ({"source_sha": "a"*40}, {}))
+    monkeypatch.setattr(entry, "git_sha", lambda *a: "b"*40)
+    monkeypatch.setattr(entry, "source", lambda *a: ({}, {}))
+    monkeypatch.setattr(entry, "build_matrix", lambda *a, **k: cells())
+    monkeypatch.setattr(entry, "summary", lambda *a: {})
+    monkeypatch.setattr(entry, "observed_market_regime", lambda *a: {})
+    monkeypatch.setattr(entry, "build_research_controls", lambda *a: {})
+    monkeypatch.setattr(entry, "evaluate", lambda **k: {"tracks": ["legacy"]})
+    monkeypatch.setattr(entry, "load_latest", lambda: {"methods": ["legacy"]})
+    monkeypatch.setattr(entry, "coverage_run", lambda *a, **k: coverage.run(*a, **k) if "lane" in k else ["legacy"])
+    called = []
+    monkeypatch.setattr(entry, "settle", lambda *a: called.append("settle") or 2)
+    monkeypatch.setattr(entry, "register", lambda *a, **k: called.append("register") or 3)
+    monkeypatch.setattr(entry, "persist", lambda *a: Path("state").mkdir())
+    monkeypatch.setattr(entry, "write_status", lambda *a: called.append("status"))
+
+    entry.main()
+    snapshot = json.loads((tmp_path / "state/latest.json").read_text())
+    assert called == ["settle", "register", "status"]
+    assert snapshot["coverage_forward"]["tracks"] == ["legacy"]
+    assert snapshot["fusion_research"]["tracks"] == ["legacy"]
+    assert snapshot["coverage_cross"]["status"] == "CROSS_UNVERIFIED"
+    assert "totals" not in snapshot["coverage_cross"]
+    assert journal.read_bytes() == b"bad json\n" and not report.exists()
+    assert entry.cross_summary(cells(), None, None, None, None, offline=True, prices=None)["status"] == "CROSS_OFFLINE"
+    assert journal.read_bytes() == b"bad json\n" and not report.exists()
