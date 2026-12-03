@@ -8,9 +8,10 @@ terminal reference marks are retained in a monthly append-only journal.
 """
 from collections import defaultdict
 from datetime import datetime, timezone
-from functools import lru_cache
+from functools import cached_property, lru_cache
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from dataclasses import dataclass
 import json
 import os
 
@@ -25,6 +26,27 @@ CATALOGUE_SHA = digest(CATALOGUE)
 ALL = (1 << len(METHODS)) - 1
 SCHEMA_ID = "CAPITAL_COVERAGE_FORWARD_V1"
 TRACKS = tuple(a.symbol + "/" + h for a in ASSETS for h in HORIZONS)
+
+
+@dataclass(frozen=True,eq=False)
+class CoverageLane:
+    schema: str
+    catalogue: tuple
+    decide: object
+    report_root: str
+    note: str | None = None
+    sparse: bool = False
+
+    @cached_property
+    def methods(self):
+        return tuple(rule[0] for rule in self.catalogue)
+
+    @cached_property
+    def catalogue_sha(self):
+        return CATALOGUE_SHA if self.catalogue is CATALOGUE else digest(self.catalogue)
+
+
+DEFAULT = CoverageLane(SCHEMA_ID, CATALOGUE, decision, "state/coverage_forward")
 
 
 def mask(value):
@@ -43,15 +65,15 @@ def encoded(snapshot):
 
 
 @lru_cache(maxsize=4096)
-def signals(code):
+def signals(code,lane=DEFAULT):
     vals = {"-":-1, "0":0, "+":1, "?":None}
     if len(code) != len(FAMILIES) + len(VARIANTS):
         raise ValueError("Invalid factor encoding")
     snap = {"families":dict(zip(FAMILIES, (vals[x] for x in code[:len(FAMILIES)]))),
             "variants":dict(zip(VARIANTS, (vals[x] for x in code[len(FAMILIES):])))}
     available = long = 0
-    for i, rule in enumerate(CATALOGUE):
-        s = decision(snap, rule)
+    for i, rule in enumerate(lane.catalogue):
+        s = lane.decide(snap, rule)
         if s != MISSING:
             available |= 1 << i
         if s == LONG:
@@ -59,16 +81,16 @@ def signals(code):
     return available, long
 
 
-def new_track():
+def new_track(lane=DEFAULT):
     # group: mask, priced, unpriceable, long count, gross excess sum.
     return {"current":"0", "ever":"0", "code":"?"*(len(FAMILIES)+len(VARIANTS)),
-            "last_seen":None, "observations":0, "groups":[[hx(ALL),0,0,0,0.0]], "pending":[]}
+            "last_seen":None, "observations":0, "groups":[[hx((1 << len(lane.catalogue))-1),0,0,0,0.0]], "pending":[]}
 
 
-def fresh_state():
-    return {"schema":SCHEMA_ID, "catalogue_sha":CATALOGUE_SHA, "methods":list(METHODS),
+def fresh_state(lane=DEFAULT):
+    return {"schema":lane.schema, "catalogue_sha":lane.catalogue_sha, "methods":list(lane.methods),
             "paper_approved":False, "live_allowed":False, "selection_permitted":False,
-            "tracks":{k:new_track() for k in TRACKS}, "offsets":{}, "observed_at":None}
+            "tracks":{k:new_track(lane) for k in TRACKS}, "offsets":{}, "observed_at":None}
 
 
 def update_groups(groups, affected, longs, outcome):
@@ -104,19 +126,43 @@ def pending_mask(track):
     return result
 
 
-def apply(state, event):
+_SHARED_ROW_FIELDS = {"schema","version","asset","horizon","observed_ts","factor_code",
+                      "source_sha","tier_sha","engine_sha"}
+
+
+def _expand_row(row,track,code,event):
+    asset,horizon=track.split("/")
+    return dict(row,schema=SCHEMA,version=VERSION,asset=asset,horizon=horizon,
+                observed_ts=event["ts"],factor_code=code,source_sha=event["source_sha"],
+                tier_sha=event["tier_sha"],engine_sha=event["engine_sha"])
+
+
+def apply(state, event,lane=DEFAULT):
     """Replay events; decisions and outcomes are first-seen immutable."""
-    if event["schema"] != SCHEMA_ID or event["catalogue_sha"] != CATALOGUE_SHA:
+    if event["schema"] != lane.schema or event["catalogue_sha"] != lane.catalogue_sha:
         raise ValueError("Wrong coverage research version")
     if event["kind"] == "observation":
         if state["observed_at"] is not None and event["ts"] <= state["observed_at"]:
             raise ValueError("Out-of-order coverage observation")
+        sparse=event.get("sparse") is True
+        if sparse and not lane.sparse:
+            raise ValueError("Unexpected sparse coverage event")
+        if sparse:
+            # One event proves the complete input matrix was checked. Rows
+            # that did not change need no repeated encoded factors or masks.
+            for t in state["tracks"].values():
+                t.update(last_seen=event["ts"],observations=t["observations"]+1)
         for track, code, available, row in event["cells"]:
             t = state["tracks"][track]
             available = t["current"] if available is None else available
-            t.update(current=available, ever=hx(mask(t["ever"])|mask(available)), code=code,
-                     last_seen=event["ts"], observations=t["observations"]+1)
+            t.update(current=available, ever=hx(mask(t["ever"])|mask(available)), code=code)
+            if not sparse:
+                t.update(last_seen=event["ts"],observations=t["observations"]+1)
             if row:
+                if sparse:
+                    row=_expand_row(row,track,code,event)
+                    if digest({k:v for k,v in row.items() if k!="id"})!=row["id"]:
+                        raise ValueError("Sparse decision digest mismatch")
                 if mask(row["rules"]) & pending_mask(t):
                     raise ValueError("Duplicate pending window")
                 t["pending"].append(row)
@@ -137,10 +183,10 @@ def apply(state, event):
         raise ValueError("Unknown coverage event")
 
 
-def restore(root):
+def restore(root,lane=DEFAULT):
     path = root/"report.json"
-    state = json.loads(path.read_text()) if path.exists() else fresh_state()
-    if state["schema"] != SCHEMA_ID or state["catalogue_sha"] != CATALOGUE_SHA:
+    state = json.loads(path.read_text()) if path.exists() else fresh_state(lane)
+    if state["schema"] != lane.schema or state["catalogue_sha"] != lane.catalogue_sha:
         raise ValueError("Catalogue changed: use new versioned lane, never reuse evidence")
     # Read only tails after an atomic checkpoint. A missing checkpoint can
     # always be reconstructed from the monthly journal.
@@ -154,14 +200,14 @@ def restore(root):
         with p.open("rb") as f:
             f.seek(offset)
             for line in f:
-                apply(state,json.loads(line))
+                apply(state,json.loads(line),lane)
             state["offsets"][p.name] = f.tell()
     return state
 
 
-def record(root, state, now, event):
-    event = {"schema":SCHEMA_ID, "catalogue_sha":CATALOGUE_SHA, **event}
-    apply(state,event)
+def record(root, state, now, event,lane=DEFAULT):
+    event = {"schema":lane.schema, "catalogue_sha":lane.catalogue_sha, **event}
+    apply(state,event,lane)
     p = root/"events"/(now.strftime("%Y-%m")+".jsonl")
     p.parent.mkdir(parents=True,exist_ok=True)
     with p.open("ab") as f:
@@ -171,7 +217,7 @@ def record(root, state, now, event):
         state["offsets"][p.name] = f.tell()
 
 
-def register(state, cells, now, source_sha, tier_sha, engine_sha):
+def register(state, cells, now, source_sha, tier_sha, engine_sha,lane=DEFAULT):
     ts = int(now.timestamp())
     if state["observed_at"] is not None and ts <= state["observed_at"]:
         return None
@@ -187,7 +233,7 @@ def register(state, cells, now, source_sha, tier_sha, engine_sha):
         if snap["version"]!=VERSION:
             raise ValueError("Wrong factor version")
         code=encoded(snap)
-        available,longs=signals(code)
+        available,longs=signals(code,lane)
         t=state["tracks"][track]
         # An unavailable method has no phantom trade and reserves no slot.
         # It is checked again on the very next observation without waiting
@@ -200,10 +246,17 @@ def register(state, cells, now, source_sha, tier_sha, engine_sha):
                  "factor_code":code,"source_sha":source_sha,"tier_sha":tier_sha,"engine_sha":engine_sha,
                  "evidence_sha":digest(snap["evidence"])}
             row["id"]=digest(row)
+            if lane.sparse:
+                row={k:v for k,v in row.items() if k not in _SHARED_ROW_FIELDS}
         # Unchanged capability masks need not be repeated in the journal.
-        rows.append([track,code,None if available==mask(t["current"]) else hx(available),row])
-    return {"kind":"observation","ts":ts,"source_sha":source_sha,"tier_sha":tier_sha,
-            "engine_sha":engine_sha,"cells":rows}
+        unchanged=available==mask(t["current"])
+        if not lane.sparse or row is not None or not unchanged or code!=t["code"]:
+            rows.append([track,code,None if unchanged else hx(available),row])
+    event={"kind":"observation","ts":ts,"source_sha":source_sha,"tier_sha":tier_sha,
+           "engine_sha":engine_sha,"cells":rows}
+    if lane.sparse:
+        event["sparse"]=True
+    return event
 
 
 def settle(state, now, price_reader):
@@ -227,6 +280,7 @@ def settle(state, now, price_reader):
 
 
 def summary(state):
+    method_count=len(state['methods'])
     result=[]
     for key,t in state["tracks"].items():
         tested=failed=0
@@ -238,16 +292,16 @@ def summary(state):
             priced_samples+=count*n
         current=mask(t["current"])
         pending=pending_mask(t)
-        result.append({"track":key,"registered":len(METHODS),"available_now":current.bit_count(),
-                       "missing_now":len(METHODS)-current.bit_count(),"ever_available":mask(t["ever"]).bit_count(),
-                       "pending":pending.bit_count(),"tested":tested,"never_tested":len(METHODS)-tested,
+        result.append({"track":key,"registered":method_count,"available_now":current.bit_count(),
+                       "missing_now":method_count-current.bit_count(),"ever_available":mask(t["ever"]).bit_count(),
+                       "pending":pending.bit_count(),"tested":tested,"never_tested":method_count-tested,
                        "only_unpriceable":failed,"priced_method_windows":priced_samples,
                        "observations":t["observations"],
                        "missing_factors":[k for k,v in zip(FAMILIES+VARIANTS,t["code"]) if v=="?"]})
     return result
 
 
-def method_details(state, key):
+def method_details(state, key,lane=DEFAULT):
     """Readable method-by-method view with exact missing dependencies."""
     t=state["tracks"][key]
     pending=pending_mask(t)
@@ -262,7 +316,7 @@ def method_details(state, key):
             stats[low.bit_length()-1]=values
             m^=low
     details=[]
-    for i,(name,keys,op,_) in enumerate(CATALOGUE):
+    for i,(name,keys,op,_) in enumerate(lane.catalogue):
         n,bad,long_n,gross=stats[i]
         bit=1<<i
         details.append({"method":name,"available_now":bool(current&bit),"ever_available":bool(ever&bit),
@@ -272,13 +326,15 @@ def method_details(state, key):
     return details
 
 
-def render(state):
+def render(state,lane=DEFAULT):
     tracks=summary(state)
     total=lambda k:sum(t[k] for t in tracks)
     lines=["# Veri eksikleri ve bağımsız ileri test kontrolü","",
-           "Kaynak: her birleşik gözlem · katalog: "+str(len(METHODS))+" yöntem/hücre",
+           "Kaynak: her birleşik gözlem · katalog: "+str(len(state["methods"]))+" yöntem/hücre",
            "",f"Son gözlem (UTC): {datetime.fromtimestamp(state['observed_at'],timezone.utc).isoformat() if state['observed_at'] is not None else 'Henüz yok'}",
            "", "| Ölçüm | Eşleşme |","|---|---:|"]
+    if lane.note:
+        lines[2:2]=[lane.note,""]
     for label,key in [("Kayıtlı","registered"),("Şu anda hesaplanabilir","available_now"),
                       ("Şu anda veri eksik","missing_now"),("En az bir kez hesaplanabilir","ever_available"),
                       ("İleri fiyat bekliyor","pending"),("Gerçek fiyatla sonuçlanmış yöntem","tested"),
@@ -296,11 +352,12 @@ def render(state):
     for t in tracks:
         lines.append("| "+" | ".join(str(t[k]) for k in ("track","registered","available_now","missing_now","pending","tested","never_tested"))+" |")
     lines+=["","## Ayrıntı","",
-            "- [Yöntem listesi, durum grupları ve eksik faktör kodları](state/coverage_forward/report.json)",
-            "- [Değiştirilmeyen gerçek karar ve sonuç kayıtları](state/coverage_forward/events)",
+            f"- [Yöntem listesi, durum grupları ve eksik faktör kodları]({lane.report_root}/report.json)",
+            f"- [Değiştirilmeyen gerçek karar ve sonuç kayıtları]({lane.report_root}/events)",
             "- [Ana durum merkezi](STATUS.md)",
             "- [Gözlem çalışmaları ve hatalar](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml)",
-            "", "Streamlit'te 'Eksik veri ve bağımsız ileri test' alanında varlık/vade seçerek her yöntemin durumunu, eksik faktörünü ve maliyet sonrası getirilerini gör.",""]
+            "", ("Streamlit'te 'Eksik veri ve bağımsız ileri test' alanında varlık/vade seçerek her yöntemin durumunu, eksik faktörünü ve maliyet sonrası getirilerini gör."
+                 if lane is DEFAULT else "Her yöntem için bitmask sonuçları ve eksik faktörler bu rapora bağlı JSON'da tutulur."),""]
     return "\n".join(lines)
 
 
@@ -311,22 +368,22 @@ def atomic(path, content):
 
 
 def run(cells, now, source_sha, tier_sha, engine_sha, *, root=ROOT, report_path=Path("COVERAGE.md"),
-        fixture=False, price_reader=_prices):
+        fixture=False, price_reader=_prices,lane=DEFAULT):
     if fixture:
         return None
     root.mkdir(parents=True,exist_ok=True)
-    state=restore(root)
+    state=restore(root,lane)
     if state["observed_at"] is not None and int(now.timestamp())<=state["observed_at"]:
         atomic(root/"report.json",json.dumps(state,separators=(",",":"),allow_nan=False)+"\n")
-        atomic(report_path,render(state))
+        atomic(report_path,render(state,lane))
         return summary(state)
     # No later available value is allowed to change a frozen decision.
     record_event=settle(state,now,price_reader)
     if record_event:
-        record(root,state,now,record_event)
-    event=register(state,cells,now,source_sha,tier_sha,engine_sha)
+        record(root,state,now,record_event,lane)
+    event=register(state,cells,now,source_sha,tier_sha,engine_sha,lane)
     if event:
-        record(root,state,now,event)
+        record(root,state,now,event,lane)
     atomic(root/"report.json",json.dumps(state,separators=(",",":"),allow_nan=False)+"\n")
-    atomic(report_path,render(state))
+    atomic(report_path,render(state,lane))
     return summary(state)
