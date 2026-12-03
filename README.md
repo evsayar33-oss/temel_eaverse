@@ -120,3 +120,7 @@ sonuç vermiyorsa açıkça ölçülemez. Bu, uzun tarihli PIT backtest değildi
 ### Otomatik repo koruması
 
 Repository Guardian kapasite ve zamanlama denetimini `ops-health/repository-health.json` dosyasına yazar; geçmişi veya kanıtları silmez. State health, son geçerli gerçek gözlem 10 saati geçtiğinde ve son 4 saatte bir deneme ya da aktif iş yoksa yalnız normal Birleşik gözlem akışını tetikler. Tetik kabulü başarılı gözlem değildir; eksik veya bozuk kayıtlar başarılı sayılmaz.
+
+### Teknik × temel ileri deneyleri
+
+[Ayrı kapsama raporu](COVERAGE_CROSS.md) ilk üretim gözleminde oluşturulur. Teknik yön ve fiyat momentumu; tekil akış, z-skor, yüzdelik, AUM, likidite, makro ve pozisyon girdileriyle eşleştirilir. Uyum, karşıtlık ve ters kontroller ayrı dondurulur. Eksik girdi sıfır veya başarısız sayılmaz; sonraki gerçek gözlemde yeniden değerlendirilir. Bu ayrı kanıt defteri mevcut aile defterini değiştirmez ve PAPER veya LIVE izni vermez.

@@ -1,0 +1,71 @@
+"""Crossed methods execute through the real coverage runner and its journal."""
+import json
+from datetime import datetime, timedelta, timezone
+from types import SimpleNamespace
+
+import fusion_coverage as coverage
+from fusion import VERSION, VARIANTS
+from fusion_cross import CROSS, TECHNICAL, FUNDAMENTAL_FAMILIES, FUNDAMENTAL_VARIANTS
+
+
+def cells(tech=1, flow=1):
+    return [SimpleNamespace(asset=k.split("/")[0],horizon=k.split("/")[1],
+                            evidence={"fusion":{"version":VERSION,
+                                                "families":{"flow":flow},
+                                                "variants":{"price_momentum":tech,"robust_z":flow},
+                                                "evidence":{"case":"test"}}})
+            for k in coverage.TRACKS]
+
+
+def test_cross_catalogue_and_execution(tmp_path):
+    specs=CROSS.catalogue
+    assert len(specs)==len(TECHNICAL)*(len(FUNDAMENTAL_FAMILIES)+len(FUNDAMENTAL_VARIANTS))*4
+    assert len(set(r[0] for r in specs))==len(specs)
+    assert set(FUNDAMENTAL_VARIANTS)|set(TECHNICAL)==set(VARIANTS)
+    assert not set(CROSS.methods)&set(coverage.METHODS)
+
+    first=datetime(2026,1,1,12,tzinfo=timezone.utc)
+    root=tmp_path/"cross"
+    report=tmp_path/"cross.md"
+    sha="a"*40
+    kwargs=dict(root=root,lane=CROSS,report_path=report)
+    assert coverage.run(cells(),first,sha,None,sha,fixture=True,**kwargs) is None
+    assert not root.exists() and not report.exists()
+    coverage.run(cells(),first,sha,None,sha,price_reader=lambda *a:[],**kwargs)
+    state=coverage.restore(root,CROSS)
+    key="SPY/4S"
+    assert state["schema"]!=coverage.SCHEMA_ID
+    before=state["tracks"][key]["pending"][0]
+    observed=int(first.timestamp())
+    assert before["observed_ts"]==observed
+    assert before["source_sha"]==sha
+
+    def prices(symbol,*args):
+        return [(observed+3600*i,100.0 if symbol=="SGOV" else 100+i) for i in range(1,6)]
+    coverage.run(cells(flow=None),first+timedelta(hours=6),sha,None,sha,price_reader=prices,**kwargs)
+    after=coverage.restore(root,CROSS)
+    rows={r["method"]:r for r in coverage.method_details(after,key,CROSS)}
+    m=rows["cross:price_momentum:variants:robust_z:confirm"]
+    assert m["priced_windows"]==1 and not m["available_now"] and not m["pending"]
+    assert m["mean_excess_by_cost_bps"]["20"]>0
+    assert rows["cross:price_momentum:variants:robust_z:confirm:reverse"]["mean_excess_by_cost_bps"]["20"]==0
+    assert rows["cross:tier_direction:variants:robust_z:confirm"]["priced_windows"]==0
+    assert "robust_z" in m["missing_factors"]
+    assert not after["paper_approved"] and not after["live_allowed"]
+    # First-seen records stay intact; replay finds the same independent result.
+    journal=root/"events/2026-01.jsonl"
+    assert json.loads(journal.read_text().splitlines()[0])["cells"][coverage.TRACKS.index(key)][3]==before
+    (root/"report.json").unlink()
+    assert coverage.restore(root,CROSS)==after
+
+
+def test_cross_each_decision_operator():
+    from fusion import LONG, REDUCE, WAIT, MISSING
+    specs={r[0]:r for r in CROSS.catalogue}
+    p="cross:price_momentum:families:macro:"
+    snap={"variants":{"price_momentum":-1},"families":{"macro":1}}
+    assert CROSS.decide(snap,specs[p+"confirm"])==WAIT
+    assert CROSS.decide(snap,specs[p+"opposed"])==REDUCE
+    assert CROSS.decide(snap,specs[p+"opposed:reverse"])==LONG
+    snap["families"]={}
+    assert CROSS.decide(snap,specs[p+"opposed"])==MISSING
