@@ -10,7 +10,8 @@ assert not Path("state/fusion_decisions.jsonl").exists()
 assert not Path("state/fusion_outcomes.jsonl").exists()
 assert not Path("state/coverage_cross_v1").exists()
 assert not Path("COVERAGE_CROSS.md").exists()
-assert p["coverage_cross"]["offline"] and not any(p["coverage_cross"]["totals"].values())
+assert p["coverage_cross"]["offline"] and p["coverage_cross"]["status"] == "CROSS_OFFLINE"
+assert "totals" not in p["coverage_cross"]
 assert sum(c["evidence"]["fusion_coverage"]["evaluated"] for c in p["cells"])>10000
 assert any(c["evidence"]["tier1"].get("side") in (-1,1) for c in p["cells"])
 for c in p["cells"]:
