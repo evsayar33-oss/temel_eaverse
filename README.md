@@ -124,3 +124,10 @@ Repository Guardian kapasite ve zamanlama denetimini `ops-health/repository-heal
 ### Teknik × temel ileri deneyleri
 
 [Ayrı kapsama raporu](COVERAGE_CROSS.md) ilk üretim gözleminde oluşturulur. Teknik yön ve fiyat momentumu; tekil akış, z-skor, yüzdelik, AUM, likidite, makro ve pozisyon girdileriyle eşleştirilir. Uyum, karşıtlık ve ters kontroller ayrı dondurulur. Eksik girdi sıfır veya başarısız sayılmaz; sonraki gerçek gözlemde yeniden değerlendirilir. Bu ayrı kanıt defteri mevcut aile defterini değiştirmez ve PAPER veya LIVE izni vermez.
+
+
+## Araştırma kapsamı — ortak Superlab kontrolü
+
+- [Native research Actions](../../actions/workflows/native_strategy_research.yml): `research_scope.json` teknik, temel/olay, hesaplama, yön, işlem, sentez, bağımsız doğrulama ve kapasite boyutlarını ayırır. `IMPLEMENTATION_PRESENT_NOT_TEST_PROOF` gerçek test sonucu değildir.
+- Yerel veri yalnız kendi repo iş akışında; tek gerçek kaynak, sınırlı iş paketleri, mevcut guardian arşivi. PAPER ve LIVE onayından bağımsız.
+- Mevcut kapsam motorları kendi katalog ve ileri kanıt kapılarıyla çalışmaya devam eder.
