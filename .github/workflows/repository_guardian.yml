@@ -5,9 +5,9 @@ on:
   workflow_dispatch:
   push:
     branches: [main, 'fix/repo-guardian-*']
-    paths: ['scripts/repo_guardian.py', 'scripts/resource_probe.py', 'scripts/test_repo_guardian.py', '.github/workflows/repository_guardian.yml']
+    paths: ['pyproject.toml', 'scripts/repo_guardian.py', 'scripts/resource_probe.py', 'scripts/test_repo_guardian.py', '.github/workflows/repository_guardian.yml']
   pull_request:
-    paths: ['scripts/repo_guardian.py', 'scripts/resource_probe.py', 'scripts/test_repo_guardian.py', '.github/workflows/repository_guardian.yml']
+    paths: ['pyproject.toml', 'scripts/repo_guardian.py', 'scripts/resource_probe.py', 'scripts/test_repo_guardian.py', '.github/workflows/repository_guardian.yml']
 permissions:
   contents: read
 concurrency:
