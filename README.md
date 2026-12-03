@@ -116,3 +116,7 @@ yazılır. Araştırma önceden kayıtlı olmadığı için hiçbir geçmiş son
 ileriye dönük kanıt veya terfi olamaz. Yıllık vade için 45 günlük arşiv
 sonuç vermiyorsa açıkça ölçülemez. Bu, uzun tarihli PIT backtest değildir.
 
+
+### Otomatik repo koruması
+
+Repository Guardian kapasite ve zamanlama denetimini `ops-health/repository-health.json` dosyasına yazar; geçmişi veya kanıtları silmez. State health, son geçerli gerçek gözlem 10 saati geçtiğinde ve son 4 saatte bir deneme ya da aktif iş yoksa yalnız normal Birleşik gözlem akışını tetikler. Tetik kabulü başarılı gözlem değildir; eksik veya bozuk kayıtlar başarılı sayılmaz.
