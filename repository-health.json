@@ -1,11 +1,11 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-03T11:36:21.043097+00:00",
+  "observed_at": "2026-12-04T15:23:50.919422+00:00",
   "metrics": {
-    "repository_bytes": 927744,
+    "repository_bytes": 1318912,
     "cache_bytes": 1564429946,
-    "artifact_bytes": 0,
-    "artifact_count": 0,
+    "artifact_bytes": 5599,
+    "artifact_count": 1,
     "release_count": 0,
     "release_asset_bytes": 0
   },
@@ -19,6 +19,8 @@
   "workflow_states": {
     ".github/workflows/ci.yml": "active",
     ".github/workflows/health.yml": "active",
+    ".github/workflows/native_research_scope_ci.yml": "active",
+    ".github/workflows/native_strategy_research.yml": "active",
     ".github/workflows/observe.yml": "active",
     ".github/workflows/repository_guardian.yml": "active",
     "dynamic/dependabot/dependabot-updates": "active"
