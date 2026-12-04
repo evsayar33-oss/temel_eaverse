@@ -1,8 +1,8 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-04T15:23:50.919422+00:00",
+  "observed_at": "2026-12-04T16:37:47.760809+00:00",
   "metrics": {
-    "repository_bytes": 1318912,
+    "repository_bytes": 1320960,
     "cache_bytes": 1564429946,
     "artifact_bytes": 5599,
     "artifact_count": 1,
@@ -14,6 +14,19 @@
   "repaired": [],
   "archives": [],
   "billing_quota": "unknown: account billing permission required",
+  "cache_inventory": {
+    "listed_bytes": 1564429946,
+    "listed_count": 12,
+    "usage_bytes": 1564429946,
+    "difference_bytes": 0,
+    "status": "MATCHED",
+    "families": {
+      "setup-python": {
+        "bytes": 1564429946,
+        "count": 12
+      }
+    }
+  },
   "archive_candidates": 0,
   "archive_pending": 0,
   "workflow_states": {
@@ -24,6 +37,10 @@
     ".github/workflows/observe.yml": "active",
     ".github/workflows/repository_guardian.yml": "active",
     "dynamic/dependabot/dependabot-updates": "active"
+  },
+  "archive_restore": {
+    "status": "NO_ELIGIBLE",
+    "eligible_count": 0
   },
   "operational_warning_budgets": {
     "repository_bytes": 734003200,
