@@ -1,11 +1,11 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-04T16:37:47.760809+00:00",
+  "observed_at": "2026-12-04T17:34:02.245413+00:00",
   "metrics": {
     "repository_bytes": 1320960,
     "cache_bytes": 1564429946,
-    "artifact_bytes": 5599,
-    "artifact_count": 1,
+    "artifact_bytes": 11196,
+    "artifact_count": 2,
     "release_count": 0,
     "release_asset_bytes": 0
   },
