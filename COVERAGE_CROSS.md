@@ -4,19 +4,19 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-04T13:54:49+00:00
+Son gözlem (UTC): 2026-12-04T23:19:44+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 8,820 |
-| Şu anda veri eksik | 22,284 |
-| En az bir kez hesaplanabilir | 9,464 |
-| İleri fiyat bekliyor | 9,464 |
-| Gerçek fiyatla sonuçlanmış yöntem | 0 |
-| Henüz fiyatlı sonucu olmayan | 31,104 |
+| Şu anda hesaplanabilir | 8,796 |
+| Şu anda veri eksik | 22,308 |
+| En az bir kez hesaplanabilir | 9,488 |
+| İleri fiyat bekliyor | 9,292 |
+| Gerçek fiyatla sonuçlanmış yöntem | 1,308 |
+| Henüz fiyatlı sonucu olmayan | 29,796 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 0 |
+| Toplam fiyatlı yöntem-pencere | 1,308 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -27,22 +27,22 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 
 | Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
 |---|---:|---:|---:|---:|---:|---:|
-| SPY/4S | 432 | 124 | 308 | 124 | 0 | 432 |
-| SPY/1G | 432 | 124 | 308 | 132 | 0 | 432 |
-| SPY/1H | 432 | 148 | 284 | 156 | 0 | 432 |
-| SPY/1A | 432 | 148 | 284 | 156 | 0 | 432 |
+| SPY/4S | 432 | 120 | 312 | 120 | 124 | 308 |
+| SPY/1G | 432 | 120 | 312 | 124 | 128 | 304 |
+| SPY/1H | 432 | 136 | 296 | 156 | 0 | 432 |
+| SPY/1A | 432 | 136 | 296 | 156 | 0 | 432 |
 | SPY/3A | 432 | 136 | 296 | 144 | 0 | 432 |
 | SPY/1Y | 432 | 124 | 308 | 132 | 0 | 432 |
-| QQQ/4S | 432 | 124 | 308 | 124 | 0 | 432 |
-| QQQ/1G | 432 | 124 | 308 | 132 | 0 | 432 |
-| QQQ/1H | 432 | 148 | 284 | 156 | 0 | 432 |
-| QQQ/1A | 432 | 128 | 304 | 136 | 0 | 432 |
+| QQQ/4S | 432 | 120 | 312 | 120 | 124 | 308 |
+| QQQ/1G | 432 | 120 | 312 | 124 | 128 | 304 |
+| QQQ/1H | 432 | 116 | 316 | 156 | 0 | 432 |
+| QQQ/1A | 432 | 116 | 316 | 136 | 0 | 432 |
 | QQQ/3A | 432 | 116 | 316 | 124 | 0 | 432 |
 | QQQ/1Y | 432 | 104 | 328 | 112 | 0 | 432 |
 | DIA/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | DIA/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| DIA/1H | 432 | 148 | 284 | 156 | 0 | 432 |
-| DIA/1A | 432 | 148 | 284 | 156 | 0 | 432 |
+| DIA/1H | 432 | 136 | 296 | 156 | 0 | 432 |
+| DIA/1A | 432 | 136 | 296 | 156 | 0 | 432 |
 | DIA/3A | 432 | 136 | 296 | 144 | 0 | 432 |
 | DIA/1Y | 432 | 124 | 308 | 132 | 0 | 432 |
 | IWM/4S | 432 | 0 | 432 | 0 | 0 | 432 |
@@ -64,13 +64,13 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SHY/3A | 432 | 176 | 256 | 184 | 0 | 432 |
 | SHY/1Y | 432 | 164 | 268 | 172 | 0 | 432 |
 | GLD/4S | 432 | 0 | 432 | 0 | 0 | 432 |
-| GLD/1G | 432 | 0 | 432 | 164 | 0 | 432 |
+| GLD/1G | 432 | 0 | 432 | 0 | 164 | 268 |
 | GLD/1H | 432 | 176 | 256 | 184 | 0 | 432 |
 | GLD/1A | 432 | 176 | 256 | 184 | 0 | 432 |
 | GLD/3A | 432 | 176 | 256 | 184 | 0 | 432 |
 | GLD/1Y | 432 | 164 | 268 | 172 | 0 | 432 |
-| SLV/4S | 432 | 156 | 276 | 156 | 0 | 432 |
-| SLV/1G | 432 | 156 | 276 | 164 | 0 | 432 |
+| SLV/4S | 432 | 156 | 276 | 156 | 156 | 276 |
+| SLV/1G | 432 | 156 | 276 | 156 | 164 | 268 |
 | SLV/1H | 432 | 176 | 256 | 184 | 0 | 432 |
 | SLV/1A | 432 | 176 | 256 | 184 | 0 | 432 |
 | SLV/3A | 432 | 176 | 256 | 184 | 0 | 432 |
@@ -83,22 +83,22 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | CPER/1Y | 432 | 112 | 320 | 120 | 0 | 432 |
 | USO/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | USO/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| USO/1H | 432 | 156 | 276 | 164 | 0 | 432 |
+| USO/1H | 432 | 144 | 288 | 164 | 0 | 432 |
 | USO/1A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/3A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/1Y | 432 | 112 | 320 | 120 | 0 | 432 |
-| IBIT/4S | 432 | 160 | 272 | 160 | 0 | 432 |
-| IBIT/1G | 432 | 160 | 272 | 168 | 0 | 432 |
-| IBIT/1H | 432 | 180 | 252 | 196 | 0 | 432 |
-| IBIT/1A | 432 | 180 | 252 | 196 | 0 | 432 |
-| IBIT/3A | 432 | 180 | 252 | 196 | 0 | 432 |
-| IBIT/1Y | 432 | 140 | 292 | 156 | 0 | 432 |
-| ETHA/4S | 432 | 160 | 272 | 160 | 0 | 432 |
-| ETHA/1G | 432 | 160 | 272 | 160 | 0 | 432 |
-| ETHA/1H | 432 | 180 | 252 | 196 | 0 | 432 |
-| ETHA/1A | 432 | 180 | 252 | 196 | 0 | 432 |
-| ETHA/3A | 432 | 172 | 260 | 188 | 0 | 432 |
-| ETHA/1Y | 432 | 140 | 292 | 156 | 0 | 432 |
+| IBIT/4S | 432 | 168 | 264 | 168 | 160 | 272 |
+| IBIT/1G | 432 | 168 | 264 | 168 | 0 | 432 |
+| IBIT/1H | 432 | 188 | 244 | 196 | 0 | 432 |
+| IBIT/1A | 432 | 188 | 244 | 196 | 0 | 432 |
+| IBIT/3A | 432 | 188 | 244 | 196 | 0 | 432 |
+| IBIT/1Y | 432 | 148 | 284 | 156 | 0 | 432 |
+| ETHA/4S | 432 | 168 | 264 | 168 | 160 | 272 |
+| ETHA/1G | 432 | 168 | 264 | 168 | 0 | 432 |
+| ETHA/1H | 432 | 188 | 244 | 196 | 0 | 432 |
+| ETHA/1A | 432 | 188 | 244 | 196 | 0 | 432 |
+| ETHA/3A | 432 | 180 | 252 | 188 | 0 | 432 |
+| ETHA/1Y | 432 | 148 | 284 | 156 | 0 | 432 |
 
 ## Ayrıntı
 
