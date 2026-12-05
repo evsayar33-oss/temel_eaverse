@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-05T12:48:06.457101+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-05T12:49:30.899328+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -13,8 +13,8 @@
 |---|---:|
 | Varlık × vade hücresi | 72 |
 | Kayıtlı sonlu araştırma yöntemi | 2.126 |
-| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 54.554 / 153.072 (%35,6) |
-| Bu gözlemde hesaplanamayan eşleşme | 98.518 |
+| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 58.560 / 153.072 (%38,3) |
+| Bu gözlemde hesaplanamayan eşleşme | 94.512 |
 | Geçmiş arşiv kararları | 418 |
 | Fiyatla eşleşen geçmiş pencere (örtüşme dahil) | 363 |
 | Örtüşmeyen fiyatlı geçmiş pencere | 154 |
@@ -30,12 +30,12 @@
 
 | Vade | Hesaplanabilir / kayıtlı eşleşme | Geçmiş fiyatlı pencere (örtüşmeyen) | Geçmiş yöntem sonucu | İleri çalışma | İleri fiyatlı pencere |
 |---|---:|---:|---:|---:|---:|
-| 4 saat | 5.052 / 25.512 | 88 | 5.470 | 11 | 44 |
-| 1 gün | 5.052 / 25.512 | 55 | 4.414 | 11 | 22 |
-| 1 hafta | 12.934 / 25.512 | 11 | 1.210 | 11 | 0 |
-| 1 ay | 12.164 / 25.512 | 0 | 0 | 11 | 0 |
-| 3 ay | 11.002 / 25.512 | 0 | 0 | 11 | 0 |
-| 1 yıl | 8.350 / 25.512 | 0 | 0 | 11 | 0 |
+| 4 saat | 5.470 / 25.512 | 88 | 5.470 | 11 | 44 |
+| 1 gün | 5.470 / 25.512 | 55 | 4.414 | 11 | 22 |
+| 1 hafta | 13.992 / 25.512 | 11 | 1.210 | 11 | 0 |
+| 1 ay | 12.192 / 25.512 | 0 | 0 | 11 | 0 |
+| 3 ay | 12.050 / 25.512 | 0 | 0 | 11 | 0 |
+| 1 yıl | 9.386 / 25.512 | 0 | 0 | 11 | 0 |
 
 ## 3. Veri eksikleri ve hatalar
 
@@ -48,8 +48,8 @@
 
 | Analiz ailesi | Faktör bulunan hücre | Faktör bulunmayan hücre |
 |---|---:|---:|
-| Sermaye akışı | 56 | 16 |
-| İstatistik | 51 | 21 |
+| Sermaye akışı | 61 | 11 |
+| İstatistik | 55 | 17 |
 | Likidite | 72 | 0 |
 | Makro | 72 | 0 |
 | Pozisyon | 52 | 20 |
@@ -63,9 +63,9 @@
 | Kaynak | Alınan kaydın zamanı |
 |---|---|
 | adaptive | 2026-12-04T21:29:17.894066+00:00 |
-| macro | 2026-12-05T04:36:00.438602+00:00 |
+| macro | 2026-12-05T12:47:59.260383+00:00 |
 | native | 2026-12-04T21:29:17.894066+00:00 |
-| rotation | 2026-12-05T07:53:54.379318+00:00 |
+| rotation | 2026-12-05T12:48:10.517275+00:00 |
 
 ## 4. İleri test ve aday durumu
 

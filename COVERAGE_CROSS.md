@@ -4,15 +4,15 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-05T12:48:06+00:00
+Son gözlem (UTC): 2026-12-05T12:49:30+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 8,884 |
-| Şu anda veri eksik | 22,220 |
-| En az bir kez hesaplanabilir | 9,488 |
-| İleri fiyat bekliyor | 9,300 |
+| Şu anda hesaplanabilir | 9,184 |
+| Şu anda veri eksik | 21,920 |
+| En az bir kez hesaplanabilir | 9,776 |
+| İleri fiyat bekliyor | 9,588 |
 | Gerçek fiyatla sonuçlanmış yöntem | 1,308 |
 | Henüz fiyatlı sonucu olmayan | 29,796 |
 | Yalnız fiyatlanamayan pencere | 0 |
@@ -27,12 +27,12 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 
 | Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
 |---|---:|---:|---:|---:|---:|---:|
-| SPY/4S | 432 | 124 | 308 | 124 | 124 | 308 |
-| SPY/1G | 432 | 124 | 308 | 124 | 128 | 304 |
-| SPY/1H | 432 | 148 | 284 | 156 | 0 | 432 |
-| SPY/1A | 432 | 148 | 284 | 156 | 0 | 432 |
-| SPY/3A | 432 | 136 | 296 | 144 | 0 | 432 |
-| SPY/1Y | 432 | 124 | 308 | 132 | 0 | 432 |
+| SPY/4S | 432 | 156 | 276 | 156 | 124 | 308 |
+| SPY/1G | 432 | 156 | 276 | 156 | 128 | 304 |
+| SPY/1H | 432 | 176 | 256 | 184 | 0 | 432 |
+| SPY/1A | 432 | 176 | 256 | 184 | 0 | 432 |
+| SPY/3A | 432 | 168 | 264 | 176 | 0 | 432 |
+| SPY/1Y | 432 | 144 | 288 | 152 | 0 | 432 |
 | QQQ/4S | 432 | 124 | 308 | 124 | 124 | 308 |
 | QQQ/1G | 432 | 124 | 308 | 124 | 128 | 304 |
 | QQQ/1H | 432 | 128 | 304 | 156 | 0 | 432 |
@@ -41,10 +41,10 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | QQQ/1Y | 432 | 104 | 328 | 112 | 0 | 432 |
 | DIA/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | DIA/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| DIA/1H | 432 | 148 | 284 | 156 | 0 | 432 |
-| DIA/1A | 432 | 148 | 284 | 156 | 0 | 432 |
-| DIA/3A | 432 | 136 | 296 | 144 | 0 | 432 |
-| DIA/1Y | 432 | 124 | 308 | 132 | 0 | 432 |
+| DIA/1H | 432 | 176 | 256 | 184 | 0 | 432 |
+| DIA/1A | 432 | 176 | 256 | 184 | 0 | 432 |
+| DIA/3A | 432 | 168 | 264 | 176 | 0 | 432 |
+| DIA/1Y | 432 | 144 | 288 | 152 | 0 | 432 |
 | IWM/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | IWM/1G | 432 | 0 | 432 | 0 | 0 | 432 |
 | IWM/1H | 432 | 176 | 256 | 184 | 0 | 432 |
@@ -83,7 +83,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | CPER/1Y | 432 | 112 | 320 | 120 | 0 | 432 |
 | USO/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | USO/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| USO/1H | 432 | 144 | 288 | 164 | 0 | 432 |
+| USO/1H | 432 | 164 | 268 | 172 | 0 | 432 |
 | USO/1A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/3A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/1Y | 432 | 112 | 320 | 120 | 0 | 432 |
