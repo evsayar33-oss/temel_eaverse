@@ -10,6 +10,7 @@ import sys
 import os
 
 from usd_fiscal_context import context as usd_fiscal_context
+from usd_regime_context import context as usd_regime_context
 from engine import build_matrix, summary, observed_market_regime
 from sources import load_bundle, git_sha
 from storage import persist, load_latest
@@ -67,6 +68,7 @@ def main() -> None:
     parser.add_argument("--radar-dir", type=Path)
     parser.add_argument("--tier-dir", type=Path)
     parser.add_argument("--superlab-dir", type=Path)
+    parser.add_argument("--regime-audit-dir", type=Path)
     parser.add_argument("--exporter-dir", type=Path)
     parser.add_argument("--offline", action="store_true", help="Never register or settle synthetic/local fixtures")
     parser.add_argument("--as-of", help="Fixed timestamp for offline reproduction only")
@@ -115,6 +117,7 @@ def main() -> None:
     latest["source_context"]={"macro_expectations":macro_context.get("expectations",{}),
                               "note":"Published level/snapshot context only; not a tested directional change unless specified in the factor."}
     latest["source_context"]["usd_fiscal_stablecoin"]=usd_fiscal_context(args.radar_dir,observed_at,bundle.get("source_sha"),offline=offline)
+    latest["source_context"]["usd_regime_v2"]=usd_regime_context(args.radar_dir,args.regime_audit_dir,observed_at,bundle.get("source_sha"),offline=offline)
     latest["methods_legacy_archive"]=latest.pop("methods")
     from fusion import FAMILIES
     latest["methods"]= [{"method_id":family,"status":"REGISTERED_FAMILY_SHADOW_ONLY"} for family in FAMILIES]
