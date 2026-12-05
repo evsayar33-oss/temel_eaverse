@@ -27,7 +27,7 @@ jobs:
       - name: Start bounded resource telemetry
         continue-on-error: true
         run: python3 scripts/resource_probe.py start
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.11'
       - name: Acquire immutable quant_superlab research adapter (read-only)
