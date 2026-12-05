@@ -8,6 +8,7 @@ on:
       - 'archive_replay.py'
       - 'engine.py'
       - 'run.py'
+      - 'usd_regime_context.py'
       - 'status_report.py'
       - 'sources.py'
       - '.github/workflows/observe.yml'
@@ -57,12 +58,20 @@ jobs:
           path: .inputs/superlab
           persist-credentials: false
           sparse-checkout: research/portfolio_qualification
+      - uses: actions/checkout@v4
+        with:
+          repository: evsayar33-oss/quant_superlab
+          ref: main
+          path: .inputs/regime-audit
+          persist-credentials: false
+          sparse-checkout: decisions/usd/fiscal_regime_audit.json
+          sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: pip
       - run: pip install -e .
-      - run: python run.py --radar-dir .inputs/radar --exporter-dir .inputs/exporter --tier-dir .inputs/tier --superlab-dir .inputs/superlab
+      - run: python run.py --radar-dir .inputs/radar --exporter-dir .inputs/exporter --tier-dir .inputs/tier --superlab-dir .inputs/superlab --regime-audit-dir .inputs/regime-audit
       - name: Persist new observation only when changed
         run: |
           git config user.name github-actions[bot]
