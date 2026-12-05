@@ -100,8 +100,26 @@ class Incidents(unittest.TestCase):
 
     def test_inbox_only_data_paths(self):
         event = {"ref":"refs/heads/ops-critical","commits":[{"added":[c.PREFIX+IDENT+".json","scripts/x.py"]}]}
-        self.assertEqual(c.inbox_paths(event),[c.PREFIX+IDENT+".json"])
-        with self.assertRaises(ValueError): c.inbox_paths(dict(event,ref="refs/heads/main"))
+        self.assertEqual(c.inbox_paths(event, REPO),[c.PREFIX+IDENT+".json"])
+        with self.assertRaises(ValueError): c.inbox_paths(dict(event,ref="refs/heads/main"), REPO)
+
+    def test_inbox_resolves_omitted_push_file_lists(self):
+        sha = "b" * 40
+        path = c.PREFIX + IDENT + ".json"
+        event = {"ref": "refs/heads/ops-critical", "commits": [{"id": sha}]}
+        files = [{"filename": path, "status": "modified"},
+                 {"filename": c.PREFIX + "c" * 24 + ".json", "status": "removed"},
+                 {"filename": "other.json", "status": "added"}]
+        with patch.object(c.guardian, "paged", return_value=files) as paged:
+            self.assertEqual(c.inbox_paths(event, REPO), [path])
+        paged.assert_called_once_with(f"repos/{REPO}/commits/{sha}", "files")
+
+    def test_inbox_rejects_invalid_commit_without_querying_api(self):
+        event = {"ref": "refs/heads/ops-critical", "commits": [{"id": "../main"}]}
+        with patch.object(c.guardian, "paged") as paged:
+            with self.assertRaisesRegex(ValueError, "invalid inbox commit"):
+                c.inbox_paths(event, REPO)
+        paged.assert_not_called()
     def test_telegram_failure_sanitized(self):
         with patch.object(c,"urlopen",side_effect=TimeoutError("secret token")):
             self.assertEqual(c.telegram(incident(),"123:x","123"),("UNKNOWN",None))

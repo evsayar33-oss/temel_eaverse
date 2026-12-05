@@ -162,12 +162,22 @@ def record(incident, repo, now, read=read_json, write=write_json, send=telegram,
     write(repo, path, receipt)
     return receipt
 
-def inbox_paths(event):
+def inbox_paths(event, repo):
     if event.get("ref") != "refs/heads/" + INBOX:
         raise ValueError("not the isolated inbox")
     paths = set()
     for commit in event.get("commits", []):
-        for path in commit.get("added", []) + commit.get("modified", []):
+        if "added" in commit or "modified" in commit:
+            changed = commit.get("added", []) + commit.get("modified", [])
+        else:
+            # GitHub Actions may omit file lists from push commits.
+            sha = commit.get("id", "")
+            if not re.fullmatch(r"[0-9a-f]{40}", sha):
+                raise ValueError("invalid inbox commit")
+            files = guardian.paged(f"repos/{repo}/commits/{sha}", "files")
+            changed = [item["filename"] for item in files
+                       if item["status"] in {"added", "modified", "renamed", "copied", "changed"}]
+        for path in changed:
             if re.fullmatch(re.escape(PREFIX) + r"[0-9a-f]{24}\.json", path):
                 paths.add(path)
     if not 1 <= len(paths) <= 10:
@@ -232,7 +242,7 @@ def main():
     sha = event["after"]
     if not re.fullmatch(r"[0-9a-f]{40}", sha):
         raise ValueError("invalid commit")
-    for path in inbox_paths(event):
+    for path in inbox_paths(event, repo):
         ident = Path(path).stem
         # Reject stale events that no longer match current episode. Never execute inbox code.
         pinned = read_json(repo, sha, path)
