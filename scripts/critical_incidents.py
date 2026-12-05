@@ -174,13 +174,19 @@ def inbox_paths(event):
         raise ValueError("expected one to ten incident files")
     return sorted(paths)
 
-def guardian_transition(previous, repo, run_id, success, now):
+def guardian_transition(previous, repo, run_id, success, now, *, run_number=None):
     """Two distinct failed audits are critical; same run retry isn't another
     failure. A successful current audit closes the episode without Telegram."""
     previous = previous or {}
+    last_run_number = previous.get("last_run_number")
+    if run_number is not None and last_run_number is not None and run_number < last_run_number:
+        # A manual retry of an older run must not change a newer incident.
+        return previous, None
     if previous.get("last_run_id") == run_id and not success:
         return previous, previous.get("open_incident")
     state = {"last_run_id": run_id, "failures": 0, "open_incident": None}
+    if run_number is not None:
+        state["last_run_number"] = run_number
     incident = previous.get("open_incident")
     if success:
         return state, dict(incident, state="RESOLVED", observed_at_utc=now.isoformat()) if incident else None
@@ -203,16 +209,21 @@ def main():
         run_id = os.environ["GITHUB_RUN_ID"]
         if not run_id.isdigit():
             raise ValueError("invalid run id")
+        run_number = int(os.environ["GITHUB_RUN_NUMBER"])
+        if run_number < 1:
+            raise ValueError("invalid run number")
         outcome = os.environ["GUARDIAN_OUTCOME"]
         if outcome not in ("success", "failure"):
             return 0
         old = read_json(repo, guardian.STATUS_BRANCH, STATE)
-        new, incident = guardian_transition(old, repo, run_id, outcome == "success", now)
+        new, incident = guardian_transition(
+            old, repo, run_id, outcome == "success", now, run_number=run_number
+        )
         # Keep open episode across retries until receipt is safely finalized.
         if incident:
             result = record(incident, repo, now)
             print("CRITICAL_INCIDENT", result["incident"]["incident_id"], result["delivery"])
-        if old != new and (new["failures"] or (old or {}).get("failures")):
+        if old != new:
             write_json(repo, STATE, new)
         return 0
     if sys.argv[1:] != ["--inbox"]:

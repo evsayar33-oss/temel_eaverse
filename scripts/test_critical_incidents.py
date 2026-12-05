@@ -81,6 +81,23 @@ class Incidents(unittest.TestCase):
         state,i = c.guardian_transition(state,REPO,"14",True,NOW)
         self.assertEqual(i["state"],"RESOLVED")
         self.assertEqual(state["failures"],0)
+    def test_guardian_ignores_out_of_order_reruns(self):
+        transition = c.guardian_transition
+        state, _ = transition({}, REPO, "11", False, NOW, run_number=1)
+        state, incident = transition(state, REPO, "12", False, NOW, run_number=2)
+        self.assertIsNotNone(incident)
+        self.assertEqual(transition(state, REPO, "11", True, NOW, run_number=1), (state, None))
+        latest, _ = transition(state, REPO, "13", True, NOW, run_number=3)
+        self.assertEqual(transition(latest, REPO, "12", False, NOW, run_number=2), (latest, None))
+        self.assertEqual(latest["failures"], 0)
+
+    def test_guardian_accepts_state_without_run_number(self):
+        transition = c.guardian_transition
+        state, _ = transition({}, REPO, "11", False, NOW)
+        latest, incident = transition(state, REPO, "12", False, NOW, run_number=2)
+        self.assertEqual(latest["last_run_number"], 2)
+        self.assertEqual(incident["reason"], "GUARDIAN_FAILED")
+
     def test_inbox_only_data_paths(self):
         event = {"ref":"refs/heads/ops-critical","commits":[{"added":[c.PREFIX+IDENT+".json","scripts/x.py"]}]}
         self.assertEqual(c.inbox_paths(event),[c.PREFIX+IDENT+".json"])
