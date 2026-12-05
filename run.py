@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 import sys
 import os
 
+from usd_fiscal_context import context as usd_fiscal_context
 from engine import build_matrix, summary, observed_market_regime
 from sources import load_bundle, git_sha
 from storage import persist, load_latest
@@ -113,6 +114,7 @@ def main() -> None:
     macro_context,_=source(bundle,"macro",observed_at,10)
     latest["source_context"]={"macro_expectations":macro_context.get("expectations",{}),
                               "note":"Published level/snapshot context only; not a tested directional change unless specified in the factor."}
+    latest["source_context"]["usd_fiscal_stablecoin"]=usd_fiscal_context(args.radar_dir,observed_at,bundle.get("source_sha"),offline=offline)
     latest["methods_legacy_archive"]=latest.pop("methods")
     from fusion import FAMILIES
     latest["methods"]= [{"method_id":family,"status":"REGISTERED_FAMILY_SHADOW_ONLY"} for family in FAMILIES]
