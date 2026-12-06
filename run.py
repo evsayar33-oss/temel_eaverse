@@ -112,6 +112,15 @@ def main() -> None:
     latest["coverage_forward"]={"tracks":coverage_tracks or [],"research_only":True,"offline":offline}
     latest["coverage_cross"]=cross_summary(cells,observed_at,bundle.get("source_sha"),tier.get("_source_sha"),
                                           engine_sha,offline=offline,prices=prices)
+    latest["native_etf_research"]={"status":"OFFLINE","research_only":True}
+    if not offline:
+        try:
+            from native_etf_research import observe as observe_native
+            latest["native_etf_research"]=observe_native(cells,observed_at,bundle.get("source_sha"),
+                tier.get("_source_sha"),engine_sha,prices)
+        except Exception as exc:
+            latest["native_etf_research"]={"status":"UNVERIFIED","research_only":True,
+                                           "reason":type(exc).__name__}
     latest["archive_replay"]={k:v for k,v in archived.items() if k!="tracks"}
     macro_context,_=source(bundle,"macro",observed_at,10)
     latest["source_context"]={"macro_expectations":macro_context.get("expectations",{}),

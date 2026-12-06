@@ -16,6 +16,26 @@ jobs:
           cache: pip
       - run: pip install -e '.[test]'
       - run: pytest
+      - name: Verify native unmapped ETF historical reference pairs (read-only)
+        if: startsWith(github.ref, 'refs/heads/fix/native-etf-') || startsWith(github.head_ref, 'fix/native-etf-')
+        run: |
+          python - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from time import time
+          from config import ASSETS
+          from forward import _prices
+          from native_etf_research import signal
+          now=int(time())
+          symbols=[a.symbol for a in ASSETS if a.tier1_key is None]
+          def check(sym):
+              bars=_prices(sym,now-7*86400,now,"1h")
+              known=max((ts for ts,_ in bars),default=0)
+              matched=[h for h in (4,24) if signal(bars,h,known,known)]
+              print("DIRECT_HISTORICAL_ETF_REFERENCE",sym,len(bars),matched)
+              return bool(matched)
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              assert sum(pool.map(check,symbols))>=3, "Too few native ETF reference pairs"
+          PY
 
   integration:
     runs-on: ubuntu-latest
