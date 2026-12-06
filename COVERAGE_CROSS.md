@@ -4,13 +4,13 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-06T15:55:08+00:00
+Son gözlem (UTC): 2026-12-06T16:42:40+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 8,292 |
-| Şu anda veri eksik | 22,812 |
+| Şu anda hesaplanabilir | 8,412 |
+| Şu anda veri eksik | 22,692 |
 | En az bir kez hesaplanabilir | 9,776 |
 | İleri fiyat bekliyor | 9,588 |
 | Gerçek fiyatla sonuçlanmış yöntem | 1,308 |
@@ -88,17 +88,17 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | USO/3A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/1Y | 432 | 112 | 320 | 120 | 0 | 432 |
 | IBIT/4S | 432 | 0 | 432 | 168 | 160 | 272 |
-| IBIT/1G | 432 | 156 | 276 | 168 | 0 | 432 |
-| IBIT/1H | 432 | 176 | 256 | 196 | 0 | 432 |
-| IBIT/1A | 432 | 176 | 256 | 196 | 0 | 432 |
-| IBIT/3A | 432 | 176 | 256 | 196 | 0 | 432 |
-| IBIT/1Y | 432 | 136 | 296 | 156 | 0 | 432 |
+| IBIT/1G | 432 | 168 | 264 | 168 | 0 | 432 |
+| IBIT/1H | 432 | 188 | 244 | 196 | 0 | 432 |
+| IBIT/1A | 432 | 188 | 244 | 196 | 0 | 432 |
+| IBIT/3A | 432 | 188 | 244 | 196 | 0 | 432 |
+| IBIT/1Y | 432 | 148 | 284 | 156 | 0 | 432 |
 | ETHA/4S | 432 | 0 | 432 | 168 | 160 | 272 |
-| ETHA/1G | 432 | 156 | 276 | 168 | 0 | 432 |
-| ETHA/1H | 432 | 176 | 256 | 196 | 0 | 432 |
-| ETHA/1A | 432 | 176 | 256 | 196 | 0 | 432 |
-| ETHA/3A | 432 | 168 | 264 | 188 | 0 | 432 |
-| ETHA/1Y | 432 | 136 | 296 | 156 | 0 | 432 |
+| ETHA/1G | 432 | 168 | 264 | 168 | 0 | 432 |
+| ETHA/1H | 432 | 188 | 244 | 196 | 0 | 432 |
+| ETHA/1A | 432 | 188 | 244 | 196 | 0 | 432 |
+| ETHA/3A | 432 | 180 | 252 | 188 | 0 | 432 |
+| ETHA/1Y | 432 | 148 | 284 | 156 | 0 | 432 |
 
 ## Ayrıntı
 
