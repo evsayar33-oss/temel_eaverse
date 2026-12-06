@@ -70,3 +70,24 @@ def test_robust_z_new_forward_only_and_stale_or_rounded_blocked():
     assert signal(datetime(2026,12,10,tzinfo=timezone.utc))=="REQUIRES_HISTORY"
     source["provider"]="FARSIDE_DAILY"
     assert signal()=="REQUIRES_HISTORY"
+
+
+def test_horizon_recovers_from_one_fresh_source_without_overwriting_present():
+    from datetime import datetime,timezone
+    radar,tier=fixtures()
+    record=radar["continuity"]["assets"]["SPY"]
+    record["candidates"]=[
+        {"symbol":"SPY","provider":"ETFIQ_HISTORY","status":"OBSERVED","stale":False,
+         "flow_asof":"2026-11-25","daily_count":255,"daily_flow_usd":999,
+         "horizons":{"1Y":{"net_usd_m":-21,"reference_count":5}}},
+        {"symbol":"SPY","provider":"STALE","status":"STALE_REFERENCE","stale":True,
+         "flow_asof":"2026-11-25","horizons":{"3A":{"net_usd_m":11}}},
+        {"symbol":"QQQ","provider":"OTHER","status":"OBSERVED","stale":False,
+         "flow_asof":"2026-11-25","horizons":{"3A":{"net_usd_m":11}}},
+        {"symbol":"SPY","provider":"FUTURE","status":"OBSERVED","stale":False,
+         "flow_asof":"2026-11-27","horizons":{"3A":{"net_usd_m":11}}}
+    ]
+    cells={(c.asset,c.horizon):c for c in build_matrix(radar,tier,observed_at=datetime(2026,11,26,tzinfo=timezone.utc))}
+    assert cells["SPY","1Y"].flow_usd_m==-21
+    assert cells["SPY","1G"].flow_usd_m==2
+    assert cells["SPY","3A"].flow_usd_m is None
