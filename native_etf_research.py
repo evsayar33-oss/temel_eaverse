@@ -15,7 +15,7 @@ import json
 from config import ASSETS
 from fusion import digest
 from fusion_cross import CROSS, decide
-from fusion_coverage import CoverageLane, run
+from fusion_coverage import CoverageLane, run, atomic
 
 ROOT = Path("state/coverage_native_etf_v1")
 REPORT = Path("COVERAGE_NATIVE_ETF.md")
@@ -86,6 +86,22 @@ def collect(cells, cutoff, price_reader, clock=lambda:datetime.now(timezone.utc)
     return adjusted,seen,receipts
 
 
+def scoped_report(tracks):
+    scoped=[r for r in tracks if r["track"].split("/",1)[1] in HOURS]
+    fields=("registered","available_now","missing_now","pending","tested","priced_method_windows")
+    totals={key:sum(r[key] for r in scoped) for key in fields}
+    lines=["# Doğrudan ETF araştırma kapsamı","",LANE.note,"",
+           "Yalnız 24 kısa vade hücresi sayılır; ortak defterin diğer 48 boş hücresi kapsam dışıdır.",
+           "SGOV nakit kontrolüdür. Sonuçlar işlem onayı değildir.","",
+           "| Hücre | Yöntem | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Fiyatlı pencere |",
+           "|---|---:|---:|---:|---:|---:|---:|"]
+    for row in scoped:
+        lines.append("| "+" | ".join(str(row[k]) for k in ("track",)+fields)+" |")
+    lines.append("| Toplam | "+" | ".join(str(totals[k]) for k in fields)+" |")
+    lines.append("\n[Kanıt defteri]("+ROOT.as_posix()+"/report.json).")
+    return totals,"\n".join(lines)+"\n"
+
+
 def observe(cells, cutoff, source_sha, tier_sha, engine_sha, price_reader):
     adjusted,seen,receipts=collect(cells,cutoff,price_reader)
     ROOT.mkdir(parents=True,exist_ok=True)
@@ -99,9 +115,11 @@ def observe(cells, cutoff, source_sha, tier_sha, engine_sha, price_reader):
         with path.open("x",encoding="utf-8") as f:json.dump(data,f,allow_nan=False)
     tracks=run(adjusted,seen,source_sha,tier_sha,engine_sha,root=ROOT,report_path=REPORT,
                price_reader=price_reader,lane=LANE)
+    totals,report=scoped_report(tracks)
+    atomic(REPORT,report)
     return {"schema":LANE.schema,"status":"OBSERVED" if any(v is not None for v in receipts.values()) else "NO_FRESH_NATIVE_REFERENCE",
             "receipt":path.as_posix(),
             "observed_at":seen.isoformat(),"native_available":sum(v is not None for v in receipts.values()),
             "native_expected":len(receipts),"catalogue_per_cell":len(CATALOG),
             "research_only":True,"paper_approved":False,"live_allowed":False,
-            "available_method_cells":sum(r["available_now"] for r in tracks)}
+            "method_cells":totals}

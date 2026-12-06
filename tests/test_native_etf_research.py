@@ -6,7 +6,7 @@ from copy import deepcopy
 from config import ASSETS,HORIZONS
 from fusion import VERSION,FAMILIES,VARIANTS
 from fusion_coverage import fresh_state,register
-from native_etf_research import signal,collect,LANE
+from native_etf_research import signal,collect,LANE,scoped_report
 
 @dataclass(frozen=True)
 class Cell:
@@ -45,3 +45,11 @@ class NativeETF(unittest.TestCase):
         dated={r[0] for r in reg["cells"] if r[3] is not None}
         self.assertEqual(dated,{"DIA/4S","DIA/1G"})
         self.assertTrue(all(x[0].startswith("native_etf_open_return:") for x in LANE.catalogue))
+
+    def test_out_of_scope_horizons_not_counted_as_missing(self):
+        def row(track):
+            return {"track":track,"registered":216,"available_now":0,"missing_now":216,
+                    "pending":0,"tested":0,"priced_method_windows":0}
+        sums,md=scoped_report([row("DIA/4S"),row("DIA/1Y")])
+        self.assertEqual(sums["registered"],216)
+        self.assertNotIn("DIA/1Y",md)
