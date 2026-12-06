@@ -106,7 +106,7 @@ def main() -> None:
                          "source_unavailable":bundle.get("unavailable",{}),"offline":offline}
     persist(cells,meta)
     latest=load_latest()
-    latest["controls"]=build_research_controls(radar,tier,cells,latest.get("methods",[]))
+    latest["controls"]=build_research_controls(radar,tier,cells,latest.get("methods",[]),observed_at)
     latest["controls"]["promotion"]={"status":"RESEARCH_ONLY","reason":"Only locked matched holdouts can request independent review; no automatic live/paper approval"}
     latest["fusion_research"]=research
     latest["coverage_forward"]={"tracks":coverage_tracks or [],"research_only":True,"offline":offline}

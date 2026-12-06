@@ -70,19 +70,44 @@ def source(bundle, name, now, max_days):
 
 
 def selected_flow(radar,symbol,horizon,now):
-    selected=(((radar.get("continuity") or {}).get("assets") or {}).get(symbol) or {}).get("selected") or {}
+    record=(((radar.get("continuity") or {}).get("assets") or {}).get(symbol) or {})
     seen=stamp(radar.get("seen_at"))
-    if (seen is None or seen>now or selected.get("status")!="OBSERVED"
-            or selected.get("stale") is not False or not fresh(selected.get("flow_asof"),now,7)):
+    if seen is None or not 0 <= (now-seen).total_seconds() <= 7*86400:
         return {},{}
-    # Latest published daily flow is context for 4h; never an intraday flow.
-    if horizon in ("4S","1G"):
-        row=dict(selected.get("daily_observation") or {})
-        v=selected.get("daily_flow_usd")
-        row["net_usd_m"]=v/1e6 if num(v) else None
-    else:
-        row=dict((selected.get("horizons") or {}).get(horizon) or {})
-    return selected,row
+
+    def usable(item):
+        if (not isinstance(item,dict) or item.get("status")!="OBSERVED"
+                or item.get("stale") is not False or not fresh(item.get("flow_asof"),now,7)
+                or not fresh(item.get("flow_asof"),seen,7)):
+            return {},{}
+        if item.get("symbol") not in (None,symbol):
+            return {},{}
+        if horizon in ("4S","1G"):
+            row=dict(item.get("daily_observation") or {})
+            v=item.get("daily_flow_usd")
+            row["net_usd_m"]=v/1e6 if num(v) else None
+        else:
+            row=dict((item.get("horizons") or {}).get(horizon) or {})
+        return (item,row) if num(row.get("net_usd_m")) else ({},{})
+
+    # Preserve the selected source whenever it has the requested horizon.
+    # Otherwise use ONE valid source-native candidate for the entire horizon,
+    # never construct a longer window by stitching observations.
+    selected,row=usable(record.get("selected"))
+    if selected:
+        return selected,row
+    alternatives=[]
+    for item in record.get("candidates") or []:
+        if not isinstance(item,dict) or item.get("symbol")!=symbol or not item.get("provider"):
+            continue
+        selected,row=usable(item)
+        if selected:
+            alternatives.append((selected,row))
+    if not alternatives:
+        return {},{}
+    return max(alternatives,key=lambda x:(x[0]["flow_asof"],
+                                           x[0].get("daily_count") or 0,
+                                           x[0]["provider"]))
 
 
 def tier_direction(tier,key,horizon,now):

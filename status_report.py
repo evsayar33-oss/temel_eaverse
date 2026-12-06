@@ -77,6 +77,9 @@ def render(payload,history):
               f"- **Kayıtlı kaynak kalite kontrolü:** {clean(quality.get('status'))}.",
               f"- **Bağımsız kaynak karşılaştırması:** {clean(corroboration.get('status'))}.",
               "- **Gerçek iş akışı hataları:** [Gözlem geçmişi]("+ROOT_URL+"/actions/workflows/observe.yml) · [Sağlık denetimi]("+ROOT_URL+"/actions/workflows/health.yml) · [CI]("+ROOT_URL+"/actions/workflows/ci.yml) · [Radar çalışmaları]("+RADAR_URL+"/actions). Kırmızı çalışma iş akışı başarısızlığıdır (kod, kaynak erişimi veya zamanlama); bu rapor yalnızca son kayıtlı durumu gösterir."]
+    if "flow_horizons_available" in quality:
+        lines += [f"- **Güncel birincil akış:** {n(quality.get('primary_current'))} / {n(quality.get('primary_expected'))} fon.",
+                  f"- **Doğrulanmış akış vadeleri:** {n(quality.get('flow_horizons_available'))} / {n(quality.get('flow_horizons_expected'))}; alternatif gözlemler dahil, 4 saatlik akış iddiası yok."]
     if issues or missing:
         lines += ["","**Açık veri/teyit uyarıları:**"] + [f"- {clean(x)}" for x in issues]+[f"- {clean(k)}: {clean(v)}" for k,v in sorted(missing.items())]
     else:
