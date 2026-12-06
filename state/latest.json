@@ -3,11 +3,11 @@
     "cell_count": 72,
     "expected_cell_count": 72,
     "radar_observed": 61,
-    "tier1_observed": 5,
+    "tier1_observed": 10,
     "observable_cells": 72,
     "proven_cells": 0,
     "source_as_of": "2026-12-06T16:36:45.145947+00:00",
-    "observed_at": "2026-12-06T16:42:40.624408+00:00",
+    "observed_at": "2026-12-06T22:49:49.868643+00:00",
     "market_regime": {
       "regime": "DOWN",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
@@ -19,7 +19,7 @@
     "fusion_registered": 11,
     "fusion_settled": 0,
     "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-    "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32",
+    "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123",
     "source_manifest": {
       "rotation": {
         "observed_at": "2026-12-06T16:36:45.145947+00:00",
@@ -57,334 +57,6 @@
       "flow_percentile": 13.5,
       "flow_pressure_pct": null,
       "reference_count": 52,
-      "tier1_status": "VADE YOK",
-      "tier1_n": 0,
-      "tier1_hit": null,
-      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
-      "as_of": "2026-12-06T16:36:45.145947+00:00",
-      "evidence": {
-        "radar": {
-          "strength": "Yatay",
-          "magnitude_percentile": 13.5,
-          "reference_count": 52,
-          "robust_z_signed": 0.060943,
-          "robust_z_reference_count": 52,
-          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "flow_aum_pct": 0.0982794441432667,
-          "aum_asof": "2026-12-02",
-          "net_usd_m": 775.601334
-        },
-        "tier1": {},
-        "tier1_key": "SPX",
-        "fusion": {
-          "version": "CAPITAL_FUSION_V1",
-          "families": {
-            "flow": 1,
-            "statistics": 0,
-            "liquidity": 1,
-            "macro": -1,
-            "position": 1,
-            "rotation": null,
-            "technical": null,
-            "native": null,
-            "regime": -1
-          },
-          "variants": {
-            "flow_percentile": 0,
-            "directional_pressure": null,
-            "flow_aum": 0,
-            "pct60": 0,
-            "pct90": 0,
-            "pressure40": null,
-            "aum025": 0,
-            "robust_z": 0,
-            "signed_z": null,
-            "ewma_z": null,
-            "acceleration": null,
-            "persistence": null,
-            "robust_z15": 0,
-            "macro_FORTREASNET69995": 1,
-            "macro_FORLTEQTYNET69995": -1,
-            "macro_FORLTCORPNET69995": -1,
-            "macro_DTWEXBGS": -1,
-            "macro_DEXJPUS": null,
-            "macro_DEXUSEU": null,
-            "macro_M2SL": 1,
-            "macro_TOTLL": 1,
-            "macro_DRTSCILM": 1,
-            "macro_BAMLH0A0HYM2": 0,
-            "macro_VIXCLS": 1,
-            "macro_NFCI": 1,
-            "macro_DCOILBRENTEU": -1,
-            "macro_DHHNGSP": 1,
-            "macro_IR": 1,
-            "macro_CPIAUCSL": 1,
-            "macro_CPILFESL": 1,
-            "macro_PCEPILFE": 1,
-            "macro_PCEPI": 1,
-            "macro_PPIACO": -1,
-            "macro_CES0500000003": 1,
-            "macro_T5YIE": -1,
-            "macro_DGS2": 0,
-            "macro_DFII10": 1,
-            "macro_DFF": 0,
-            "macro_BOPGIMP": 1,
-            "macro_BOPGEXP": 1,
-            "fed_futures_change": -1,
-            "cot_anomaly": null,
-            "cross_rank": null,
-            "tier_direction": null,
-            "price_momentum": null,
-            "funding_contrarian": null,
-            "native_basis": null,
-            "native_inventory": null,
-            "native_curve": null
-          },
-          "evidence": {
-            "flow": {
-              "source": "GCR_SELECTED_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-03",
-              "provider": "ETFIQ_HISTORY",
-              "context_horizon": "1G",
-              "net_usd_m": 775.601334,
-              "percentile": 13.5,
-              "pressure": null,
-              "flow_aum_pct": 0.0982794441432667
-            },
-            "statistics": {
-              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "selected_flow_date": "2026-12-03",
-              "adaptive_date": "2026-12-03",
-              "robust_z": 0.060943,
-              "adaptive": {}
-            },
-            "liquidity": {
-              "source": "GCR_FRED_LIQUIDITY",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "lookback_context": "1A",
-              "changes": {
-                "M2SL": 0.5061,
-                "TOTLL": 0.4949,
-                "DRTSCILM": 1.7
-              },
-              "periods": {
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01"
-              },
-              "hypothesis": "more liquidity supports risk assets; test, not fact"
-            },
-            "macro": {
-              "source": "GCR_MACRO",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "FORTREASNET69995": 18821.0,
-                "FORLTEQTYNET69995": -82814.0,
-                "FORLTCORPNET69995": -22066.0,
-                "DTWEXBGS": -0.0929,
-                "DEXJPUS": null,
-                "DEXUSEU": null,
-                "M2SL": 0.5061,
-                "TOTLL": 0.1517,
-                "DRTSCILM": 1.7,
-                "BAMLH0A0HYM2": 0.0,
-                "VIXCLS": 0.08,
-                "NFCI": 0.013,
-                "DCOILBRENTEU": -0.8575,
-                "DHHNGSP": 1.2903,
-                "IR": 1.0512,
-                "CPIAUCSL": 0.3503,
-                "CPILFESL": 0.2963,
-                "PCEPILFE": 0.2925,
-                "PCEPI": 0.3175,
-                "PPIACO": -0.1875,
-                "CES0500000003": 0.2104,
-                "T5YIE": -3.0,
-                "DGS2": 0.0,
-                "DFII10": 4.0,
-                "DFF": 0.0,
-                "BOPGIMP": 1.2853,
-                "BOPGEXP": 2.4863
-              },
-              "periods": {
-                "FORTREASNET69995": "2026-09-01",
-                "FORLTEQTYNET69995": "2026-09-01",
-                "FORLTCORPNET69995": "2026-09-01",
-                "DTWEXBGS": "2026-11-27",
-                "DEXJPUS": "2026-11-23",
-                "DEXUSEU": "2026-11-23",
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "VIXCLS": "2026-12-03",
-                "NFCI": "2026-11-27",
-                "DCOILBRENTEU": "2026-12-01",
-                "DHHNGSP": "2026-12-01",
-                "IR": "2026-10-01",
-                "CPIAUCSL": "2026-10-01",
-                "CPILFESL": "2026-10-01",
-                "PCEPILFE": "2026-10-01",
-                "PCEPI": "2026-10-01",
-                "PPIACO": "2026-10-01",
-                "CES0500000003": "2026-11-01",
-                "T5YIE": "2026-12-04",
-                "DGS2": "2026-12-03",
-                "DFII10": "2026-12-03",
-                "DFF": "2026-12-03",
-                "BOPGIMP": "2026-09-01",
-                "BOPGEXP": "2026-09-01"
-              },
-              "hypothesis_weights": {
-                "DFII10": -1,
-                "DTWEXBGS": -1,
-                "DGS2": -1,
-                "FORLTEQTYNET69995": 1
-              }
-            },
-            "position": {
-              "source": "GCR_CFTC",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-01",
-              "change_pp": 0.421,
-              "cot_z": null,
-              "scope": "futures position, not cash flow"
-            },
-            "rotation": {
-              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "price_asof": "2026-12-04",
-              "excess_sgov_pp": null,
-              "cross_rank": null,
-              "relative_rank": null
-            },
-            "technical": {
-              "source": "TIER1_DIRECTION",
-              "tier": {},
-              "price_return_pct": null,
-              "price_asof": "2026-12-04",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00"
-            },
-            "native": {
-              "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "context": {},
-              "not_independent_price_confirmation": false
-            },
-            "regime": {
-              "source": "GCR_RISK_CONDITIONS",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "VIXCLS": 0.08,
-                "BAMLH0A0HYM2": 0.0,
-                "NFCI": 0.013
-              },
-              "periods": {
-                "VIXCLS": "2026-12-03",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "NFCI": "2026-11-27"
-              }
-            }
-          },
-          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
-        },
-        "fusion_coverage": {
-          "registered": 2126,
-          "evaluated": 308,
-          "missing": 1818,
-          "available_families": 6
-        },
-        "methods": [
-          {
-            "method_id": "flow_percentile",
-            "name": "Akış yüzdeliği",
-            "family": "flow",
-            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-            "signal": "WAIT",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "directional_pressure",
-            "name": "Yön baskısı",
-            "family": "flow",
-            "description": "Net akışı mutlak akış toplamına oranlar.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_percentile_pressure",
-            "name": "Akış + yön baskısı",
-            "family": "flow",
-            "description": "Yüzdeliği yön baskısıyla birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "robust_z",
-            "name": "Robust z-score",
-            "family": "normalization",
-            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "WAIT",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "tier1_gate",
-            "name": "Tier-1 teyit kapısı",
-            "family": "timing",
-            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_then_tier1",
-            "name": "Akış + Tier-1",
-            "family": "combined",
-            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          }
-        ]
-      }
-    },
-    {
-      "asset": "SPY",
-      "label": "S&P 500",
-      "horizon": "1G",
-      "horizon_label": "1 gün",
-      "radar_status": "VAR",
-      "radar_action": "BEKLE · veri yok",
-      "flow_usd_m": 775.601334,
-      "flow_percentile": 13.5,
-      "flow_pressure_pct": null,
-      "reference_count": 52,
       "tier1_status": "DIRECTION_ONLY",
       "tier1_n": 0,
       "tier1_hit": null,
@@ -405,9 +77,9 @@
         "tier1": {
           "side": -1,
           "asset": "SPX",
-          "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-          "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-          "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
           "entry_allowed": false,
           "model_stage": "EARLY",
           "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
@@ -605,9 +277,9 @@
               "tier": {
                 "side": -1,
                 "asset": "SPX",
-                "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-                "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-                "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
                 "entry_allowed": false,
                 "model_stage": "EARLY",
                 "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
@@ -638,7 +310,355 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
+        },
+        "fusion_coverage": {
+          "registered": 2126,
+          "evaluated": 564,
+          "missing": 1562,
+          "available_families": 7
+        },
+        "methods": [
+          {
+            "method_id": "flow_percentile",
+            "name": "Akış yüzdeliği",
+            "family": "flow",
+            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "directional_pressure",
+            "name": "Yön baskısı",
+            "family": "flow",
+            "description": "Net akışı mutlak akış toplamına oranlar.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_percentile_pressure",
+            "name": "Akış + yön baskısı",
+            "family": "flow",
+            "description": "Yüzdeliği yön baskısıyla birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "robust_z",
+            "name": "Robust z-score",
+            "family": "normalization",
+            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "tier1_gate",
+            "name": "Tier-1 teyit kapısı",
+            "family": "timing",
+            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_then_tier1",
+            "name": "Akış + Tier-1",
+            "family": "combined",
+            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          }
+        ]
+      }
+    },
+    {
+      "asset": "SPY",
+      "label": "S&P 500",
+      "horizon": "1G",
+      "horizon_label": "1 gün",
+      "radar_status": "VAR",
+      "radar_action": "BEKLE · veri yok",
+      "flow_usd_m": 775.601334,
+      "flow_percentile": 13.5,
+      "flow_pressure_pct": null,
+      "reference_count": 52,
+      "tier1_status": "DIRECTION_ONLY",
+      "tier1_n": 0,
+      "tier1_hit": null,
+      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
+      "as_of": "2026-12-06T16:36:45.145947+00:00",
+      "evidence": {
+        "radar": {
+          "strength": "Yatay",
+          "magnitude_percentile": 13.5,
+          "reference_count": 52,
+          "robust_z_signed": 0.060943,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+          "flow_aum_pct": 0.0982794441432667,
+          "aum_asof": "2026-12-02",
+          "net_usd_m": 775.601334
+        },
+        "tier1": {
+          "side": -1,
+          "asset": "SPX",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+          "entry_allowed": false,
+          "model_stage": "EARLY",
+          "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
+          "verdict": "DIRECTION_ONLY",
+          "independent_by_asset_n": 0
+        },
+        "tier1_key": "SPX",
+        "fusion": {
+          "version": "CAPITAL_FUSION_V1",
+          "families": {
+            "flow": 1,
+            "statistics": 0,
+            "liquidity": 1,
+            "macro": -1,
+            "position": 1,
+            "rotation": null,
+            "technical": -1,
+            "native": null,
+            "regime": -1
+          },
+          "variants": {
+            "flow_percentile": 0,
+            "directional_pressure": null,
+            "flow_aum": 0,
+            "pct60": 0,
+            "pct90": 0,
+            "pressure40": null,
+            "aum025": 0,
+            "robust_z": 0,
+            "signed_z": null,
+            "ewma_z": null,
+            "acceleration": null,
+            "persistence": null,
+            "robust_z15": 0,
+            "macro_FORTREASNET69995": 1,
+            "macro_FORLTEQTYNET69995": -1,
+            "macro_FORLTCORPNET69995": -1,
+            "macro_DTWEXBGS": -1,
+            "macro_DEXJPUS": null,
+            "macro_DEXUSEU": null,
+            "macro_M2SL": 1,
+            "macro_TOTLL": 1,
+            "macro_DRTSCILM": 1,
+            "macro_BAMLH0A0HYM2": 0,
+            "macro_VIXCLS": 1,
+            "macro_NFCI": 1,
+            "macro_DCOILBRENTEU": -1,
+            "macro_DHHNGSP": 1,
+            "macro_IR": 1,
+            "macro_CPIAUCSL": 1,
+            "macro_CPILFESL": 1,
+            "macro_PCEPILFE": 1,
+            "macro_PCEPI": 1,
+            "macro_PPIACO": -1,
+            "macro_CES0500000003": 1,
+            "macro_T5YIE": -1,
+            "macro_DGS2": 0,
+            "macro_DFII10": 1,
+            "macro_DFF": 0,
+            "macro_BOPGIMP": 1,
+            "macro_BOPGEXP": 1,
+            "fed_futures_change": -1,
+            "cot_anomaly": null,
+            "cross_rank": null,
+            "tier_direction": -1,
+            "price_momentum": null,
+            "funding_contrarian": null,
+            "native_basis": null,
+            "native_inventory": null,
+            "native_curve": null
+          },
+          "evidence": {
+            "flow": {
+              "source": "GCR_SELECTED_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-03",
+              "provider": "ETFIQ_HISTORY",
+              "context_horizon": "1G",
+              "net_usd_m": 775.601334,
+              "percentile": 13.5,
+              "pressure": null,
+              "flow_aum_pct": 0.0982794441432667
+            },
+            "statistics": {
+              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "selected_flow_date": "2026-12-03",
+              "adaptive_date": "2026-12-03",
+              "robust_z": 0.060943,
+              "adaptive": {}
+            },
+            "liquidity": {
+              "source": "GCR_FRED_LIQUIDITY",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "lookback_context": "1A",
+              "changes": {
+                "M2SL": 0.5061,
+                "TOTLL": 0.4949,
+                "DRTSCILM": 1.7
+              },
+              "periods": {
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01"
+              },
+              "hypothesis": "more liquidity supports risk assets; test, not fact"
+            },
+            "macro": {
+              "source": "GCR_MACRO",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "FORTREASNET69995": 18821.0,
+                "FORLTEQTYNET69995": -82814.0,
+                "FORLTCORPNET69995": -22066.0,
+                "DTWEXBGS": -0.0929,
+                "DEXJPUS": null,
+                "DEXUSEU": null,
+                "M2SL": 0.5061,
+                "TOTLL": 0.1517,
+                "DRTSCILM": 1.7,
+                "BAMLH0A0HYM2": 0.0,
+                "VIXCLS": 0.08,
+                "NFCI": 0.013,
+                "DCOILBRENTEU": -0.8575,
+                "DHHNGSP": 1.2903,
+                "IR": 1.0512,
+                "CPIAUCSL": 0.3503,
+                "CPILFESL": 0.2963,
+                "PCEPILFE": 0.2925,
+                "PCEPI": 0.3175,
+                "PPIACO": -0.1875,
+                "CES0500000003": 0.2104,
+                "T5YIE": -3.0,
+                "DGS2": 0.0,
+                "DFII10": 4.0,
+                "DFF": 0.0,
+                "BOPGIMP": 1.2853,
+                "BOPGEXP": 2.4863
+              },
+              "periods": {
+                "FORTREASNET69995": "2026-09-01",
+                "FORLTEQTYNET69995": "2026-09-01",
+                "FORLTCORPNET69995": "2026-09-01",
+                "DTWEXBGS": "2026-11-27",
+                "DEXJPUS": "2026-11-23",
+                "DEXUSEU": "2026-11-23",
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "VIXCLS": "2026-12-03",
+                "NFCI": "2026-11-27",
+                "DCOILBRENTEU": "2026-12-01",
+                "DHHNGSP": "2026-12-01",
+                "IR": "2026-10-01",
+                "CPIAUCSL": "2026-10-01",
+                "CPILFESL": "2026-10-01",
+                "PCEPILFE": "2026-10-01",
+                "PCEPI": "2026-10-01",
+                "PPIACO": "2026-10-01",
+                "CES0500000003": "2026-11-01",
+                "T5YIE": "2026-12-04",
+                "DGS2": "2026-12-03",
+                "DFII10": "2026-12-03",
+                "DFF": "2026-12-03",
+                "BOPGIMP": "2026-09-01",
+                "BOPGEXP": "2026-09-01"
+              },
+              "hypothesis_weights": {
+                "DFII10": -1,
+                "DTWEXBGS": -1,
+                "DGS2": -1,
+                "FORLTEQTYNET69995": 1
+              }
+            },
+            "position": {
+              "source": "GCR_CFTC",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-01",
+              "change_pp": 0.421,
+              "cot_z": null,
+              "scope": "futures position, not cash flow"
+            },
+            "rotation": {
+              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "price_asof": "2026-12-04",
+              "excess_sgov_pp": null,
+              "cross_rank": null,
+              "relative_rank": null
+            },
+            "technical": {
+              "source": "TIER1_DIRECTION",
+              "tier": {
+                "side": -1,
+                "asset": "SPX",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+                "entry_allowed": false,
+                "model_stage": "EARLY",
+                "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
+              },
+              "price_return_pct": null,
+              "price_asof": "2026-12-04",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00"
+            },
+            "native": {
+              "source": "GCR_NATIVE_CONTEXT_ONLY",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "context": {},
+              "not_independent_price_confirmation": false
+            },
+            "regime": {
+              "source": "GCR_RISK_CONDITIONS",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "VIXCLS": 0.08,
+                "BAMLH0A0HYM2": 0.0,
+                "NFCI": 0.013
+              },
+              "periods": {
+                "VIXCLS": "2026-12-03",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "NFCI": "2026-11-27"
+              }
+            }
+          },
+          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1022,7 +1042,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1406,7 +1426,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1790,7 +1810,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2174,7 +2194,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2269,332 +2289,6 @@
       "flow_percentile": null,
       "flow_pressure_pct": null,
       "reference_count": 21,
-      "tier1_status": "VADE YOK",
-      "tier1_n": 0,
-      "tier1_hit": null,
-      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
-      "as_of": "2026-12-06T16:36:45.145947+00:00",
-      "evidence": {
-        "radar": {
-          "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-          "magnitude_percentile": null,
-          "reference_count": 21,
-          "robust_z_signed": null,
-          "robust_z_reference_count": 21,
-          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "net_usd_m": 2900.0
-        },
-        "tier1": {},
-        "tier1_key": "NQ",
-        "fusion": {
-          "version": "CAPITAL_FUSION_V1",
-          "families": {
-            "flow": 1,
-            "statistics": null,
-            "liquidity": 1,
-            "macro": -1,
-            "position": 1,
-            "rotation": null,
-            "technical": null,
-            "native": null,
-            "regime": -1
-          },
-          "variants": {
-            "flow_percentile": null,
-            "directional_pressure": null,
-            "flow_aum": null,
-            "pct60": null,
-            "pct90": null,
-            "pressure40": null,
-            "aum025": null,
-            "robust_z": null,
-            "signed_z": null,
-            "ewma_z": null,
-            "acceleration": null,
-            "persistence": null,
-            "robust_z15": null,
-            "macro_FORTREASNET69995": 1,
-            "macro_FORLTEQTYNET69995": -1,
-            "macro_FORLTCORPNET69995": -1,
-            "macro_DTWEXBGS": -1,
-            "macro_DEXJPUS": null,
-            "macro_DEXUSEU": null,
-            "macro_M2SL": 1,
-            "macro_TOTLL": 1,
-            "macro_DRTSCILM": 1,
-            "macro_BAMLH0A0HYM2": 0,
-            "macro_VIXCLS": 1,
-            "macro_NFCI": 1,
-            "macro_DCOILBRENTEU": -1,
-            "macro_DHHNGSP": 1,
-            "macro_IR": 1,
-            "macro_CPIAUCSL": 1,
-            "macro_CPILFESL": 1,
-            "macro_PCEPILFE": 1,
-            "macro_PCEPI": 1,
-            "macro_PPIACO": -1,
-            "macro_CES0500000003": 1,
-            "macro_T5YIE": -1,
-            "macro_DGS2": 0,
-            "macro_DFII10": 1,
-            "macro_DFF": 0,
-            "macro_BOPGIMP": 1,
-            "macro_BOPGEXP": 1,
-            "fed_futures_change": -1,
-            "cot_anomaly": null,
-            "cross_rank": null,
-            "tier_direction": null,
-            "price_momentum": null,
-            "funding_contrarian": null,
-            "native_basis": null,
-            "native_inventory": null,
-            "native_curve": null
-          },
-          "evidence": {
-            "flow": {
-              "source": "GCR_SELECTED_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-03",
-              "provider": "PWD_DAILY_ROUNDED",
-              "context_horizon": "1G",
-              "net_usd_m": 2900.0,
-              "percentile": null,
-              "pressure": null,
-              "flow_aum_pct": null
-            },
-            "statistics": {
-              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "selected_flow_date": "2026-12-03",
-              "adaptive_date": null,
-              "robust_z": null,
-              "adaptive": {}
-            },
-            "liquidity": {
-              "source": "GCR_FRED_LIQUIDITY",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "lookback_context": "1A",
-              "changes": {
-                "M2SL": 0.5061,
-                "TOTLL": 0.4949,
-                "DRTSCILM": 1.7
-              },
-              "periods": {
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01"
-              },
-              "hypothesis": "more liquidity supports risk assets; test, not fact"
-            },
-            "macro": {
-              "source": "GCR_MACRO",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "FORTREASNET69995": 18821.0,
-                "FORLTEQTYNET69995": -82814.0,
-                "FORLTCORPNET69995": -22066.0,
-                "DTWEXBGS": -0.0929,
-                "DEXJPUS": null,
-                "DEXUSEU": null,
-                "M2SL": 0.5061,
-                "TOTLL": 0.1517,
-                "DRTSCILM": 1.7,
-                "BAMLH0A0HYM2": 0.0,
-                "VIXCLS": 0.08,
-                "NFCI": 0.013,
-                "DCOILBRENTEU": -0.8575,
-                "DHHNGSP": 1.2903,
-                "IR": 1.0512,
-                "CPIAUCSL": 0.3503,
-                "CPILFESL": 0.2963,
-                "PCEPILFE": 0.2925,
-                "PCEPI": 0.3175,
-                "PPIACO": -0.1875,
-                "CES0500000003": 0.2104,
-                "T5YIE": -3.0,
-                "DGS2": 0.0,
-                "DFII10": 4.0,
-                "DFF": 0.0,
-                "BOPGIMP": 1.2853,
-                "BOPGEXP": 2.4863
-              },
-              "periods": {
-                "FORTREASNET69995": "2026-09-01",
-                "FORLTEQTYNET69995": "2026-09-01",
-                "FORLTCORPNET69995": "2026-09-01",
-                "DTWEXBGS": "2026-11-27",
-                "DEXJPUS": "2026-11-23",
-                "DEXUSEU": "2026-11-23",
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "VIXCLS": "2026-12-03",
-                "NFCI": "2026-11-27",
-                "DCOILBRENTEU": "2026-12-01",
-                "DHHNGSP": "2026-12-01",
-                "IR": "2026-10-01",
-                "CPIAUCSL": "2026-10-01",
-                "CPILFESL": "2026-10-01",
-                "PCEPILFE": "2026-10-01",
-                "PCEPI": "2026-10-01",
-                "PPIACO": "2026-10-01",
-                "CES0500000003": "2026-11-01",
-                "T5YIE": "2026-12-04",
-                "DGS2": "2026-12-03",
-                "DFII10": "2026-12-03",
-                "DFF": "2026-12-03",
-                "BOPGIMP": "2026-09-01",
-                "BOPGEXP": "2026-09-01"
-              },
-              "hypothesis_weights": {
-                "DFII10": -1,
-                "DTWEXBGS": -1,
-                "DGS2": -1,
-                "FORLTEQTYNET69995": 1
-              }
-            },
-            "position": {
-              "source": "GCR_CFTC",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-01",
-              "change_pp": 0.509,
-              "cot_z": null,
-              "scope": "futures position, not cash flow"
-            },
-            "rotation": {
-              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "price_asof": "2026-12-04",
-              "excess_sgov_pp": null,
-              "cross_rank": null,
-              "relative_rank": null
-            },
-            "technical": {
-              "source": "TIER1_DIRECTION",
-              "tier": {},
-              "price_return_pct": null,
-              "price_asof": "2026-12-04",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00"
-            },
-            "native": {
-              "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "context": {},
-              "not_independent_price_confirmation": false
-            },
-            "regime": {
-              "source": "GCR_RISK_CONDITIONS",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "VIXCLS": 0.08,
-                "BAMLH0A0HYM2": 0.0,
-                "NFCI": 0.013
-              },
-              "periods": {
-                "VIXCLS": "2026-12-03",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "NFCI": "2026-11-27"
-              }
-            }
-          },
-          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
-        },
-        "fusion_coverage": {
-          "registered": 2126,
-          "evaluated": 168,
-          "missing": 1958,
-          "available_families": 5
-        },
-        "methods": [
-          {
-            "method_id": "flow_percentile",
-            "name": "Akış yüzdeliği",
-            "family": "flow",
-            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "directional_pressure",
-            "name": "Yön baskısı",
-            "family": "flow",
-            "description": "Net akışı mutlak akış toplamına oranlar.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_percentile_pressure",
-            "name": "Akış + yön baskısı",
-            "family": "flow",
-            "description": "Yüzdeliği yön baskısıyla birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "robust_z",
-            "name": "Robust z-score",
-            "family": "normalization",
-            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "tier1_gate",
-            "name": "Tier-1 teyit kapısı",
-            "family": "timing",
-            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_then_tier1",
-            "name": "Akış + Tier-1",
-            "family": "combined",
-            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          }
-        ]
-      }
-    },
-    {
-      "asset": "QQQ",
-      "label": "Nasdaq-100",
-      "horizon": "1G",
-      "horizon_label": "1 gün",
-      "radar_status": "VAR",
-      "radar_action": "BEKLE · veri yok",
-      "flow_usd_m": 2900.0,
-      "flow_percentile": null,
-      "flow_pressure_pct": null,
-      "reference_count": 21,
       "tier1_status": "DIRECTION_ONLY",
       "tier1_n": 0,
       "tier1_hit": null,
@@ -2613,9 +2307,9 @@
         "tier1": {
           "side": -1,
           "asset": "NQ",
-          "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-          "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-          "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
           "entry_allowed": false,
           "model_stage": "CONFIRMED",
           "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
@@ -2813,9 +2507,9 @@
               "tier": {
                 "side": -1,
                 "asset": "NQ",
-                "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-                "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-                "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
                 "entry_allowed": false,
                 "model_stage": "CONFIRMED",
                 "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
@@ -2846,7 +2540,353 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
+        },
+        "fusion_coverage": {
+          "registered": 2126,
+          "evaluated": 296,
+          "missing": 1830,
+          "available_families": 6
+        },
+        "methods": [
+          {
+            "method_id": "flow_percentile",
+            "name": "Akış yüzdeliği",
+            "family": "flow",
+            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "directional_pressure",
+            "name": "Yön baskısı",
+            "family": "flow",
+            "description": "Net akışı mutlak akış toplamına oranlar.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_percentile_pressure",
+            "name": "Akış + yön baskısı",
+            "family": "flow",
+            "description": "Yüzdeliği yön baskısıyla birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "robust_z",
+            "name": "Robust z-score",
+            "family": "normalization",
+            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
+            "signal": "REQUIRES_HISTORY",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "tier1_gate",
+            "name": "Tier-1 teyit kapısı",
+            "family": "timing",
+            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_then_tier1",
+            "name": "Akış + Tier-1",
+            "family": "combined",
+            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          }
+        ]
+      }
+    },
+    {
+      "asset": "QQQ",
+      "label": "Nasdaq-100",
+      "horizon": "1G",
+      "horizon_label": "1 gün",
+      "radar_status": "VAR",
+      "radar_action": "BEKLE · veri yok",
+      "flow_usd_m": 2900.0,
+      "flow_percentile": null,
+      "flow_pressure_pct": null,
+      "reference_count": 21,
+      "tier1_status": "DIRECTION_ONLY",
+      "tier1_n": 0,
+      "tier1_hit": null,
+      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
+      "as_of": "2026-12-06T16:36:45.145947+00:00",
+      "evidence": {
+        "radar": {
+          "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
+          "magnitude_percentile": null,
+          "reference_count": 21,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 21,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+          "net_usd_m": 2900.0
+        },
+        "tier1": {
+          "side": -1,
+          "asset": "NQ",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+          "entry_allowed": false,
+          "model_stage": "CONFIRMED",
+          "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
+          "verdict": "DIRECTION_ONLY",
+          "independent_by_asset_n": 0
+        },
+        "tier1_key": "NQ",
+        "fusion": {
+          "version": "CAPITAL_FUSION_V1",
+          "families": {
+            "flow": 1,
+            "statistics": null,
+            "liquidity": 1,
+            "macro": -1,
+            "position": 1,
+            "rotation": null,
+            "technical": -1,
+            "native": null,
+            "regime": -1
+          },
+          "variants": {
+            "flow_percentile": null,
+            "directional_pressure": null,
+            "flow_aum": null,
+            "pct60": null,
+            "pct90": null,
+            "pressure40": null,
+            "aum025": null,
+            "robust_z": null,
+            "signed_z": null,
+            "ewma_z": null,
+            "acceleration": null,
+            "persistence": null,
+            "robust_z15": null,
+            "macro_FORTREASNET69995": 1,
+            "macro_FORLTEQTYNET69995": -1,
+            "macro_FORLTCORPNET69995": -1,
+            "macro_DTWEXBGS": -1,
+            "macro_DEXJPUS": null,
+            "macro_DEXUSEU": null,
+            "macro_M2SL": 1,
+            "macro_TOTLL": 1,
+            "macro_DRTSCILM": 1,
+            "macro_BAMLH0A0HYM2": 0,
+            "macro_VIXCLS": 1,
+            "macro_NFCI": 1,
+            "macro_DCOILBRENTEU": -1,
+            "macro_DHHNGSP": 1,
+            "macro_IR": 1,
+            "macro_CPIAUCSL": 1,
+            "macro_CPILFESL": 1,
+            "macro_PCEPILFE": 1,
+            "macro_PCEPI": 1,
+            "macro_PPIACO": -1,
+            "macro_CES0500000003": 1,
+            "macro_T5YIE": -1,
+            "macro_DGS2": 0,
+            "macro_DFII10": 1,
+            "macro_DFF": 0,
+            "macro_BOPGIMP": 1,
+            "macro_BOPGEXP": 1,
+            "fed_futures_change": -1,
+            "cot_anomaly": null,
+            "cross_rank": null,
+            "tier_direction": -1,
+            "price_momentum": null,
+            "funding_contrarian": null,
+            "native_basis": null,
+            "native_inventory": null,
+            "native_curve": null
+          },
+          "evidence": {
+            "flow": {
+              "source": "GCR_SELECTED_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-03",
+              "provider": "PWD_DAILY_ROUNDED",
+              "context_horizon": "1G",
+              "net_usd_m": 2900.0,
+              "percentile": null,
+              "pressure": null,
+              "flow_aum_pct": null
+            },
+            "statistics": {
+              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "selected_flow_date": "2026-12-03",
+              "adaptive_date": null,
+              "robust_z": null,
+              "adaptive": {}
+            },
+            "liquidity": {
+              "source": "GCR_FRED_LIQUIDITY",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "lookback_context": "1A",
+              "changes": {
+                "M2SL": 0.5061,
+                "TOTLL": 0.4949,
+                "DRTSCILM": 1.7
+              },
+              "periods": {
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01"
+              },
+              "hypothesis": "more liquidity supports risk assets; test, not fact"
+            },
+            "macro": {
+              "source": "GCR_MACRO",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "FORTREASNET69995": 18821.0,
+                "FORLTEQTYNET69995": -82814.0,
+                "FORLTCORPNET69995": -22066.0,
+                "DTWEXBGS": -0.0929,
+                "DEXJPUS": null,
+                "DEXUSEU": null,
+                "M2SL": 0.5061,
+                "TOTLL": 0.1517,
+                "DRTSCILM": 1.7,
+                "BAMLH0A0HYM2": 0.0,
+                "VIXCLS": 0.08,
+                "NFCI": 0.013,
+                "DCOILBRENTEU": -0.8575,
+                "DHHNGSP": 1.2903,
+                "IR": 1.0512,
+                "CPIAUCSL": 0.3503,
+                "CPILFESL": 0.2963,
+                "PCEPILFE": 0.2925,
+                "PCEPI": 0.3175,
+                "PPIACO": -0.1875,
+                "CES0500000003": 0.2104,
+                "T5YIE": -3.0,
+                "DGS2": 0.0,
+                "DFII10": 4.0,
+                "DFF": 0.0,
+                "BOPGIMP": 1.2853,
+                "BOPGEXP": 2.4863
+              },
+              "periods": {
+                "FORTREASNET69995": "2026-09-01",
+                "FORLTEQTYNET69995": "2026-09-01",
+                "FORLTCORPNET69995": "2026-09-01",
+                "DTWEXBGS": "2026-11-27",
+                "DEXJPUS": "2026-11-23",
+                "DEXUSEU": "2026-11-23",
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "VIXCLS": "2026-12-03",
+                "NFCI": "2026-11-27",
+                "DCOILBRENTEU": "2026-12-01",
+                "DHHNGSP": "2026-12-01",
+                "IR": "2026-10-01",
+                "CPIAUCSL": "2026-10-01",
+                "CPILFESL": "2026-10-01",
+                "PCEPILFE": "2026-10-01",
+                "PCEPI": "2026-10-01",
+                "PPIACO": "2026-10-01",
+                "CES0500000003": "2026-11-01",
+                "T5YIE": "2026-12-04",
+                "DGS2": "2026-12-03",
+                "DFII10": "2026-12-03",
+                "DFF": "2026-12-03",
+                "BOPGIMP": "2026-09-01",
+                "BOPGEXP": "2026-09-01"
+              },
+              "hypothesis_weights": {
+                "DFII10": -1,
+                "DTWEXBGS": -1,
+                "DGS2": -1,
+                "FORLTEQTYNET69995": 1
+              }
+            },
+            "position": {
+              "source": "GCR_CFTC",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-01",
+              "change_pp": 0.509,
+              "cot_z": null,
+              "scope": "futures position, not cash flow"
+            },
+            "rotation": {
+              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "price_asof": "2026-12-04",
+              "excess_sgov_pp": null,
+              "cross_rank": null,
+              "relative_rank": null
+            },
+            "technical": {
+              "source": "TIER1_DIRECTION",
+              "tier": {
+                "side": -1,
+                "asset": "NQ",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+                "entry_allowed": false,
+                "model_stage": "CONFIRMED",
+                "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
+              },
+              "price_return_pct": null,
+              "price_asof": "2026-12-04",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00"
+            },
+            "native": {
+              "source": "GCR_NATIVE_CONTEXT_ONLY",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "context": {},
+              "not_independent_price_confirmation": false
+            },
+            "regime": {
+              "source": "GCR_RISK_CONDITIONS",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "VIXCLS": 0.08,
+                "BAMLH0A0HYM2": 0.0,
+                "NFCI": 0.013
+              },
+              "periods": {
+                "VIXCLS": "2026-12-03",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "NFCI": "2026-11-27"
+              }
+            }
+          },
+          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3212,7 +3252,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3578,7 +3618,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3896,7 +3936,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4214,7 +4254,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4542,7 +4582,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4870,7 +4910,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -5254,7 +5294,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -5638,7 +5678,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6022,7 +6062,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6406,7 +6446,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6735,7 +6775,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7064,7 +7104,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7449,7 +7489,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7834,7 +7874,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8219,7 +8259,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8604,7 +8644,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8948,7 +8988,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9292,7 +9332,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9692,7 +9732,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10092,7 +10132,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10492,7 +10532,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10892,7 +10932,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11220,7 +11260,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11548,7 +11588,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11932,7 +11972,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12316,7 +12356,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12700,7 +12740,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13084,7 +13124,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13410,7 +13450,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13736,7 +13776,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14119,7 +14159,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14502,7 +14542,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14885,7 +14925,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15268,7 +15308,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15363,333 +15403,6 @@
       "flow_percentile": 86.5,
       "flow_pressure_pct": null,
       "reference_count": 52,
-      "tier1_status": "VADE YOK",
-      "tier1_n": 0,
-      "tier1_hit": null,
-      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
-      "as_of": "2026-12-06T16:36:45.145947+00:00",
-      "evidence": {
-        "radar": {
-          "strength": "Güçlü çıkış",
-          "magnitude_percentile": 86.5,
-          "reference_count": 52,
-          "robust_z_signed": -1.687563,
-          "robust_z_reference_count": 52,
-          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "flow_aum_pct": -0.34095683307090335,
-          "aum_asof": "2026-12-03",
-          "aum_basis": "official shares outstanding times NAV; estimated net assets",
-          "net_usd_m": -78.8078
-        },
-        "tier1": {},
-        "tier1_key": "XAG",
-        "fusion": {
-          "version": "CAPITAL_FUSION_V1",
-          "families": {
-            "flow": -1,
-            "statistics": 0,
-            "liquidity": 1,
-            "macro": 0,
-            "position": -1,
-            "rotation": null,
-            "technical": null,
-            "native": null,
-            "regime": -1
-          },
-          "variants": {
-            "flow_percentile": -1,
-            "directional_pressure": null,
-            "flow_aum": -1,
-            "pct60": -1,
-            "pct90": 0,
-            "pressure40": null,
-            "aum025": -1,
-            "robust_z": 0,
-            "signed_z": null,
-            "ewma_z": null,
-            "acceleration": null,
-            "persistence": null,
-            "robust_z15": -1,
-            "macro_FORTREASNET69995": 1,
-            "macro_FORLTEQTYNET69995": -1,
-            "macro_FORLTCORPNET69995": -1,
-            "macro_DTWEXBGS": -1,
-            "macro_DEXJPUS": null,
-            "macro_DEXUSEU": null,
-            "macro_M2SL": 1,
-            "macro_TOTLL": 1,
-            "macro_DRTSCILM": 1,
-            "macro_BAMLH0A0HYM2": 0,
-            "macro_VIXCLS": 1,
-            "macro_NFCI": 1,
-            "macro_DCOILBRENTEU": -1,
-            "macro_DHHNGSP": 1,
-            "macro_IR": 1,
-            "macro_CPIAUCSL": 1,
-            "macro_CPILFESL": 1,
-            "macro_PCEPILFE": 1,
-            "macro_PCEPI": 1,
-            "macro_PPIACO": -1,
-            "macro_CES0500000003": 1,
-            "macro_T5YIE": -1,
-            "macro_DGS2": 0,
-            "macro_DFII10": 1,
-            "macro_DFF": 0,
-            "macro_BOPGIMP": 1,
-            "macro_BOPGEXP": 1,
-            "fed_futures_change": -1,
-            "cot_anomaly": null,
-            "cross_rank": null,
-            "tier_direction": null,
-            "price_momentum": null,
-            "funding_contrarian": null,
-            "native_basis": null,
-            "native_inventory": null,
-            "native_curve": null
-          },
-          "evidence": {
-            "flow": {
-              "source": "GCR_SELECTED_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-04",
-              "provider": "ISHARES_HISTORY",
-              "context_horizon": "1G",
-              "net_usd_m": -78.8078,
-              "percentile": 86.5,
-              "pressure": null,
-              "flow_aum_pct": -0.34095683307090335
-            },
-            "statistics": {
-              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "selected_flow_date": "2026-12-04",
-              "adaptive_date": "2026-12-03",
-              "robust_z": -1.687563,
-              "adaptive": {}
-            },
-            "liquidity": {
-              "source": "GCR_FRED_LIQUIDITY",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "lookback_context": "1A",
-              "changes": {
-                "M2SL": 0.5061,
-                "TOTLL": 0.4949,
-                "DRTSCILM": 1.7
-              },
-              "periods": {
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01"
-              },
-              "hypothesis": "more liquidity supports risk assets; test, not fact"
-            },
-            "macro": {
-              "source": "GCR_MACRO",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "FORTREASNET69995": 18821.0,
-                "FORLTEQTYNET69995": -82814.0,
-                "FORLTCORPNET69995": -22066.0,
-                "DTWEXBGS": -0.0929,
-                "DEXJPUS": null,
-                "DEXUSEU": null,
-                "M2SL": 0.5061,
-                "TOTLL": 0.1517,
-                "DRTSCILM": 1.7,
-                "BAMLH0A0HYM2": 0.0,
-                "VIXCLS": 0.08,
-                "NFCI": 0.013,
-                "DCOILBRENTEU": -0.8575,
-                "DHHNGSP": 1.2903,
-                "IR": 1.0512,
-                "CPIAUCSL": 0.3503,
-                "CPILFESL": 0.2963,
-                "PCEPILFE": 0.2925,
-                "PCEPI": 0.3175,
-                "PPIACO": -0.1875,
-                "CES0500000003": 0.2104,
-                "T5YIE": -3.0,
-                "DGS2": 0.0,
-                "DFII10": 4.0,
-                "DFF": 0.0,
-                "BOPGIMP": 1.2853,
-                "BOPGEXP": 2.4863
-              },
-              "periods": {
-                "FORTREASNET69995": "2026-09-01",
-                "FORLTEQTYNET69995": "2026-09-01",
-                "FORLTCORPNET69995": "2026-09-01",
-                "DTWEXBGS": "2026-11-27",
-                "DEXJPUS": "2026-11-23",
-                "DEXUSEU": "2026-11-23",
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "VIXCLS": "2026-12-03",
-                "NFCI": "2026-11-27",
-                "DCOILBRENTEU": "2026-12-01",
-                "DHHNGSP": "2026-12-01",
-                "IR": "2026-10-01",
-                "CPIAUCSL": "2026-10-01",
-                "CPILFESL": "2026-10-01",
-                "PCEPILFE": "2026-10-01",
-                "PCEPI": "2026-10-01",
-                "PPIACO": "2026-10-01",
-                "CES0500000003": "2026-11-01",
-                "T5YIE": "2026-12-04",
-                "DGS2": "2026-12-03",
-                "DFII10": "2026-12-03",
-                "DFF": "2026-12-03",
-                "BOPGIMP": "2026-09-01",
-                "BOPGEXP": "2026-09-01"
-              },
-              "hypothesis_weights": {
-                "DFII10": -1,
-                "DTWEXBGS": -1
-              }
-            },
-            "position": {
-              "source": "GCR_CFTC",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-01",
-              "change_pp": -0.11,
-              "cot_z": null,
-              "scope": "futures position, not cash flow"
-            },
-            "rotation": {
-              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "price_asof": "2026-12-04",
-              "excess_sgov_pp": null,
-              "cross_rank": null,
-              "relative_rank": null
-            },
-            "technical": {
-              "source": "TIER1_DIRECTION",
-              "tier": {},
-              "price_return_pct": null,
-              "price_asof": "2026-12-04",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00"
-            },
-            "native": {
-              "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "context": {},
-              "not_independent_price_confirmation": false
-            },
-            "regime": {
-              "source": "GCR_RISK_CONDITIONS",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "VIXCLS": 0.08,
-                "BAMLH0A0HYM2": 0.0,
-                "NFCI": 0.013
-              },
-              "periods": {
-                "VIXCLS": "2026-12-03",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "NFCI": "2026-11-27"
-              }
-            }
-          },
-          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
-        },
-        "fusion_coverage": {
-          "registered": 2126,
-          "evaluated": 308,
-          "missing": 1818,
-          "available_families": 6
-        },
-        "methods": [
-          {
-            "method_id": "flow_percentile",
-            "name": "Akış yüzdeliği",
-            "family": "flow",
-            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-            "signal": "REDUCE_CANDIDATE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "directional_pressure",
-            "name": "Yön baskısı",
-            "family": "flow",
-            "description": "Net akışı mutlak akış toplamına oranlar.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_percentile_pressure",
-            "name": "Akış + yön baskısı",
-            "family": "flow",
-            "description": "Yüzdeliği yön baskısıyla birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "robust_z",
-            "name": "Robust z-score",
-            "family": "normalization",
-            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "WAIT",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "tier1_gate",
-            "name": "Tier-1 teyit kapısı",
-            "family": "timing",
-            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_then_tier1",
-            "name": "Akış + Tier-1",
-            "family": "combined",
-            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          }
-        ]
-      }
-    },
-    {
-      "asset": "SLV",
-      "label": "Gümüş",
-      "horizon": "1G",
-      "horizon_label": "1 gün",
-      "radar_status": "VAR",
-      "radar_action": "BEKLE · veri yok",
-      "flow_usd_m": -78.8078,
-      "flow_percentile": 86.5,
-      "flow_pressure_pct": null,
-      "reference_count": 52,
       "tier1_status": "DIRECTION_ONLY",
       "tier1_n": 0,
       "tier1_hit": null,
@@ -15711,9 +15424,9 @@
         "tier1": {
           "side": -1,
           "asset": "XAG",
-          "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-          "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-          "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
           "entry_allowed": false,
           "model_stage": "CONFIRMED",
           "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
@@ -15909,9 +15622,9 @@
               "tier": {
                 "side": -1,
                 "asset": "XAG",
-                "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-                "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-                "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
                 "entry_allowed": false,
                 "model_stage": "CONFIRMED",
                 "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
@@ -15942,7 +15655,354 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
+        },
+        "fusion_coverage": {
+          "registered": 2126,
+          "evaluated": 564,
+          "missing": 1562,
+          "available_families": 7
+        },
+        "methods": [
+          {
+            "method_id": "flow_percentile",
+            "name": "Akış yüzdeliği",
+            "family": "flow",
+            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "directional_pressure",
+            "name": "Yön baskısı",
+            "family": "flow",
+            "description": "Net akışı mutlak akış toplamına oranlar.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_percentile_pressure",
+            "name": "Akış + yön baskısı",
+            "family": "flow",
+            "description": "Yüzdeliği yön baskısıyla birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "robust_z",
+            "name": "Robust z-score",
+            "family": "normalization",
+            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "tier1_gate",
+            "name": "Tier-1 teyit kapısı",
+            "family": "timing",
+            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_then_tier1",
+            "name": "Akış + Tier-1",
+            "family": "combined",
+            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          }
+        ]
+      }
+    },
+    {
+      "asset": "SLV",
+      "label": "Gümüş",
+      "horizon": "1G",
+      "horizon_label": "1 gün",
+      "radar_status": "VAR",
+      "radar_action": "BEKLE · veri yok",
+      "flow_usd_m": -78.8078,
+      "flow_percentile": 86.5,
+      "flow_pressure_pct": null,
+      "reference_count": 52,
+      "tier1_status": "DIRECTION_ONLY",
+      "tier1_n": 0,
+      "tier1_hit": null,
+      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
+      "as_of": "2026-12-06T16:36:45.145947+00:00",
+      "evidence": {
+        "radar": {
+          "strength": "Güçlü çıkış",
+          "magnitude_percentile": 86.5,
+          "reference_count": 52,
+          "robust_z_signed": -1.687563,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+          "flow_aum_pct": -0.34095683307090335,
+          "aum_asof": "2026-12-03",
+          "aum_basis": "official shares outstanding times NAV; estimated net assets",
+          "net_usd_m": -78.8078
+        },
+        "tier1": {
+          "side": -1,
+          "asset": "XAG",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+          "entry_allowed": false,
+          "model_stage": "CONFIRMED",
+          "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
+          "verdict": "DIRECTION_ONLY",
+          "independent_by_asset_n": 0
+        },
+        "tier1_key": "XAG",
+        "fusion": {
+          "version": "CAPITAL_FUSION_V1",
+          "families": {
+            "flow": -1,
+            "statistics": 0,
+            "liquidity": 1,
+            "macro": 0,
+            "position": -1,
+            "rotation": null,
+            "technical": -1,
+            "native": null,
+            "regime": -1
+          },
+          "variants": {
+            "flow_percentile": -1,
+            "directional_pressure": null,
+            "flow_aum": -1,
+            "pct60": -1,
+            "pct90": 0,
+            "pressure40": null,
+            "aum025": -1,
+            "robust_z": 0,
+            "signed_z": null,
+            "ewma_z": null,
+            "acceleration": null,
+            "persistence": null,
+            "robust_z15": -1,
+            "macro_FORTREASNET69995": 1,
+            "macro_FORLTEQTYNET69995": -1,
+            "macro_FORLTCORPNET69995": -1,
+            "macro_DTWEXBGS": -1,
+            "macro_DEXJPUS": null,
+            "macro_DEXUSEU": null,
+            "macro_M2SL": 1,
+            "macro_TOTLL": 1,
+            "macro_DRTSCILM": 1,
+            "macro_BAMLH0A0HYM2": 0,
+            "macro_VIXCLS": 1,
+            "macro_NFCI": 1,
+            "macro_DCOILBRENTEU": -1,
+            "macro_DHHNGSP": 1,
+            "macro_IR": 1,
+            "macro_CPIAUCSL": 1,
+            "macro_CPILFESL": 1,
+            "macro_PCEPILFE": 1,
+            "macro_PCEPI": 1,
+            "macro_PPIACO": -1,
+            "macro_CES0500000003": 1,
+            "macro_T5YIE": -1,
+            "macro_DGS2": 0,
+            "macro_DFII10": 1,
+            "macro_DFF": 0,
+            "macro_BOPGIMP": 1,
+            "macro_BOPGEXP": 1,
+            "fed_futures_change": -1,
+            "cot_anomaly": null,
+            "cross_rank": null,
+            "tier_direction": -1,
+            "price_momentum": null,
+            "funding_contrarian": null,
+            "native_basis": null,
+            "native_inventory": null,
+            "native_curve": null
+          },
+          "evidence": {
+            "flow": {
+              "source": "GCR_SELECTED_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-04",
+              "provider": "ISHARES_HISTORY",
+              "context_horizon": "1G",
+              "net_usd_m": -78.8078,
+              "percentile": 86.5,
+              "pressure": null,
+              "flow_aum_pct": -0.34095683307090335
+            },
+            "statistics": {
+              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "selected_flow_date": "2026-12-04",
+              "adaptive_date": "2026-12-03",
+              "robust_z": -1.687563,
+              "adaptive": {}
+            },
+            "liquidity": {
+              "source": "GCR_FRED_LIQUIDITY",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "lookback_context": "1A",
+              "changes": {
+                "M2SL": 0.5061,
+                "TOTLL": 0.4949,
+                "DRTSCILM": 1.7
+              },
+              "periods": {
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01"
+              },
+              "hypothesis": "more liquidity supports risk assets; test, not fact"
+            },
+            "macro": {
+              "source": "GCR_MACRO",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "FORTREASNET69995": 18821.0,
+                "FORLTEQTYNET69995": -82814.0,
+                "FORLTCORPNET69995": -22066.0,
+                "DTWEXBGS": -0.0929,
+                "DEXJPUS": null,
+                "DEXUSEU": null,
+                "M2SL": 0.5061,
+                "TOTLL": 0.1517,
+                "DRTSCILM": 1.7,
+                "BAMLH0A0HYM2": 0.0,
+                "VIXCLS": 0.08,
+                "NFCI": 0.013,
+                "DCOILBRENTEU": -0.8575,
+                "DHHNGSP": 1.2903,
+                "IR": 1.0512,
+                "CPIAUCSL": 0.3503,
+                "CPILFESL": 0.2963,
+                "PCEPILFE": 0.2925,
+                "PCEPI": 0.3175,
+                "PPIACO": -0.1875,
+                "CES0500000003": 0.2104,
+                "T5YIE": -3.0,
+                "DGS2": 0.0,
+                "DFII10": 4.0,
+                "DFF": 0.0,
+                "BOPGIMP": 1.2853,
+                "BOPGEXP": 2.4863
+              },
+              "periods": {
+                "FORTREASNET69995": "2026-09-01",
+                "FORLTEQTYNET69995": "2026-09-01",
+                "FORLTCORPNET69995": "2026-09-01",
+                "DTWEXBGS": "2026-11-27",
+                "DEXJPUS": "2026-11-23",
+                "DEXUSEU": "2026-11-23",
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "VIXCLS": "2026-12-03",
+                "NFCI": "2026-11-27",
+                "DCOILBRENTEU": "2026-12-01",
+                "DHHNGSP": "2026-12-01",
+                "IR": "2026-10-01",
+                "CPIAUCSL": "2026-10-01",
+                "CPILFESL": "2026-10-01",
+                "PCEPILFE": "2026-10-01",
+                "PCEPI": "2026-10-01",
+                "PPIACO": "2026-10-01",
+                "CES0500000003": "2026-11-01",
+                "T5YIE": "2026-12-04",
+                "DGS2": "2026-12-03",
+                "DFII10": "2026-12-03",
+                "DFF": "2026-12-03",
+                "BOPGIMP": "2026-09-01",
+                "BOPGEXP": "2026-09-01"
+              },
+              "hypothesis_weights": {
+                "DFII10": -1,
+                "DTWEXBGS": -1
+              }
+            },
+            "position": {
+              "source": "GCR_CFTC",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-01",
+              "change_pp": -0.11,
+              "cot_z": null,
+              "scope": "futures position, not cash flow"
+            },
+            "rotation": {
+              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "price_asof": "2026-12-04",
+              "excess_sgov_pp": null,
+              "cross_rank": null,
+              "relative_rank": null
+            },
+            "technical": {
+              "source": "TIER1_DIRECTION",
+              "tier": {
+                "side": -1,
+                "asset": "XAG",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+                "entry_allowed": false,
+                "model_stage": "CONFIRMED",
+                "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
+              },
+              "price_return_pct": null,
+              "price_asof": "2026-12-04",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00"
+            },
+            "native": {
+              "source": "GCR_NATIVE_CONTEXT_ONLY",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "context": {},
+              "not_independent_price_confirmation": false
+            },
+            "regime": {
+              "source": "GCR_RISK_CONDITIONS",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "VIXCLS": 0.08,
+                "BAMLH0A0HYM2": 0.0,
+                "NFCI": 0.013
+              },
+              "periods": {
+                "VIXCLS": "2026-12-03",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "NFCI": "2026-11-27"
+              }
+            }
+          },
+          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16325,7 +16385,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16708,7 +16768,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17091,7 +17151,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17474,7 +17534,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17804,7 +17864,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18134,7 +18194,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18464,7 +18524,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18794,7 +18854,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19124,7 +19184,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19454,7 +19514,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19805,7 +19865,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20156,7 +20216,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20563,7 +20623,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20907,7 +20967,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21251,7 +21311,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21595,7 +21655,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21690,351 +21750,6 @@
       "flow_percentile": 84.6,
       "flow_pressure_pct": null,
       "reference_count": 52,
-      "tier1_status": "VADE YOK",
-      "tier1_n": 0,
-      "tier1_hit": null,
-      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
-      "as_of": "2026-12-06T16:36:45.145947+00:00",
-      "evidence": {
-        "radar": {
-          "strength": "Güçlü çıkış",
-          "magnitude_percentile": 84.6,
-          "reference_count": 52,
-          "robust_z_signed": -1.391745,
-          "robust_z_reference_count": 52,
-          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "flow_aum_pct": -1.0223797304450821,
-          "aum_asof": "2026-12-03",
-          "aum_basis": "official shares outstanding times NAV; estimated net assets",
-          "net_usd_m": -388.63084608
-        },
-        "tier1": {},
-        "tier1_key": "BTC",
-        "fusion": {
-          "version": "CAPITAL_FUSION_V1",
-          "families": {
-            "flow": -1,
-            "statistics": 0,
-            "liquidity": 1,
-            "macro": -1,
-            "position": 1,
-            "rotation": null,
-            "technical": null,
-            "native": 1,
-            "regime": -1
-          },
-          "variants": {
-            "flow_percentile": -1,
-            "directional_pressure": null,
-            "flow_aum": -1,
-            "pct60": -1,
-            "pct90": 0,
-            "pressure40": null,
-            "aum025": -1,
-            "robust_z": 0,
-            "signed_z": null,
-            "ewma_z": null,
-            "acceleration": null,
-            "persistence": null,
-            "robust_z15": 0,
-            "macro_FORTREASNET69995": 1,
-            "macro_FORLTEQTYNET69995": -1,
-            "macro_FORLTCORPNET69995": -1,
-            "macro_DTWEXBGS": -1,
-            "macro_DEXJPUS": null,
-            "macro_DEXUSEU": null,
-            "macro_M2SL": 1,
-            "macro_TOTLL": 1,
-            "macro_DRTSCILM": 1,
-            "macro_BAMLH0A0HYM2": 0,
-            "macro_VIXCLS": 1,
-            "macro_NFCI": 1,
-            "macro_DCOILBRENTEU": -1,
-            "macro_DHHNGSP": 1,
-            "macro_IR": 1,
-            "macro_CPIAUCSL": 1,
-            "macro_CPILFESL": 1,
-            "macro_PCEPILFE": 1,
-            "macro_PCEPI": 1,
-            "macro_PPIACO": -1,
-            "macro_CES0500000003": 1,
-            "macro_T5YIE": -1,
-            "macro_DGS2": 0,
-            "macro_DFII10": 1,
-            "macro_DFF": 0,
-            "macro_BOPGIMP": 1,
-            "macro_BOPGEXP": 1,
-            "fed_futures_change": -1,
-            "cot_anomaly": null,
-            "cross_rank": null,
-            "tier_direction": null,
-            "price_momentum": null,
-            "funding_contrarian": 1,
-            "native_basis": -1,
-            "native_inventory": null,
-            "native_curve": null
-          },
-          "evidence": {
-            "flow": {
-              "source": "GCR_SELECTED_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-04",
-              "provider": "ISHARES_HISTORY",
-              "context_horizon": "1G",
-              "net_usd_m": -388.63084608,
-              "percentile": 84.6,
-              "pressure": null,
-              "flow_aum_pct": -1.0223797304450821
-            },
-            "statistics": {
-              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "selected_flow_date": "2026-12-04",
-              "adaptive_date": "2026-12-03",
-              "robust_z": -1.391745,
-              "adaptive": {}
-            },
-            "liquidity": {
-              "source": "GCR_FRED_LIQUIDITY",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "lookback_context": "1A",
-              "changes": {
-                "M2SL": 0.5061,
-                "TOTLL": 0.4949,
-                "DRTSCILM": 1.7
-              },
-              "periods": {
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01"
-              },
-              "hypothesis": "more liquidity supports risk assets; test, not fact"
-            },
-            "macro": {
-              "source": "GCR_MACRO",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "FORTREASNET69995": 18821.0,
-                "FORLTEQTYNET69995": -82814.0,
-                "FORLTCORPNET69995": -22066.0,
-                "DTWEXBGS": -0.0929,
-                "DEXJPUS": null,
-                "DEXUSEU": null,
-                "M2SL": 0.5061,
-                "TOTLL": 0.1517,
-                "DRTSCILM": 1.7,
-                "BAMLH0A0HYM2": 0.0,
-                "VIXCLS": 0.08,
-                "NFCI": 0.013,
-                "DCOILBRENTEU": -0.8575,
-                "DHHNGSP": 1.2903,
-                "IR": 1.0512,
-                "CPIAUCSL": 0.3503,
-                "CPILFESL": 0.2963,
-                "PCEPILFE": 0.2925,
-                "PCEPI": 0.3175,
-                "PPIACO": -0.1875,
-                "CES0500000003": 0.2104,
-                "T5YIE": -3.0,
-                "DGS2": 0.0,
-                "DFII10": 4.0,
-                "DFF": 0.0,
-                "BOPGIMP": 1.2853,
-                "BOPGEXP": 2.4863
-              },
-              "periods": {
-                "FORTREASNET69995": "2026-09-01",
-                "FORLTEQTYNET69995": "2026-09-01",
-                "FORLTCORPNET69995": "2026-09-01",
-                "DTWEXBGS": "2026-11-27",
-                "DEXJPUS": "2026-11-23",
-                "DEXUSEU": "2026-11-23",
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "VIXCLS": "2026-12-03",
-                "NFCI": "2026-11-27",
-                "DCOILBRENTEU": "2026-12-01",
-                "DHHNGSP": "2026-12-01",
-                "IR": "2026-10-01",
-                "CPIAUCSL": "2026-10-01",
-                "CPILFESL": "2026-10-01",
-                "PCEPILFE": "2026-10-01",
-                "PCEPI": "2026-10-01",
-                "PPIACO": "2026-10-01",
-                "CES0500000003": "2026-11-01",
-                "T5YIE": "2026-12-04",
-                "DGS2": "2026-12-03",
-                "DFII10": "2026-12-03",
-                "DFF": "2026-12-03",
-                "BOPGIMP": "2026-09-01",
-                "BOPGEXP": "2026-09-01"
-              },
-              "hypothesis_weights": {
-                "DFII10": -1,
-                "DTWEXBGS": -1,
-                "DGS2": -1,
-                "FORLTEQTYNET69995": 1
-              }
-            },
-            "position": {
-              "source": "GCR_CFTC",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-01",
-              "change_pp": 2.895,
-              "cot_z": null,
-              "scope": "futures position, not cash flow"
-            },
-            "rotation": {
-              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "price_asof": "2026-12-04",
-              "excess_sgov_pp": null,
-              "cross_rank": null,
-              "relative_rank": null
-            },
-            "technical": {
-              "source": "TIER1_DIRECTION",
-              "tier": {},
-              "price_return_pct": null,
-              "price_asof": "2026-12-04",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00"
-            },
-            "native": {
-              "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "context": {
-                "status": "OBSERVED",
-                "source": "OKX",
-                "source_url": "https://www.okx.com/api/v5/",
-                "symbol": "BTC-USDT-SWAP",
-                "funding_asof": "2026-12-06T16:00:00+00:00",
-                "funding_rate": -5.46715101211e-05,
-                "interval_hours": 8.0,
-                "annualized_pct": -5.98653035826045,
-                "basis_pct": -0.07509878049820617,
-                "quoted_spread_bps": 0.02135262471770118,
-                "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-06T16:37:26.985000+00:00",
-                "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-06T16:37:27.571000+00:00",
-                "spread_status": "OBSERVED"
-              },
-              "not_independent_price_confirmation": false
-            },
-            "regime": {
-              "source": "GCR_RISK_CONDITIONS",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "VIXCLS": 0.08,
-                "BAMLH0A0HYM2": 0.0,
-                "NFCI": 0.013
-              },
-              "periods": {
-                "VIXCLS": "2026-12-03",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "NFCI": "2026-11-27"
-              }
-            }
-          },
-          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
-        },
-        "fusion_coverage": {
-          "registered": 2126,
-          "evaluated": 566,
-          "missing": 1560,
-          "available_families": 7
-        },
-        "methods": [
-          {
-            "method_id": "flow_percentile",
-            "name": "Akış yüzdeliği",
-            "family": "flow",
-            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-            "signal": "REDUCE_CANDIDATE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "directional_pressure",
-            "name": "Yön baskısı",
-            "family": "flow",
-            "description": "Net akışı mutlak akış toplamına oranlar.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_percentile_pressure",
-            "name": "Akış + yön baskısı",
-            "family": "flow",
-            "description": "Yüzdeliği yön baskısıyla birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "robust_z",
-            "name": "Robust z-score",
-            "family": "normalization",
-            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "WAIT",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "tier1_gate",
-            "name": "Tier-1 teyit kapısı",
-            "family": "timing",
-            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_then_tier1",
-            "name": "Akış + Tier-1",
-            "family": "combined",
-            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          }
-        ]
-      }
-    },
-    {
-      "asset": "IBIT",
-      "label": "Bitcoin ETF",
-      "horizon": "1G",
-      "horizon_label": "1 gün",
-      "radar_status": "VAR",
-      "radar_action": "BEKLE · veri yok",
-      "flow_usd_m": -388.63084608,
-      "flow_percentile": 84.6,
-      "flow_pressure_pct": null,
-      "reference_count": 52,
       "tier1_status": "DIRECTION_ONLY",
       "tier1_n": 0,
       "tier1_hit": null,
@@ -22056,11 +21771,11 @@
         "tier1": {
           "side": -1,
           "asset": "BTC",
-          "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-          "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-          "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
           "entry_allowed": false,
-          "model_stage": "CONFIRMED",
+          "model_stage": "EARLY",
           "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
           "verdict": "DIRECTION_ONLY",
           "independent_by_asset_n": 0
@@ -22256,11 +21971,11 @@
               "tier": {
                 "side": -1,
                 "asset": "BTC",
-                "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-                "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-                "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
                 "entry_allowed": false,
-                "model_stage": "CONFIRMED",
+                "model_stage": "EARLY",
                 "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
               },
               "price_return_pct": null,
@@ -22305,7 +22020,372 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
+        },
+        "fusion_coverage": {
+          "registered": 2126,
+          "evaluated": 1078,
+          "missing": 1048,
+          "available_families": 8
+        },
+        "methods": [
+          {
+            "method_id": "flow_percentile",
+            "name": "Akış yüzdeliği",
+            "family": "flow",
+            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "directional_pressure",
+            "name": "Yön baskısı",
+            "family": "flow",
+            "description": "Net akışı mutlak akış toplamına oranlar.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_percentile_pressure",
+            "name": "Akış + yön baskısı",
+            "family": "flow",
+            "description": "Yüzdeliği yön baskısıyla birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "robust_z",
+            "name": "Robust z-score",
+            "family": "normalization",
+            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "tier1_gate",
+            "name": "Tier-1 teyit kapısı",
+            "family": "timing",
+            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_then_tier1",
+            "name": "Akış + Tier-1",
+            "family": "combined",
+            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          }
+        ]
+      }
+    },
+    {
+      "asset": "IBIT",
+      "label": "Bitcoin ETF",
+      "horizon": "1G",
+      "horizon_label": "1 gün",
+      "radar_status": "VAR",
+      "radar_action": "BEKLE · veri yok",
+      "flow_usd_m": -388.63084608,
+      "flow_percentile": 84.6,
+      "flow_pressure_pct": null,
+      "reference_count": 52,
+      "tier1_status": "DIRECTION_ONLY",
+      "tier1_n": 0,
+      "tier1_hit": null,
+      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
+      "as_of": "2026-12-06T16:36:45.145947+00:00",
+      "evidence": {
+        "radar": {
+          "strength": "Güçlü çıkış",
+          "magnitude_percentile": 84.6,
+          "reference_count": 52,
+          "robust_z_signed": -1.391745,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+          "flow_aum_pct": -1.0223797304450821,
+          "aum_asof": "2026-12-03",
+          "aum_basis": "official shares outstanding times NAV; estimated net assets",
+          "net_usd_m": -388.63084608
+        },
+        "tier1": {
+          "side": -1,
+          "asset": "BTC",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+          "entry_allowed": false,
+          "model_stage": "EARLY",
+          "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
+          "verdict": "DIRECTION_ONLY",
+          "independent_by_asset_n": 0
+        },
+        "tier1_key": "BTC",
+        "fusion": {
+          "version": "CAPITAL_FUSION_V1",
+          "families": {
+            "flow": -1,
+            "statistics": 0,
+            "liquidity": 1,
+            "macro": -1,
+            "position": 1,
+            "rotation": null,
+            "technical": -1,
+            "native": 1,
+            "regime": -1
+          },
+          "variants": {
+            "flow_percentile": -1,
+            "directional_pressure": null,
+            "flow_aum": -1,
+            "pct60": -1,
+            "pct90": 0,
+            "pressure40": null,
+            "aum025": -1,
+            "robust_z": 0,
+            "signed_z": null,
+            "ewma_z": null,
+            "acceleration": null,
+            "persistence": null,
+            "robust_z15": 0,
+            "macro_FORTREASNET69995": 1,
+            "macro_FORLTEQTYNET69995": -1,
+            "macro_FORLTCORPNET69995": -1,
+            "macro_DTWEXBGS": -1,
+            "macro_DEXJPUS": null,
+            "macro_DEXUSEU": null,
+            "macro_M2SL": 1,
+            "macro_TOTLL": 1,
+            "macro_DRTSCILM": 1,
+            "macro_BAMLH0A0HYM2": 0,
+            "macro_VIXCLS": 1,
+            "macro_NFCI": 1,
+            "macro_DCOILBRENTEU": -1,
+            "macro_DHHNGSP": 1,
+            "macro_IR": 1,
+            "macro_CPIAUCSL": 1,
+            "macro_CPILFESL": 1,
+            "macro_PCEPILFE": 1,
+            "macro_PCEPI": 1,
+            "macro_PPIACO": -1,
+            "macro_CES0500000003": 1,
+            "macro_T5YIE": -1,
+            "macro_DGS2": 0,
+            "macro_DFII10": 1,
+            "macro_DFF": 0,
+            "macro_BOPGIMP": 1,
+            "macro_BOPGEXP": 1,
+            "fed_futures_change": -1,
+            "cot_anomaly": null,
+            "cross_rank": null,
+            "tier_direction": -1,
+            "price_momentum": null,
+            "funding_contrarian": 1,
+            "native_basis": -1,
+            "native_inventory": null,
+            "native_curve": null
+          },
+          "evidence": {
+            "flow": {
+              "source": "GCR_SELECTED_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-04",
+              "provider": "ISHARES_HISTORY",
+              "context_horizon": "1G",
+              "net_usd_m": -388.63084608,
+              "percentile": 84.6,
+              "pressure": null,
+              "flow_aum_pct": -1.0223797304450821
+            },
+            "statistics": {
+              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "selected_flow_date": "2026-12-04",
+              "adaptive_date": "2026-12-03",
+              "robust_z": -1.391745,
+              "adaptive": {}
+            },
+            "liquidity": {
+              "source": "GCR_FRED_LIQUIDITY",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "lookback_context": "1A",
+              "changes": {
+                "M2SL": 0.5061,
+                "TOTLL": 0.4949,
+                "DRTSCILM": 1.7
+              },
+              "periods": {
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01"
+              },
+              "hypothesis": "more liquidity supports risk assets; test, not fact"
+            },
+            "macro": {
+              "source": "GCR_MACRO",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "FORTREASNET69995": 18821.0,
+                "FORLTEQTYNET69995": -82814.0,
+                "FORLTCORPNET69995": -22066.0,
+                "DTWEXBGS": -0.0929,
+                "DEXJPUS": null,
+                "DEXUSEU": null,
+                "M2SL": 0.5061,
+                "TOTLL": 0.1517,
+                "DRTSCILM": 1.7,
+                "BAMLH0A0HYM2": 0.0,
+                "VIXCLS": 0.08,
+                "NFCI": 0.013,
+                "DCOILBRENTEU": -0.8575,
+                "DHHNGSP": 1.2903,
+                "IR": 1.0512,
+                "CPIAUCSL": 0.3503,
+                "CPILFESL": 0.2963,
+                "PCEPILFE": 0.2925,
+                "PCEPI": 0.3175,
+                "PPIACO": -0.1875,
+                "CES0500000003": 0.2104,
+                "T5YIE": -3.0,
+                "DGS2": 0.0,
+                "DFII10": 4.0,
+                "DFF": 0.0,
+                "BOPGIMP": 1.2853,
+                "BOPGEXP": 2.4863
+              },
+              "periods": {
+                "FORTREASNET69995": "2026-09-01",
+                "FORLTEQTYNET69995": "2026-09-01",
+                "FORLTCORPNET69995": "2026-09-01",
+                "DTWEXBGS": "2026-11-27",
+                "DEXJPUS": "2026-11-23",
+                "DEXUSEU": "2026-11-23",
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "VIXCLS": "2026-12-03",
+                "NFCI": "2026-11-27",
+                "DCOILBRENTEU": "2026-12-01",
+                "DHHNGSP": "2026-12-01",
+                "IR": "2026-10-01",
+                "CPIAUCSL": "2026-10-01",
+                "CPILFESL": "2026-10-01",
+                "PCEPILFE": "2026-10-01",
+                "PCEPI": "2026-10-01",
+                "PPIACO": "2026-10-01",
+                "CES0500000003": "2026-11-01",
+                "T5YIE": "2026-12-04",
+                "DGS2": "2026-12-03",
+                "DFII10": "2026-12-03",
+                "DFF": "2026-12-03",
+                "BOPGIMP": "2026-09-01",
+                "BOPGEXP": "2026-09-01"
+              },
+              "hypothesis_weights": {
+                "DFII10": -1,
+                "DTWEXBGS": -1,
+                "DGS2": -1,
+                "FORLTEQTYNET69995": 1
+              }
+            },
+            "position": {
+              "source": "GCR_CFTC",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-01",
+              "change_pp": 2.895,
+              "cot_z": null,
+              "scope": "futures position, not cash flow"
+            },
+            "rotation": {
+              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "price_asof": "2026-12-04",
+              "excess_sgov_pp": null,
+              "cross_rank": null,
+              "relative_rank": null
+            },
+            "technical": {
+              "source": "TIER1_DIRECTION",
+              "tier": {
+                "side": -1,
+                "asset": "BTC",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+                "entry_allowed": false,
+                "model_stage": "EARLY",
+                "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
+              },
+              "price_return_pct": null,
+              "price_asof": "2026-12-04",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00"
+            },
+            "native": {
+              "source": "GCR_NATIVE_CONTEXT_ONLY",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "context": {
+                "status": "OBSERVED",
+                "source": "OKX",
+                "source_url": "https://www.okx.com/api/v5/",
+                "symbol": "BTC-USDT-SWAP",
+                "funding_asof": "2026-12-06T16:00:00+00:00",
+                "funding_rate": -5.46715101211e-05,
+                "interval_hours": 8.0,
+                "annualized_pct": -5.98653035826045,
+                "basis_pct": -0.07509878049820617,
+                "quoted_spread_bps": 0.02135262471770118,
+                "caveat": "settled funding only; quoted spread is not execution cost",
+                "basis_asof": "2026-12-06T16:37:26.985000+00:00",
+                "basis_status": "OBSERVED",
+                "quote_asof": "2026-12-06T16:37:27.571000+00:00",
+                "spread_status": "OBSERVED"
+              },
+              "not_independent_price_confirmation": false
+            },
+            "regime": {
+              "source": "GCR_RISK_CONDITIONS",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "VIXCLS": 0.08,
+                "BAMLH0A0HYM2": 0.0,
+                "NFCI": 0.013
+              },
+              "periods": {
+                "VIXCLS": "2026-12-03",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "NFCI": "2026-11-27"
+              }
+            }
+          },
+          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -22706,7 +22786,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23107,7 +23187,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23508,7 +23588,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23909,7 +23989,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24004,351 +24084,6 @@
       "flow_percentile": 80.8,
       "flow_pressure_pct": null,
       "reference_count": 52,
-      "tier1_status": "VADE YOK",
-      "tier1_n": 0,
-      "tier1_hit": null,
-      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
-      "as_of": "2026-12-06T16:36:45.145947+00:00",
-      "evidence": {
-        "radar": {
-          "strength": "Güçlü çıkış",
-          "magnitude_percentile": 80.8,
-          "reference_count": 52,
-          "robust_z_signed": -0.742598,
-          "robust_z_reference_count": 52,
-          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "flow_aum_pct": -2.481836308315961,
-          "aum_asof": "2026-12-03",
-          "aum_basis": "official shares outstanding times NAV; estimated net assets",
-          "net_usd_m": -96.85922120000001
-        },
-        "tier1": {},
-        "tier1_key": "ETH",
-        "fusion": {
-          "version": "CAPITAL_FUSION_V1",
-          "families": {
-            "flow": -1,
-            "statistics": 0,
-            "liquidity": 1,
-            "macro": -1,
-            "position": 1,
-            "rotation": null,
-            "technical": null,
-            "native": 1,
-            "regime": -1
-          },
-          "variants": {
-            "flow_percentile": -1,
-            "directional_pressure": null,
-            "flow_aum": -1,
-            "pct60": -1,
-            "pct90": 0,
-            "pressure40": null,
-            "aum025": -1,
-            "robust_z": 0,
-            "signed_z": null,
-            "ewma_z": null,
-            "acceleration": null,
-            "persistence": null,
-            "robust_z15": 0,
-            "macro_FORTREASNET69995": 1,
-            "macro_FORLTEQTYNET69995": -1,
-            "macro_FORLTCORPNET69995": -1,
-            "macro_DTWEXBGS": -1,
-            "macro_DEXJPUS": null,
-            "macro_DEXUSEU": null,
-            "macro_M2SL": 1,
-            "macro_TOTLL": 1,
-            "macro_DRTSCILM": 1,
-            "macro_BAMLH0A0HYM2": 0,
-            "macro_VIXCLS": 1,
-            "macro_NFCI": 1,
-            "macro_DCOILBRENTEU": -1,
-            "macro_DHHNGSP": 1,
-            "macro_IR": 1,
-            "macro_CPIAUCSL": 1,
-            "macro_CPILFESL": 1,
-            "macro_PCEPILFE": 1,
-            "macro_PCEPI": 1,
-            "macro_PPIACO": -1,
-            "macro_CES0500000003": 1,
-            "macro_T5YIE": -1,
-            "macro_DGS2": 0,
-            "macro_DFII10": 1,
-            "macro_DFF": 0,
-            "macro_BOPGIMP": 1,
-            "macro_BOPGEXP": 1,
-            "fed_futures_change": -1,
-            "cot_anomaly": null,
-            "cross_rank": null,
-            "tier_direction": null,
-            "price_momentum": null,
-            "funding_contrarian": 1,
-            "native_basis": -1,
-            "native_inventory": null,
-            "native_curve": null
-          },
-          "evidence": {
-            "flow": {
-              "source": "GCR_SELECTED_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-04",
-              "provider": "ISHARES_HISTORY",
-              "context_horizon": "1G",
-              "net_usd_m": -96.85922120000001,
-              "percentile": 80.8,
-              "pressure": null,
-              "flow_aum_pct": -2.481836308315961
-            },
-            "statistics": {
-              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "selected_flow_date": "2026-12-04",
-              "adaptive_date": "2026-12-03",
-              "robust_z": -0.742598,
-              "adaptive": {}
-            },
-            "liquidity": {
-              "source": "GCR_FRED_LIQUIDITY",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "lookback_context": "1A",
-              "changes": {
-                "M2SL": 0.5061,
-                "TOTLL": 0.4949,
-                "DRTSCILM": 1.7
-              },
-              "periods": {
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01"
-              },
-              "hypothesis": "more liquidity supports risk assets; test, not fact"
-            },
-            "macro": {
-              "source": "GCR_MACRO",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "FORTREASNET69995": 18821.0,
-                "FORLTEQTYNET69995": -82814.0,
-                "FORLTCORPNET69995": -22066.0,
-                "DTWEXBGS": -0.0929,
-                "DEXJPUS": null,
-                "DEXUSEU": null,
-                "M2SL": 0.5061,
-                "TOTLL": 0.1517,
-                "DRTSCILM": 1.7,
-                "BAMLH0A0HYM2": 0.0,
-                "VIXCLS": 0.08,
-                "NFCI": 0.013,
-                "DCOILBRENTEU": -0.8575,
-                "DHHNGSP": 1.2903,
-                "IR": 1.0512,
-                "CPIAUCSL": 0.3503,
-                "CPILFESL": 0.2963,
-                "PCEPILFE": 0.2925,
-                "PCEPI": 0.3175,
-                "PPIACO": -0.1875,
-                "CES0500000003": 0.2104,
-                "T5YIE": -3.0,
-                "DGS2": 0.0,
-                "DFII10": 4.0,
-                "DFF": 0.0,
-                "BOPGIMP": 1.2853,
-                "BOPGEXP": 2.4863
-              },
-              "periods": {
-                "FORTREASNET69995": "2026-09-01",
-                "FORLTEQTYNET69995": "2026-09-01",
-                "FORLTCORPNET69995": "2026-09-01",
-                "DTWEXBGS": "2026-11-27",
-                "DEXJPUS": "2026-11-23",
-                "DEXUSEU": "2026-11-23",
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "VIXCLS": "2026-12-03",
-                "NFCI": "2026-11-27",
-                "DCOILBRENTEU": "2026-12-01",
-                "DHHNGSP": "2026-12-01",
-                "IR": "2026-10-01",
-                "CPIAUCSL": "2026-10-01",
-                "CPILFESL": "2026-10-01",
-                "PCEPILFE": "2026-10-01",
-                "PCEPI": "2026-10-01",
-                "PPIACO": "2026-10-01",
-                "CES0500000003": "2026-11-01",
-                "T5YIE": "2026-12-04",
-                "DGS2": "2026-12-03",
-                "DFII10": "2026-12-03",
-                "DFF": "2026-12-03",
-                "BOPGIMP": "2026-09-01",
-                "BOPGEXP": "2026-09-01"
-              },
-              "hypothesis_weights": {
-                "DFII10": -1,
-                "DTWEXBGS": -1,
-                "DGS2": -1,
-                "FORLTEQTYNET69995": 1
-              }
-            },
-            "position": {
-              "source": "GCR_CFTC",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "date": "2026-12-01",
-              "change_pp": 3.766,
-              "cot_z": null,
-              "scope": "futures position, not cash flow"
-            },
-            "rotation": {
-              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00",
-              "price_asof": "2026-12-04",
-              "excess_sgov_pp": null,
-              "cross_rank": null,
-              "relative_rank": null
-            },
-            "technical": {
-              "source": "TIER1_DIRECTION",
-              "tier": {},
-              "price_return_pct": null,
-              "price_asof": "2026-12-04",
-              "observed_at": "2026-12-06T16:36:45.145947+00:00"
-            },
-            "native": {
-              "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-06T16:37:23.655857+00:00",
-              "context": {
-                "status": "OBSERVED",
-                "source": "OKX",
-                "source_url": "https://www.okx.com/api/v5/",
-                "symbol": "ETH-USDT-SWAP",
-                "funding_asof": "2026-12-06T16:00:00+00:00",
-                "funding_rate": -7.78634163653e-05,
-                "interval_hours": 8.0,
-                "annualized_pct": -8.526044092000348,
-                "basis_pct": -0.0569976651559001,
-                "quoted_spread_bps": 0.06871364618650193,
-                "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-06T16:37:27.108000+00:00",
-                "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-06T16:37:27.359000+00:00",
-                "spread_status": "OBSERVED"
-              },
-              "not_independent_price_confirmation": false
-            },
-            "regime": {
-              "source": "GCR_RISK_CONDITIONS",
-              "observed_at": "2026-12-06T16:36:34.657175+00:00",
-              "changes": {
-                "VIXCLS": 0.08,
-                "BAMLH0A0HYM2": 0.0,
-                "NFCI": 0.013
-              },
-              "periods": {
-                "VIXCLS": "2026-12-03",
-                "BAMLH0A0HYM2": "2026-12-03",
-                "NFCI": "2026-11-27"
-              }
-            }
-          },
-          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
-        },
-        "fusion_coverage": {
-          "registered": 2126,
-          "evaluated": 566,
-          "missing": 1560,
-          "available_families": 7
-        },
-        "methods": [
-          {
-            "method_id": "flow_percentile",
-            "name": "Akış yüzdeliği",
-            "family": "flow",
-            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-            "signal": "REDUCE_CANDIDATE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "directional_pressure",
-            "name": "Yön baskısı",
-            "family": "flow",
-            "description": "Net akışı mutlak akış toplamına oranlar.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_percentile_pressure",
-            "name": "Akış + yön baskısı",
-            "family": "flow",
-            "description": "Yüzdeliği yön baskısıyla birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "robust_z",
-            "name": "Robust z-score",
-            "family": "normalization",
-            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "WAIT",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "tier1_gate",
-            "name": "Tier-1 teyit kapısı",
-            "family": "timing",
-            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_then_tier1",
-            "name": "Akış + Tier-1",
-            "family": "combined",
-            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          }
-        ]
-      }
-    },
-    {
-      "asset": "ETHA",
-      "label": "Ether ETF",
-      "horizon": "1G",
-      "horizon_label": "1 gün",
-      "radar_status": "VAR",
-      "radar_action": "BEKLE · veri yok",
-      "flow_usd_m": -96.85922120000001,
-      "flow_percentile": 80.8,
-      "flow_pressure_pct": null,
-      "reference_count": 52,
       "tier1_status": "DIRECTION_ONLY",
       "tier1_n": 0,
       "tier1_hit": null,
@@ -24370,11 +24105,11 @@
         "tier1": {
           "side": -1,
           "asset": "ETH",
-          "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-          "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-          "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
           "entry_allowed": false,
-          "model_stage": "EARLY",
+          "model_stage": "HELD",
           "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
           "verdict": "DIRECTION_ONLY",
           "independent_by_asset_n": 0
@@ -24570,11 +24305,11 @@
               "tier": {
                 "side": -1,
                 "asset": "ETH",
-                "publication_utc": "2026-12-06T08:02:43.618763+00:00",
-                "observed_utc": "2026-12-06T08:56:58.215824+00:00",
-                "source_hash": "857a4cabc4df22126aa50da357b556c18992e1c6eac299b3c078d6c3c627ef8b",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
                 "entry_allowed": false,
-                "model_stage": "EARLY",
+                "model_stage": "HELD",
                 "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
               },
               "price_return_pct": null,
@@ -24619,7 +24354,372 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
+        },
+        "fusion_coverage": {
+          "registered": 2126,
+          "evaluated": 1078,
+          "missing": 1048,
+          "available_families": 8
+        },
+        "methods": [
+          {
+            "method_id": "flow_percentile",
+            "name": "Akış yüzdeliği",
+            "family": "flow",
+            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "directional_pressure",
+            "name": "Yön baskısı",
+            "family": "flow",
+            "description": "Net akışı mutlak akış toplamına oranlar.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_percentile_pressure",
+            "name": "Akış + yön baskısı",
+            "family": "flow",
+            "description": "Yüzdeliği yön baskısıyla birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "robust_z",
+            "name": "Robust z-score",
+            "family": "normalization",
+            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "tier1_gate",
+            "name": "Tier-1 teyit kapısı",
+            "family": "timing",
+            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_then_tier1",
+            "name": "Akış + Tier-1",
+            "family": "combined",
+            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          }
+        ]
+      }
+    },
+    {
+      "asset": "ETHA",
+      "label": "Ether ETF",
+      "horizon": "1G",
+      "horizon_label": "1 gün",
+      "radar_status": "VAR",
+      "radar_action": "BEKLE · veri yok",
+      "flow_usd_m": -96.85922120000001,
+      "flow_percentile": 80.8,
+      "flow_pressure_pct": null,
+      "reference_count": 52,
+      "tier1_status": "DIRECTION_ONLY",
+      "tier1_n": 0,
+      "tier1_hit": null,
+      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
+      "as_of": "2026-12-06T16:36:45.145947+00:00",
+      "evidence": {
+        "radar": {
+          "strength": "Güçlü çıkış",
+          "magnitude_percentile": 80.8,
+          "reference_count": 52,
+          "robust_z_signed": -0.742598,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+          "flow_aum_pct": -2.481836308315961,
+          "aum_asof": "2026-12-03",
+          "aum_basis": "official shares outstanding times NAV; estimated net assets",
+          "net_usd_m": -96.85922120000001
+        },
+        "tier1": {
+          "side": -1,
+          "asset": "ETH",
+          "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+          "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+          "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+          "entry_allowed": false,
+          "model_stage": "HELD",
+          "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
+          "verdict": "DIRECTION_ONLY",
+          "independent_by_asset_n": 0
+        },
+        "tier1_key": "ETH",
+        "fusion": {
+          "version": "CAPITAL_FUSION_V1",
+          "families": {
+            "flow": -1,
+            "statistics": 0,
+            "liquidity": 1,
+            "macro": -1,
+            "position": 1,
+            "rotation": null,
+            "technical": -1,
+            "native": 1,
+            "regime": -1
+          },
+          "variants": {
+            "flow_percentile": -1,
+            "directional_pressure": null,
+            "flow_aum": -1,
+            "pct60": -1,
+            "pct90": 0,
+            "pressure40": null,
+            "aum025": -1,
+            "robust_z": 0,
+            "signed_z": null,
+            "ewma_z": null,
+            "acceleration": null,
+            "persistence": null,
+            "robust_z15": 0,
+            "macro_FORTREASNET69995": 1,
+            "macro_FORLTEQTYNET69995": -1,
+            "macro_FORLTCORPNET69995": -1,
+            "macro_DTWEXBGS": -1,
+            "macro_DEXJPUS": null,
+            "macro_DEXUSEU": null,
+            "macro_M2SL": 1,
+            "macro_TOTLL": 1,
+            "macro_DRTSCILM": 1,
+            "macro_BAMLH0A0HYM2": 0,
+            "macro_VIXCLS": 1,
+            "macro_NFCI": 1,
+            "macro_DCOILBRENTEU": -1,
+            "macro_DHHNGSP": 1,
+            "macro_IR": 1,
+            "macro_CPIAUCSL": 1,
+            "macro_CPILFESL": 1,
+            "macro_PCEPILFE": 1,
+            "macro_PCEPI": 1,
+            "macro_PPIACO": -1,
+            "macro_CES0500000003": 1,
+            "macro_T5YIE": -1,
+            "macro_DGS2": 0,
+            "macro_DFII10": 1,
+            "macro_DFF": 0,
+            "macro_BOPGIMP": 1,
+            "macro_BOPGEXP": 1,
+            "fed_futures_change": -1,
+            "cot_anomaly": null,
+            "cross_rank": null,
+            "tier_direction": -1,
+            "price_momentum": null,
+            "funding_contrarian": 1,
+            "native_basis": -1,
+            "native_inventory": null,
+            "native_curve": null
+          },
+          "evidence": {
+            "flow": {
+              "source": "GCR_SELECTED_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-04",
+              "provider": "ISHARES_HISTORY",
+              "context_horizon": "1G",
+              "net_usd_m": -96.85922120000001,
+              "percentile": 80.8,
+              "pressure": null,
+              "flow_aum_pct": -2.481836308315961
+            },
+            "statistics": {
+              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "selected_observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "selected_flow_date": "2026-12-04",
+              "adaptive_date": "2026-12-03",
+              "robust_z": -0.742598,
+              "adaptive": {}
+            },
+            "liquidity": {
+              "source": "GCR_FRED_LIQUIDITY",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "lookback_context": "1A",
+              "changes": {
+                "M2SL": 0.5061,
+                "TOTLL": 0.4949,
+                "DRTSCILM": 1.7
+              },
+              "periods": {
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01"
+              },
+              "hypothesis": "more liquidity supports risk assets; test, not fact"
+            },
+            "macro": {
+              "source": "GCR_MACRO",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "FORTREASNET69995": 18821.0,
+                "FORLTEQTYNET69995": -82814.0,
+                "FORLTCORPNET69995": -22066.0,
+                "DTWEXBGS": -0.0929,
+                "DEXJPUS": null,
+                "DEXUSEU": null,
+                "M2SL": 0.5061,
+                "TOTLL": 0.1517,
+                "DRTSCILM": 1.7,
+                "BAMLH0A0HYM2": 0.0,
+                "VIXCLS": 0.08,
+                "NFCI": 0.013,
+                "DCOILBRENTEU": -0.8575,
+                "DHHNGSP": 1.2903,
+                "IR": 1.0512,
+                "CPIAUCSL": 0.3503,
+                "CPILFESL": 0.2963,
+                "PCEPILFE": 0.2925,
+                "PCEPI": 0.3175,
+                "PPIACO": -0.1875,
+                "CES0500000003": 0.2104,
+                "T5YIE": -3.0,
+                "DGS2": 0.0,
+                "DFII10": 4.0,
+                "DFF": 0.0,
+                "BOPGIMP": 1.2853,
+                "BOPGEXP": 2.4863
+              },
+              "periods": {
+                "FORTREASNET69995": "2026-09-01",
+                "FORLTEQTYNET69995": "2026-09-01",
+                "FORLTCORPNET69995": "2026-09-01",
+                "DTWEXBGS": "2026-11-27",
+                "DEXJPUS": "2026-11-23",
+                "DEXUSEU": "2026-11-23",
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "VIXCLS": "2026-12-03",
+                "NFCI": "2026-11-27",
+                "DCOILBRENTEU": "2026-12-01",
+                "DHHNGSP": "2026-12-01",
+                "IR": "2026-10-01",
+                "CPIAUCSL": "2026-10-01",
+                "CPILFESL": "2026-10-01",
+                "PCEPILFE": "2026-10-01",
+                "PCEPI": "2026-10-01",
+                "PPIACO": "2026-10-01",
+                "CES0500000003": "2026-11-01",
+                "T5YIE": "2026-12-04",
+                "DGS2": "2026-12-03",
+                "DFII10": "2026-12-03",
+                "DFF": "2026-12-03",
+                "BOPGIMP": "2026-09-01",
+                "BOPGEXP": "2026-09-01"
+              },
+              "hypothesis_weights": {
+                "DFII10": -1,
+                "DTWEXBGS": -1,
+                "DGS2": -1,
+                "FORLTEQTYNET69995": 1
+              }
+            },
+            "position": {
+              "source": "GCR_CFTC",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "date": "2026-12-01",
+              "change_pp": 3.766,
+              "cot_z": null,
+              "scope": "futures position, not cash flow"
+            },
+            "rotation": {
+              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00",
+              "price_asof": "2026-12-04",
+              "excess_sgov_pp": null,
+              "cross_rank": null,
+              "relative_rank": null
+            },
+            "technical": {
+              "source": "TIER1_DIRECTION",
+              "tier": {
+                "side": -1,
+                "asset": "ETH",
+                "publication_utc": "2026-12-06T17:02:33.707709+00:00",
+                "observed_utc": "2026-12-06T17:57:53.444343+00:00",
+                "source_hash": "51024999fc2fefc2c17533f441fbe40ab419ccdf58c7273f79314ba472d88cc2",
+                "entry_allowed": false,
+                "model_stage": "HELD",
+                "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
+              },
+              "price_return_pct": null,
+              "price_asof": "2026-12-04",
+              "observed_at": "2026-12-06T16:36:45.145947+00:00"
+            },
+            "native": {
+              "source": "GCR_NATIVE_CONTEXT_ONLY",
+              "observed_at": "2026-12-06T16:37:23.655857+00:00",
+              "context": {
+                "status": "OBSERVED",
+                "source": "OKX",
+                "source_url": "https://www.okx.com/api/v5/",
+                "symbol": "ETH-USDT-SWAP",
+                "funding_asof": "2026-12-06T16:00:00+00:00",
+                "funding_rate": -7.78634163653e-05,
+                "interval_hours": 8.0,
+                "annualized_pct": -8.526044092000348,
+                "basis_pct": -0.0569976651559001,
+                "quoted_spread_bps": 0.06871364618650193,
+                "caveat": "settled funding only; quoted spread is not execution cost",
+                "basis_asof": "2026-12-06T16:37:27.108000+00:00",
+                "basis_status": "OBSERVED",
+                "quote_asof": "2026-12-06T16:37:27.359000+00:00",
+                "spread_status": "OBSERVED"
+              },
+              "not_independent_price_confirmation": false
+            },
+            "regime": {
+              "source": "GCR_RISK_CONDITIONS",
+              "observed_at": "2026-12-06T16:36:34.657175+00:00",
+              "changes": {
+                "VIXCLS": 0.08,
+                "BAMLH0A0HYM2": 0.0,
+                "NFCI": 0.013
+              },
+              "periods": {
+                "VIXCLS": "2026-12-03",
+                "BAMLH0A0HYM2": "2026-12-03",
+                "NFCI": "2026-11-27"
+              }
+            }
+          },
+          "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25020,7 +25120,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25421,7 +25521,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25822,7 +25922,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -26223,7 +26323,7 @@
             }
           },
           "source_sha": "578316328d6084f11b0364bb31ccdd010d78a6b5",
-          "tier_sha": "eece0ef99cae57b7b4c176eaac1206a25890bd32"
+          "tier_sha": "b6076e9742098d234db39aba59ec0d2806dca123"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -26314,9 +26414,9 @@
       "issues": [
         "radar: birincil akış doğrulanamadı: SPY, QQQ, DIA, IWM, SGOV, SHY, GLD, SLV, CPER, USO, IBIT, ETHA",
         "radar: vade bazlı güncel veri eksik: QQQ/3A, QQQ/1Y, CPER/1G, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1A, USO/3A, USO/1Y",
-        "tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, QQQ/4S, GLD/4S, GLD/1G, SLV/4S, IBIT/4S, ETHA/4S"
+        "tier1: güncel varlık/vade yön kaydı eksik: GLD/4S, GLD/1G"
       ],
-      "checked_at": "2026-12-06T16:42:40.624408+00:00",
+      "checked_at": "2026-12-06T22:49:49.868643+00:00",
       "primary_current": 0,
       "primary_expected": 12,
       "flow_horizons_available": 50,
@@ -26334,13 +26434,8 @@
         "USO/1Y"
       ],
       "tier_missing": [
-        "SPY/4S",
-        "QQQ/4S",
         "GLD/4S",
-        "GLD/1G",
-        "SLV/4S",
-        "IBIT/4S",
-        "ETHA/4S"
+        "GLD/1G"
       ]
     },
     "corroboration": {
@@ -26350,7 +26445,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-12-06T16:42:42.525079+00:00",
+      "checked_at": "2026-12-06T22:49:51.624615+00:00",
       "sources": {
         "radar_primary": {
           "role": "flow_and_macro",
@@ -26463,7 +26558,7 @@
       },
       {
         "track": "CPER/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26541,7 +26636,7 @@
       },
       {
         "track": "DIA/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26619,7 +26714,7 @@
       },
       {
         "track": "ETHA/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26697,7 +26792,7 @@
       },
       {
         "track": "GLD/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26775,7 +26870,7 @@
       },
       {
         "track": "IBIT/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26853,7 +26948,7 @@
       },
       {
         "track": "IWM/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26931,7 +27026,7 @@
       },
       {
         "track": "QQQ/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -27009,7 +27104,7 @@
       },
       {
         "track": "SHY/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -27087,7 +27182,7 @@
       },
       {
         "track": "SLV/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -27165,7 +27260,7 @@
       },
       {
         "track": "SPY/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -27243,7 +27338,7 @@
       },
       {
         "track": "USO/4S",
-        "scheduled": 14,
+        "scheduled": 15,
         "overlapping_windows_excluded": 3,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -27255,7 +27350,7 @@
         "completed_trials": 0
       }
     ],
-    "decision_count": 264,
+    "decision_count": 275,
     "outcome_count": 110,
     "paper_approved": false,
     "live_allowed": false
@@ -27265,18 +27360,17 @@
       {
         "track": "SPY/4S",
         "registered": 2126,
-        "available_now": 308,
-        "missing_now": 1818,
+        "available_now": 564,
+        "missing_now": 1562,
         "ever_available": 568,
         "pending": 564,
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1350,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
-          "technical",
           "native",
           "directional_pressure",
           "signed_z",
@@ -27287,7 +27381,6 @@
           "cross_rank",
           "funding_contrarian",
           "price_momentum",
-          "tier_direction",
           "macro_DEXJPUS",
           "macro_DEXUSEU",
           "pressure40",
@@ -27307,7 +27400,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 678,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "native",
@@ -27339,7 +27432,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27365,7 +27458,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27391,7 +27484,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "robust_z",
@@ -27419,7 +27512,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "flow_percentile",
@@ -27445,19 +27538,18 @@
       {
         "track": "QQQ/4S",
         "registered": 2126,
-        "available_now": 168,
-        "missing_now": 1958,
+        "available_now": 296,
+        "missing_now": 1830,
         "ever_available": 568,
         "pending": 296,
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1350,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "statistics",
           "rotation",
-          "technical",
           "native",
           "flow_percentile",
           "directional_pressure",
@@ -27471,7 +27563,6 @@
           "cross_rank",
           "funding_contrarian",
           "price_momentum",
-          "tier_direction",
           "macro_DEXJPUS",
           "macro_DEXUSEU",
           "pct60",
@@ -27495,7 +27586,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 742,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -27535,7 +27626,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "statistics",
           "position",
@@ -27573,7 +27664,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "statistics",
           "position",
@@ -27611,7 +27702,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -27652,7 +27743,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -27696,7 +27787,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 902,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27730,7 +27821,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 422,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27764,7 +27855,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27790,7 +27881,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27816,7 +27907,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "robust_z",
@@ -27844,7 +27935,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "flow_percentile",
@@ -27878,7 +27969,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1244,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27912,7 +28003,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 624,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27946,7 +28037,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27972,7 +28063,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27998,7 +28089,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28024,7 +28115,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "native",
@@ -28055,7 +28146,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 740,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "rotation",
@@ -28090,7 +28181,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 372,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "rotation",
@@ -28125,7 +28216,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "native",
@@ -28153,7 +28244,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "native",
@@ -28181,7 +28272,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "native",
@@ -28209,7 +28300,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "native",
@@ -28242,7 +28333,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1244,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28276,7 +28367,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 624,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28310,7 +28401,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28336,7 +28427,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28362,7 +28453,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28388,7 +28479,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28417,7 +28508,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1756,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28451,7 +28542,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1136,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28485,7 +28576,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28511,7 +28602,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28537,7 +28628,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28563,7 +28654,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28584,18 +28675,17 @@
       {
         "track": "SLV/4S",
         "registered": 2126,
-        "available_now": 308,
-        "missing_now": 1818,
+        "available_now": 564,
+        "missing_now": 1562,
         "ever_available": 568,
         "pending": 564,
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2012,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
-          "technical",
           "native",
           "directional_pressure",
           "signed_z",
@@ -28606,7 +28696,6 @@
           "cross_rank",
           "funding_contrarian",
           "price_momentum",
-          "tier_direction",
           "macro_DEXJPUS",
           "macro_DEXUSEU",
           "pressure40",
@@ -28626,7 +28715,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1136,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "native",
@@ -28658,7 +28747,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28684,7 +28773,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28710,7 +28799,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28736,7 +28825,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28765,7 +28854,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 944,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28806,7 +28895,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 474,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28847,7 +28936,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28886,7 +28975,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28925,7 +29014,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28964,7 +29053,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29006,7 +29095,7 @@
         "never_tested": 1816,
         "only_unpriceable": 0,
         "priced_method_windows": 1080,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -29041,7 +29130,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 474,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -29076,7 +29165,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow_percentile",
           "robust_z",
@@ -29105,7 +29194,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29144,7 +29233,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29183,7 +29272,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29217,18 +29306,17 @@
       {
         "track": "IBIT/4S",
         "registered": 2126,
-        "available_now": 566,
-        "missing_now": 1560,
+        "available_now": 1078,
+        "missing_now": 1048,
         "ever_available": 1082,
         "pending": 1078,
         "tested": 826,
         "never_tested": 1300,
         "only_unpriceable": 0,
         "priced_method_windows": 2532,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
-          "technical",
           "directional_pressure",
           "signed_z",
           "ewma_z",
@@ -29237,7 +29325,6 @@
           "cot_anomaly",
           "cross_rank",
           "price_momentum",
-          "tier_direction",
           "macro_DEXJPUS",
           "macro_DEXUSEU",
           "pressure40",
@@ -29256,7 +29343,7 @@
         "never_tested": 1556,
         "only_unpriceable": 0,
         "priced_method_windows": 1140,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "directional_pressure",
@@ -29285,7 +29372,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29308,7 +29395,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29331,7 +29418,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29354,7 +29441,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29379,18 +29466,17 @@
       {
         "track": "ETHA/4S",
         "registered": 2126,
-        "available_now": 566,
-        "missing_now": 1560,
+        "available_now": 1078,
+        "missing_now": 1048,
         "ever_available": 1082,
         "pending": 1078,
         "tested": 826,
         "never_tested": 1300,
         "only_unpriceable": 0,
         "priced_method_windows": 2532,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
-          "technical",
           "directional_pressure",
           "signed_z",
           "ewma_z",
@@ -29399,7 +29485,6 @@
           "cot_anomaly",
           "cross_rank",
           "price_momentum",
-          "tier_direction",
           "macro_DEXJPUS",
           "macro_DEXUSEU",
           "pressure40",
@@ -29418,7 +29503,7 @@
         "never_tested": 1556,
         "only_unpriceable": 0,
         "priced_method_windows": 1140,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "rotation",
           "directional_pressure",
@@ -29447,7 +29532,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29470,7 +29555,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29493,7 +29578,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "robust_z",
           "signed_z",
@@ -29518,7 +29603,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 17,
+        "observations": 18,
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29554,8 +29639,8 @@
     "status": "CROSS_OBSERVED",
     "totals": {
       "registered": 31104,
-      "available_now": 8412,
-      "missing_now": 22692,
+      "available_now": 9184,
+      "missing_now": 21920,
       "pending": 9588,
       "tested": 1308,
       "priced_method_windows": 1308
@@ -29564,8 +29649,8 @@
   "native_etf_research": {
     "schema": "CAPITAL_NATIVE_ETF_OPEN_MOMENTUM_V1",
     "status": "NO_FRESH_NATIVE_REFERENCE",
-    "receipt": "state/coverage_native_etf_v1/receipts/2ab06e97e00e0b57004d1f630efbd7fed6f78ff8fc0248b3c5d8c8f79a25e12f.json",
-    "observed_at": "2026-12-06T16:42:42.816776+00:00",
+    "receipt": "state/coverage_native_etf_v1/receipts/2e144fa68975ebeb1d01af6f8ecfb50294fedfe9ee228e20bc492fbcdb2f3fce.json",
+    "observed_at": "2026-12-06T22:49:52.178947+00:00",
     "native_available": 0,
     "native_expected": 24,
     "catalogue_per_cell": 216,
