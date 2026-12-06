@@ -1,0 +1,55 @@
+import unittest
+from datetime import datetime, timezone, timedelta
+from types import SimpleNamespace
+from dataclasses import dataclass
+from copy import deepcopy
+from config import ASSETS,HORIZONS
+from fusion import VERSION,FAMILIES,VARIANTS
+from fusion_coverage import fresh_state,register
+from native_etf_research import signal,collect,LANE,scoped_report
+
+@dataclass(frozen=True)
+class Cell:
+    asset:str
+    horizon:str
+    evidence:dict
+
+class NativeETF(unittest.TestCase):
+    def test_exact_asof_and_no_gap_imputation(self):
+        # 15:30 ET Friday and exact 11:30 ET prior; a 16:00 ET terminal
+        # quote is not a valid hourly opening mark.
+        t=int(datetime(2026,12,4,20,30,tzinfo=timezone.utc).timestamp())
+        bars=[(t-4*3600,100),(t,102),(t+1800,103),(t+86400,1000)]
+        r=signal(bars,4,t+1800,t+1800)
+        self.assertEqual(r["side"],1)
+        self.assertEqual(r["latest_ts"],t)
+        self.assertIsNone(signal(bars,4,t+7200,t+1800))
+        self.assertIsNone(signal([(t,102)],4,t+1800,t+1800))
+        self.assertIsNone(signal(bars+[(t,103)],4,t+1800,t+1800))
+
+    def test_direct_unmapped_asset_and_original_untouched(self):
+        now=datetime(2026,12,4,20,40,tzinfo=timezone.utc);ts=int(now.timestamp())-600
+        cells=[Cell(a.symbol,h,{"fusion":{"version":VERSION,
+               "families":{k:1 for k in FAMILIES},"variants":{k:1 for k in VARIANTS},
+               "evidence":{}}}) for a in ASSETS for h in HORIZONS]
+        before=deepcopy(cells)
+        def prices(sym,start,end,interval):
+            if sym!="DIA":return []
+            return [(ts-24*3600,100),(ts-4*3600,102),(ts,103)]
+        new,seen,receipts=collect(cells,now,prices,lambda:now+timedelta(seconds=30))
+        self.assertEqual(cells,before)
+        self.assertEqual(receipts["DIA/4S"]["side"],1)
+        self.assertEqual(receipts["DIA/1G"]["side"],1)
+        self.assertIsNone(receipts["SPY/4S"])
+        reg=register(fresh_state(LANE),new,seen,"a"*40,None,"b"*40,LANE)
+        dated={r[0] for r in reg["cells"] if r[3] is not None}
+        self.assertEqual(dated,{"DIA/4S","DIA/1G"})
+        self.assertTrue(all(x[0].startswith("native_etf_open_return:") for x in LANE.catalogue))
+
+    def test_out_of_scope_horizons_not_counted_as_missing(self):
+        def row(track):
+            return {"track":track,"registered":216,"available_now":0,"missing_now":216,
+                    "pending":0,"tested":0,"priced_method_windows":0}
+        sums,md=scoped_report([row("DIA/4S"),row("DIA/1Y")])
+        self.assertEqual(sums["registered"],216)
+        self.assertNotIn("DIA/1Y",md)
