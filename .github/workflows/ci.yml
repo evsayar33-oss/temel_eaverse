@@ -31,7 +31,7 @@ jobs:
               bars=_prices(sym,now-7*86400,now,"1h")
               known=max((ts for ts,_ in bars),default=0)
               matched=[h for h in (4,24) if signal(bars,h,known,known)]
-              print("DIRECT_HISTORICAL_ETF_REFERENCE",sym,len(bars),matched)
+              print("DIRECT_HISTORICAL_ETF_REFERENCE",sym,len(bars),matched,[ts for ts,_ in bars[-8:]])
               return bool(matched)
           with ThreadPoolExecutor(max_workers=4) as pool:
               assert sum(pool.map(check,symbols))>=3, "Too few native ETF reference pairs"

@@ -16,16 +16,19 @@ class Cell:
 
 class NativeETF(unittest.TestCase):
     def test_exact_asof_and_no_gap_imputation(self):
-        bars=[(0,100),(14400,102),(18000,103),(36000,1000)]
-        r=signal(bars,4,15000,15000)
+        # 15:30 ET Friday and exact 11:30 ET prior; a 16:00 ET terminal
+        # quote is not a valid hourly opening mark.
+        t=int(datetime(2026,12,4,20,30,tzinfo=timezone.utc).timestamp())
+        bars=[(t-4*3600,100),(t,102),(t+1800,103),(t+86400,1000)]
+        r=signal(bars,4,t+1800,t+1800)
         self.assertEqual(r["side"],1)
-        self.assertEqual(r["latest_ts"],14400)
-        self.assertIsNone(signal(bars,4,20000,20000)) # latest has no exact prior
-        self.assertIsNone(signal(bars,4,21000,15000)) # stale
-        self.assertIsNone(signal([(14400,102)],4,15000,15000))
+        self.assertEqual(r["latest_ts"],t)
+        self.assertIsNone(signal(bars,4,t+7200,t+1800))
+        self.assertIsNone(signal([(t,102)],4,t+1800,t+1800))
+        self.assertIsNone(signal(bars+[(t,103)],4,t+1800,t+1800))
 
     def test_direct_unmapped_asset_and_original_untouched(self):
-        now=datetime(2026,12,4,20,17,tzinfo=timezone.utc);ts=int(now.timestamp())-600
+        now=datetime(2026,12,4,20,40,tzinfo=timezone.utc);ts=int(now.timestamp())-600
         cells=[Cell(a.symbol,h,{"fusion":{"version":VERSION,
                "families":{k:1 for k in FAMILIES},"variants":{k:1 for k in VARIANTS},
                "evidence":{}}}) for a in ASSETS for h in HORIZONS]

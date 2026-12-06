@@ -9,6 +9,7 @@ from dataclasses import replace
 from datetime import datetime, timezone
 from math import isfinite
 from pathlib import Path
+from zoneinfo import ZoneInfo
 import json
 
 from config import ASSETS
@@ -20,6 +21,7 @@ ROOT = Path("state/coverage_native_etf_v1")
 REPORT = Path("COVERAGE_NATIVE_ETF.md")
 HOURS = {"4S":4,"1G":24}
 STALE_SECONDS = 90*60
+NY = ZoneInfo("America/New_York")
 # The underlying encoder's price_momentum slot is private to this lane; the
 # catalogue ID and evidence record describe the actual native price definition.
 CATALOG = tuple((name.replace("cross:price_momentum:", "native_etf_open_return:",1), group, policy, reverse)
@@ -36,6 +38,12 @@ def signal(rows, hours, observed, cutoff):
         if type(ts) is not int or type(price) not in (int,float) or not isfinite(price) or price<=0:
             continue
         if ts>cutoff:
+            continue
+        # The Yahoo chart may append a last-trade/closing quote outside the
+        # hourly bar-opening grid. US ETF regular-session starts are :30 ET.
+        # Neither the closing quote nor a pre/post-market print is a bar open.
+        local=datetime.fromtimestamp(ts,NY)
+        if local.weekday()>=5 or not (9<=local.hour<=15 and local.minute==30 and local.second==0):
             continue
         if ts in valid:
             return None
