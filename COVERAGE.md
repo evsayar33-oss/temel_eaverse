@@ -2,19 +2,19 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-07T08:28:31+00:00
+Son gözlem (UTC): 2026-12-07T20:16:26+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 56,876 |
-| Şu anda veri eksik | 96,196 |
+| Şu anda hesaplanabilir | 48,148 |
+| Şu anda veri eksik | 104,924 |
 | En az bir kez hesaplanabilir | 60,918 |
-| İleri fiyat bekliyor | 59,522 |
-| Gerçek fiyatla sonuçlanmış yöntem | 10,790 |
-| Henüz fiyatlı sonucu olmayan | 142,282 |
+| İleri fiyat bekliyor | 57,066 |
+| Gerçek fiyatla sonuçlanmış yöntem | 12,080 |
+| Henüz fiyatlı sonucu olmayan | 140,992 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 26,648 |
+| Toplam fiyatlı yöntem-pencere | 33,400 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -25,13 +25,13 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 
 | Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
 |---|---:|---:|---:|---:|---:|---:|
-| SPY/4S | 2126 | 308 | 1818 | 564 | 568 | 1558 |
+| SPY/4S | 2126 | 308 | 1818 | 308 | 568 | 1558 |
 | SPY/1G | 2126 | 564 | 1562 | 564 | 568 | 1558 |
 | SPY/1H | 2126 | 1084 | 1042 | 1088 | 0 | 2126 |
 | SPY/1A | 2126 | 1084 | 1042 | 1088 | 0 | 2126 |
 | SPY/3A | 2126 | 1080 | 1046 | 1084 | 0 | 2126 |
 | SPY/1Y | 2126 | 1068 | 1058 | 1072 | 0 | 2126 |
-| QQQ/4S | 2126 | 168 | 1958 | 296 | 568 | 1558 |
+| QQQ/4S | 2126 | 168 | 1958 | 168 | 568 | 1558 |
 | QQQ/1G | 2126 | 296 | 1830 | 296 | 568 | 1558 |
 | QQQ/1H | 2126 | 300 | 1826 | 1074 | 0 | 2126 |
 | QQQ/1A | 2126 | 300 | 1826 | 304 | 0 | 2126 |
@@ -67,7 +67,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 2126 | 1084 | 1042 | 1088 | 0 | 2126 |
 | GLD/3A | 2126 | 1084 | 1042 | 1088 | 0 | 2126 |
 | GLD/1Y | 2126 | 1078 | 1048 | 1082 | 0 | 2126 |
-| SLV/4S | 2126 | 308 | 1818 | 564 | 568 | 1558 |
+| SLV/4S | 2126 | 308 | 1818 | 308 | 568 | 1558 |
 | SLV/1G | 2126 | 564 | 1562 | 564 | 568 | 1558 |
 | SLV/1H | 2126 | 1084 | 1042 | 1088 | 0 | 2126 |
 | SLV/1A | 2126 | 1084 | 1042 | 1088 | 0 | 2126 |
@@ -79,24 +79,24 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | CPER/1A | 2126 | 298 | 1828 | 302 | 0 | 2126 |
 | CPER/3A | 2126 | 298 | 1828 | 302 | 0 | 2126 |
 | CPER/1Y | 2126 | 292 | 1834 | 296 | 0 | 2126 |
-| USO/4S | 2126 | 296 | 1830 | 306 | 310 | 1816 |
-| USO/1G | 2126 | 296 | 1830 | 306 | 300 | 1826 |
+| USO/4S | 2126 | 296 | 1830 | 296 | 310 | 1816 |
+| USO/1G | 2126 | 296 | 1830 | 296 | 310 | 1816 |
 | USO/1H | 2126 | 2098 | 28 | 2102 | 0 | 2126 |
 | USO/1A | 2126 | 298 | 1828 | 302 | 0 | 2126 |
 | USO/3A | 2126 | 298 | 1828 | 302 | 0 | 2126 |
 | USO/1Y | 2126 | 292 | 1834 | 296 | 0 | 2126 |
-| IBIT/4S | 2126 | 566 | 1560 | 1078 | 826 | 1300 |
-| IBIT/1G | 2126 | 1078 | 1048 | 1078 | 570 | 1556 |
-| IBIT/1H | 2126 | 2110 | 16 | 2114 | 0 | 2126 |
-| IBIT/1A | 2126 | 2110 | 16 | 2114 | 0 | 2126 |
-| IBIT/3A | 2126 | 2110 | 16 | 2114 | 0 | 2126 |
-| IBIT/1Y | 2126 | 1070 | 1056 | 1074 | 0 | 2126 |
-| ETHA/4S | 2126 | 566 | 1560 | 1078 | 826 | 1300 |
-| ETHA/1G | 2126 | 1078 | 1048 | 1078 | 570 | 1556 |
-| ETHA/1H | 2126 | 2110 | 16 | 2114 | 0 | 2126 |
-| ETHA/1A | 2126 | 2110 | 16 | 2114 | 0 | 2126 |
-| ETHA/3A | 2126 | 2106 | 20 | 2110 | 0 | 2126 |
-| ETHA/1Y | 2126 | 1070 | 1056 | 1074 | 0 | 2126 |
+| IBIT/4S | 2126 | 308 | 1818 | 308 | 1082 | 1044 |
+| IBIT/1G | 2126 | 564 | 1562 | 822 | 1082 | 1044 |
+| IBIT/1H | 2126 | 1084 | 1042 | 2114 | 0 | 2126 |
+| IBIT/1A | 2126 | 1084 | 1042 | 2114 | 0 | 2126 |
+| IBIT/3A | 2126 | 1084 | 1042 | 2114 | 0 | 2126 |
+| IBIT/1Y | 2126 | 556 | 1570 | 1074 | 0 | 2126 |
+| ETHA/4S | 2126 | 308 | 1818 | 308 | 1082 | 1044 |
+| ETHA/1G | 2126 | 564 | 1562 | 1078 | 826 | 1300 |
+| ETHA/1H | 2126 | 1084 | 1042 | 2114 | 0 | 2126 |
+| ETHA/1A | 2126 | 1084 | 1042 | 2114 | 0 | 2126 |
+| ETHA/3A | 2126 | 1080 | 1046 | 2110 | 0 | 2126 |
+| ETHA/1Y | 2126 | 556 | 1570 | 1074 | 0 | 2126 |
 
 ## Ayrıntı
 
