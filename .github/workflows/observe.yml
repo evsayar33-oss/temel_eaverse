@@ -25,10 +25,10 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: main
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: evsayar33-oss/global_capital_radar
           ref: main
@@ -37,7 +37,7 @@ jobs:
           sparse-checkout: |
             history
           sparse-checkout-cone-mode: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: evsayar33-oss/global_capital_radar
           ref: 8f4ec8c81365ba8fafc7e840bfcc40e992265f9e
@@ -45,21 +45,21 @@ jobs:
           persist-credentials: false
           sparse-checkout: research_export.py
           sparse-checkout-cone-mode: false
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: evsayar33-oss/tier1_quant_terminal
           ref: audit/30d-evidence
           path: .inputs/tier
           persist-credentials: false
           sparse-checkout: independent_audit
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: evsayar33-oss/quant_superlab
           ref: 94c1f6ff27c903b2ccd61d4791024eab09af6f2c
           path: .inputs/superlab
           persist-credentials: false
           sparse-checkout: research/portfolio_qualification
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           repository: evsayar33-oss/quant_superlab
           ref: main
