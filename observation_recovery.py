@@ -8,7 +8,7 @@ import subprocess
 from health import check_state
 
 ACTIVE = {"requested", "queued", "in_progress", "pending", "waiting"}
-STALE_AFTER = timedelta(hours=10)  # Matches the existing health contract.
+RECOVERY_AFTER = timedelta(hours=5)  # Four-hour observation interval plus one-hour grace.
 COOLDOWN = timedelta(hours=4)     # No more often than one ordinary scheduled slot.
 
 
@@ -21,13 +21,17 @@ def timestamp(value):
 
 def should_dispatch(path, runs, now):
     ok, errors = check_state(str(path), now=now)
-    # Valid, old real evidence only. A malformed record is not a missed cron.
-    if ok or len(errors) != 1 or not errors[0].startswith("Son gerçek gözlem 10 saatten eski"):
+    # Do not wait for the ten-hour health failure before recovering a missed slot.
+    # Malformed, offline, future-dated or structurally invalid evidence is not a missed cron.
+    if not ok and (len(errors) != 1 or not errors[0].startswith("Son gerçek gözlem 10 saatten eski")):
         return False
     try:
         record = json.loads(Path(path).read_text())
-        observed = timestamp(record["metadata"]["observed_at"])
-        if now - observed <= STALE_AFTER or not runs:
+        metadata = record["metadata"]
+        if not metadata.get("fusion_version") or metadata.get("offline") is not False:
+            return False
+        observed = timestamp(metadata["observed_at"])
+        if now - observed <= RECOVERY_AFTER or not runs:
             return False
         for run in runs:
             if run["status"] in ACTIVE:

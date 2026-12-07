@@ -22,8 +22,25 @@ def test_recovery_dispatch_gates(tmp_path):
     assert not should_dispatch(path, [], now)
     assert not should_dispatch(path, [{**old, "status": "in_progress"}], now)
     assert not should_dispatch(path, [{**old, "created_at": now.isoformat()}], now)
+    # Preventive recovery before the ten-hour health failure.
     set_age(8)
+    assert should_dispatch(path, [old], now)
+    set_age(5)
     assert not should_dispatch(path, [old], now)
+    set_age(5.1)
+    assert should_dispatch(path, [old], now)
+    set_age(4)
+    assert not should_dispatch(path, [old], now)
+    set_age(8)
+    assert not should_dispatch(path, [{**old, 'created_at': (now - timedelta(hours=3)).isoformat()}], now)
+    payload['metadata'].pop('fusion_version')
+    set_age(11)
+    assert not should_dispatch(path, [old], now)
+    payload['metadata']['fusion_version'] = 'test'
+    payload['cells'].pop()
+    set_age(11)
+    assert not should_dispatch(path, [old], now)
+    payload['cells'] = cells + [{'asset': '11', 'horizon': '5'}]
     set_age(-1)
     assert not should_dispatch(path, [old], now)
     payload["metadata"]["offline"] = True
