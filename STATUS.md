@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-08T07:43:41.494655+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-08T08:25:48.272542+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -13,13 +13,13 @@
 |---|---:|
 | Varlık × vade hücresi | 72 |
 | Kayıtlı sonlu araştırma yöntemi | 2.126 |
-| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 56.676 / 153.072 (%37,0) |
-| Bu gözlemde hesaplanamayan eşleşme | 96.396 |
+| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 57.344 / 153.072 (%37,5) |
+| Bu gözlemde hesaplanamayan eşleşme | 95.728 |
 | Geçmiş arşiv kararları | 528 |
 | Fiyatla eşleşen geçmiş pencere (örtüşme dahil) | 451 |
 | Örtüşmeyen fiyatlı geçmiş pencere | 165 |
 | Ölçülen geçmiş yöntem-varlık-vade sonucu | 11.350 |
-| Kayıtlı ileri karar | 352 |
+| Kayıtlı ileri karar | 363 |
 | Sonuç kaydı oluşan ileri pencere (fiyatlanamayan dahil) | 220 |
 | Raporlanan son araştırma kohortlarında fiyatlı ileri pencere | 77 |
 | Bağımsız inceleme bekleyen aktif çalışma | 0 |
@@ -30,12 +30,12 @@
 
 | Vade | Hesaplanabilir / kayıtlı eşleşme | Geçmiş fiyatlı pencere (örtüşmeyen) | Geçmiş yöntem sonucu | İleri çalışma | İleri fiyatlı pencere |
 |---|---:|---:|---:|---:|---:|
-| 4 saat | 4.112 / 25.512 | 99 | 5.726 | 11 | 55 |
+| 4 saat | 4.752 / 25.512 | 99 | 5.726 | 11 | 55 |
 | 1 gün | 4.752 / 25.512 | 55 | 4.414 | 11 | 22 |
 | 1 hafta | 14.040 / 25.512 | 11 | 1.210 | 11 | 0 |
 | 1 ay | 12.240 / 25.512 | 0 | 0 | 11 | 0 |
-| 3 ay | 12.098 / 25.512 | 0 | 0 | 11 | 0 |
-| 1 yıl | 9.434 / 25.512 | 0 | 0 | 11 | 0 |
+| 3 ay | 12.106 / 25.512 | 0 | 0 | 11 | 0 |
+| 1 yıl | 9.454 / 25.512 | 0 | 0 | 11 | 0 |
 
 ## 3. Veri eksikleri ve hatalar
 
@@ -48,7 +48,7 @@
 **Açık veri/teyit uyarıları:**
 - radar: birincil akış doğrulanamadı: SPY, QQQ, DIA, IWM, SGOV, SHY, GLD, SLV, CPER, USO, IBIT, ETHA
 - radar: vade bazlı güncel veri eksik: QQQ/3A, QQQ/1Y, CPER/1G, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1A, USO/3A, USO/1Y
-- tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, QQQ/4S, GLD/4S, GLD/1G, SLV/4S, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G
+- tier1: güncel varlık/vade yön kaydı eksik: GLD/4S, GLD/1G, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G
 - aynı tarihli bağımsız akış karşılaştırması yok
 
 | Analiz ailesi | Faktör bulunan hücre | Faktör bulunmayan hücre |
@@ -59,7 +59,7 @@
 | Makro | 72 | 0 |
 | Pozisyon | 52 | 20 |
 | Rotasyon | 48 | 24 |
-| Teknik | 51 | 21 |
+| Teknik | 54 | 18 |
 | Yerel piyasa | 24 | 48 |
 | Rejim | 72 | 0 |
 
@@ -68,9 +68,9 @@
 | Kaynak | Alınan kaydın zamanı |
 |---|---|
 | adaptive | 2026-12-08T07:41:57.720920+00:00 |
-| macro | 2026-12-08T07:34:31.662913+00:00 |
+| macro | 2026-12-08T07:44:38.983058+00:00 |
 | native | 2026-12-08T07:41:57.720920+00:00 |
-| rotation | 2026-12-08T07:34:47.067113+00:00 |
+| rotation | 2026-12-08T07:44:47.988784+00:00 |
 
 ## 4. İleri test ve aday durumu
 
@@ -83,67 +83,67 @@
 | CPER/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | CPER/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | CPER/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| CPER/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| CPER/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | DIA/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | DIA/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | DIA/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | DIA/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | DIA/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| DIA/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| DIA/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | ETHA/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | ETHA/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | ETHA/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | ETHA/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | ETHA/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| ETHA/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| ETHA/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | GLD/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | GLD/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | GLD/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | GLD/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | GLD/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| GLD/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| GLD/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | IBIT/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | IBIT/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | IBIT/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | IBIT/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | IBIT/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| IBIT/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| IBIT/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | IWM/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | IWM/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | IWM/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | IWM/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | IWM/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| IWM/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| IWM/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | QQQ/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | QQQ/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | QQQ/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | QQQ/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | QQQ/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| QQQ/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| QQQ/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | SHY/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SHY/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | SHY/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | SHY/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SHY/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| SHY/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| SHY/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | SLV/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SLV/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | SLV/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | SLV/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SLV/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| SLV/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| SLV/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | SPY/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SPY/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | SPY/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | SPY/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SPY/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| SPY/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| SPY/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 | USO/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | USO/1G | İleri sonuç bekliyor | 8 | 2 | — | 0 |
 | USO/1H | İleri sonuç bekliyor | 2 | 0 | — | 0 |
 | USO/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | USO/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| USO/4S | İleri sonuç bekliyor | 19 | 5 | — | 0 |
+| USO/4S | İleri sonuç bekliyor | 20 | 5 | — | 0 |
 
 ## 5. Ayrıntılı sonuç dosyaları
 

@@ -4,15 +4,15 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-08T07:43:41+00:00
+Son gözlem (UTC): 2026-12-08T08:25:48+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 8,484 |
-| Şu anda veri eksik | 22,620 |
-| En az bir kez hesaplanabilir | 9,824 |
-| İleri fiyat bekliyor | 9,272 |
+| Şu anda hesaplanabilir | 9,000 |
+| Şu anda veri eksik | 22,104 |
+| En az bir kez hesaplanabilir | 9,880 |
+| İleri fiyat bekliyor | 9,364 |
 | Gerçek fiyatla sonuçlanmış yöntem | 1,692 |
 | Henüz fiyatlı sonucu olmayan | 29,412 |
 | Yalnız fiyatlanamayan pencere | 0 |
@@ -27,13 +27,13 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 
 | Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
 |---|---:|---:|---:|---:|---:|---:|
-| SPY/4S | 432 | 0 | 432 | 128 | 156 | 276 |
+| SPY/4S | 432 | 164 | 268 | 164 | 156 | 276 |
 | SPY/1G | 432 | 164 | 268 | 164 | 132 | 300 |
 | SPY/1H | 432 | 184 | 248 | 184 | 0 | 432 |
 | SPY/1A | 432 | 184 | 248 | 184 | 0 | 432 |
-| SPY/3A | 432 | 176 | 256 | 176 | 0 | 432 |
-| SPY/1Y | 432 | 152 | 280 | 152 | 0 | 432 |
-| QQQ/4S | 432 | 0 | 432 | 140 | 124 | 308 |
+| SPY/3A | 432 | 184 | 248 | 184 | 0 | 432 |
+| SPY/1Y | 432 | 172 | 260 | 172 | 0 | 432 |
+| QQQ/4S | 432 | 132 | 300 | 140 | 124 | 308 |
 | QQQ/1G | 432 | 132 | 300 | 140 | 132 | 300 |
 | QQQ/1H | 432 | 136 | 296 | 156 | 0 | 432 |
 | QQQ/1A | 432 | 136 | 296 | 136 | 0 | 432 |
@@ -43,8 +43,8 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | DIA/1G | 432 | 0 | 432 | 0 | 0 | 432 |
 | DIA/1H | 432 | 184 | 248 | 184 | 0 | 432 |
 | DIA/1A | 432 | 184 | 248 | 184 | 0 | 432 |
-| DIA/3A | 432 | 176 | 256 | 176 | 0 | 432 |
-| DIA/1Y | 432 | 152 | 280 | 152 | 0 | 432 |
+| DIA/3A | 432 | 184 | 248 | 184 | 0 | 432 |
+| DIA/1Y | 432 | 172 | 260 | 172 | 0 | 432 |
 | IWM/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | IWM/1G | 432 | 0 | 432 | 0 | 0 | 432 |
 | IWM/1H | 432 | 184 | 248 | 184 | 0 | 432 |
@@ -69,7 +69,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 432 | 184 | 248 | 184 | 0 | 432 |
 | GLD/3A | 432 | 184 | 248 | 184 | 0 | 432 |
 | GLD/1Y | 432 | 172 | 260 | 172 | 0 | 432 |
-| SLV/4S | 432 | 0 | 432 | 164 | 156 | 276 |
+| SLV/4S | 432 | 164 | 268 | 164 | 156 | 276 |
 | SLV/1G | 432 | 164 | 268 | 164 | 164 | 268 |
 | SLV/1H | 432 | 184 | 248 | 184 | 0 | 432 |
 | SLV/1A | 432 | 184 | 248 | 184 | 0 | 432 |

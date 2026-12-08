@@ -2,15 +2,15 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-08T07:43:41+00:00
+Son gözlem (UTC): 2026-12-08T08:25:48+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 56,676 |
-| Şu anda veri eksik | 96,396 |
-| En az bir kez hesaplanabilir | 61,434 |
-| İleri fiyat bekliyor | 58,670 |
+| Şu anda hesaplanabilir | 57,344 |
+| Şu anda veri eksik | 95,728 |
+| En az bir kez hesaplanabilir | 61,462 |
+| İleri fiyat bekliyor | 58,890 |
 | Gerçek fiyatla sonuçlanmış yöntem | 12,080 |
 | Henüz fiyatlı sonucu olmayan | 140,992 |
 | Yalnız fiyatlanamayan pencere | 0 |
@@ -25,13 +25,13 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 
 | Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
 |---|---:|---:|---:|---:|---:|---:|
-| SPY/4S | 2126 | 312 | 1814 | 376 | 568 | 1558 |
+| SPY/4S | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SPY/1G | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SPY/1H | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
-| SPY/3A | 2126 | 1084 | 1042 | 1084 | 0 | 2126 |
-| SPY/1Y | 2126 | 1072 | 1054 | 1072 | 0 | 2126 |
-| QQQ/4S | 2126 | 172 | 1954 | 304 | 568 | 1558 |
+| SPY/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| SPY/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
+| QQQ/4S | 2126 | 300 | 1826 | 304 | 568 | 1558 |
 | QQQ/1G | 2126 | 300 | 1826 | 304 | 568 | 1558 |
 | QQQ/1H | 2126 | 304 | 1822 | 1074 | 0 | 2126 |
 | QQQ/1A | 2126 | 304 | 1822 | 304 | 0 | 2126 |
@@ -41,8 +41,8 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | DIA/1G | 2126 | 312 | 1814 | 312 | 312 | 1814 |
 | DIA/1H | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | DIA/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
-| DIA/3A | 2126 | 1084 | 1042 | 1084 | 0 | 2126 |
-| DIA/1Y | 2126 | 1072 | 1054 | 1072 | 0 | 2126 |
+| DIA/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
+| DIA/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
 | IWM/4S | 2126 | 312 | 1814 | 312 | 312 | 1814 |
 | IWM/1G | 2126 | 312 | 1814 | 312 | 312 | 1814 |
 | IWM/1H | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
@@ -67,7 +67,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | GLD/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | GLD/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| SLV/4S | 2126 | 312 | 1814 | 568 | 568 | 1558 |
+| SLV/4S | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SLV/1G | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SLV/1H | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SLV/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
