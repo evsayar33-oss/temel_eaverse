@@ -53,3 +53,17 @@ class NativeETF(unittest.TestCase):
         sums,md=scoped_report([row("DIA/4S"),row("DIA/1Y")])
         self.assertEqual(sums["registered"],216)
         self.assertNotIn("DIA/1Y",md)
+
+    def test_relative_uses_exact_cash_pair_and_no_self_signal(self):
+        from native_etf_research import relative_cells,RELATIVE_LANE,LANE
+        cells=[Cell(sym,"4S",{"fusion":{"variants":{"price_momentum":1},"evidence":{}}}) for sym in ("SPY","DIA","SGOV")]
+        a={"prior_ts":1,"latest_ts":14401,"hours":4,"return":.02}
+        b=dict(a,**{"return":.03})
+        receipts={"SPY/4S":a,"SGOV/4S":b,"DIA/4S":dict(a,latest_ts=14402)}
+        old=deepcopy(cells)
+        new,marks=relative_cells(cells,receipts)
+        self.assertEqual(old,cells)
+        self.assertEqual(marks["SPY/4S"]["side"],-1)
+        self.assertIsNone(marks["DIA/4S"])
+        self.assertIsNone(marks["SGOV/4S"])
+        self.assertNotEqual(RELATIVE_LANE.catalogue_sha,LANE.catalogue_sha)

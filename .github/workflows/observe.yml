@@ -82,6 +82,8 @@ jobs:
           if test -d state/coverage_cross_v1; then git add state/coverage_cross_v1 COVERAGE_CROSS.md; fi
           if test -d state/coverage_native_etf_v1; then git add state/coverage_native_etf_v1; fi
           if test -f COVERAGE_NATIVE_ETF.md; then git add COVERAGE_NATIVE_ETF.md; fi
+          if test -d state/coverage_native_etf_relative_v1; then git add state/coverage_native_etf_relative_v1; fi
+          if test -f COVERAGE_NATIVE_ETF_RELATIVE.md; then git add COVERAGE_NATIVE_ETF_RELATIVE.md; fi
           for file in state/observations.jsonl state/fusion_decisions.jsonl state/fusion_outcomes.jsonl state/fusion_locks.json state/fusion_trials.jsonl state/fusion_replay.json; do
             if test -f "$file"; then git add "$file"; fi
           done
