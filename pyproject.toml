@@ -5,7 +5,7 @@ requires-python = ">=3.11"
 dependencies = ["requests>=2.31", "pandas>=2.1", "streamlit>=1.40"]
 
 [project.optional-dependencies]
-test = ["pytest>=8.0"]
+test = ["pytest>=9.2.0"]
 
 [tool.setuptools]
 py-modules = ["app", "archive_replay", "config", "corroboration", "data_quality", "engine", "forward", "fusion", "fusion_coverage", "fusion_cross", "fusion_forward", "fusion_evaluate", "health", "methods", "models", "native_etf_research", "daily_session_research", "observation_recovery", "orchestrator", "portfolio", "promotion", "run", "sources", "storage", "status_report", "usd_fiscal_context", "usd_regime_context", "validation"]
