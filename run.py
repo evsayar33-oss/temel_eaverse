@@ -117,7 +117,7 @@ def main() -> None:
         try:
             from native_etf_research import observe as observe_native
             latest["native_etf_research"]=observe_native(cells,observed_at,bundle.get("source_sha"),
-                tier.get("_source_sha"),engine_sha,prices)
+                tier.get("_source_sha"),engine_sha,prices,daily_context=source(bundle,"adaptive",observed_at,7))
         except Exception as exc:
             latest["native_etf_research"]={"status":"UNVERIFIED","research_only":True,
                                            "reason":type(exc).__name__}
