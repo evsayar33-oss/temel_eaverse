@@ -4,13 +4,13 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-08T08:25:48+00:00
+Son gözlem (UTC): 2026-12-08T08:36:59+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 9,000 |
-| Şu anda veri eksik | 22,104 |
+| Şu anda hesaplanabilir | 8,968 |
+| Şu anda veri eksik | 22,136 |
 | En az bir kez hesaplanabilir | 9,880 |
 | İleri fiyat bekliyor | 9,364 |
 | Gerçek fiyatla sonuçlanmış yöntem | 1,692 |
@@ -77,10 +77,10 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SLV/1Y | 432 | 172 | 260 | 172 | 0 | 432 |
 | CPER/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | CPER/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| CPER/1H | 432 | 132 | 300 | 132 | 0 | 432 |
-| CPER/1A | 432 | 132 | 300 | 132 | 0 | 432 |
-| CPER/3A | 432 | 132 | 300 | 132 | 0 | 432 |
-| CPER/1Y | 432 | 120 | 312 | 120 | 0 | 432 |
+| CPER/1H | 432 | 124 | 308 | 132 | 0 | 432 |
+| CPER/1A | 432 | 124 | 308 | 132 | 0 | 432 |
+| CPER/3A | 432 | 124 | 308 | 132 | 0 | 432 |
+| CPER/1Y | 432 | 112 | 320 | 120 | 0 | 432 |
 | USO/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | USO/1G | 432 | 0 | 432 | 0 | 0 | 432 |
 | USO/1H | 432 | 172 | 260 | 172 | 0 | 432 |

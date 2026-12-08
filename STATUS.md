@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-08T08:25:48.272542+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-08T08:36:59.867522+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -13,8 +13,8 @@
 |---|---:|
 | Varlık × vade hücresi | 72 |
 | Kayıtlı sonlu araştırma yöntemi | 2.126 |
-| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 57.344 / 153.072 (%37,5) |
-| Bu gözlemde hesaplanamayan eşleşme | 95.728 |
+| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 56.704 / 153.072 (%37,0) |
+| Bu gözlemde hesaplanamayan eşleşme | 96.368 |
 | Geçmiş arşiv kararları | 528 |
 | Fiyatla eşleşen geçmiş pencere (örtüşme dahil) | 451 |
 | Örtüşmeyen fiyatlı geçmiş pencere | 165 |
@@ -30,12 +30,12 @@
 
 | Vade | Hesaplanabilir / kayıtlı eşleşme | Geçmiş fiyatlı pencere (örtüşmeyen) | Geçmiş yöntem sonucu | İleri çalışma | İleri fiyatlı pencere |
 |---|---:|---:|---:|---:|---:|
-| 4 saat | 4.752 / 25.512 | 99 | 5.726 | 11 | 55 |
-| 1 gün | 4.752 / 25.512 | 55 | 4.414 | 11 | 22 |
-| 1 hafta | 14.040 / 25.512 | 11 | 1.210 | 11 | 0 |
-| 1 ay | 12.240 / 25.512 | 0 | 0 | 11 | 0 |
-| 3 ay | 12.106 / 25.512 | 0 | 0 | 11 | 0 |
-| 1 yıl | 9.454 / 25.512 | 0 | 0 | 11 | 0 |
+| 4 saat | 4.688 / 25.512 | 99 | 5.726 | 11 | 55 |
+| 1 gün | 4.688 / 25.512 | 55 | 4.414 | 11 | 22 |
+| 1 hafta | 13.912 / 25.512 | 11 | 1.210 | 11 | 0 |
+| 1 ay | 12.112 / 25.512 | 0 | 0 | 11 | 0 |
+| 3 ay | 11.978 / 25.512 | 0 | 0 | 11 | 0 |
+| 1 yıl | 9.326 / 25.512 | 0 | 0 | 11 | 0 |
 
 ## 3. Veri eksikleri ve hatalar
 
@@ -60,17 +60,17 @@
 | Pozisyon | 52 | 20 |
 | Rotasyon | 48 | 24 |
 | Teknik | 54 | 18 |
-| Yerel piyasa | 24 | 48 |
+| Yerel piyasa | 18 | 54 |
 | Rejim | 72 | 0 |
 
 ### Kaynak saatleri (UTC)
 
 | Kaynak | Alınan kaydın zamanı |
 |---|---|
-| adaptive | 2026-12-08T07:41:57.720920+00:00 |
-| macro | 2026-12-08T07:44:38.983058+00:00 |
-| native | 2026-12-08T07:41:57.720920+00:00 |
-| rotation | 2026-12-08T07:44:47.988784+00:00 |
+| adaptive | 2026-12-08T08:34:49.682423+00:00 |
+| macro | 2026-12-08T08:34:38.963178+00:00 |
+| native | 2026-12-08T08:34:49.682423+00:00 |
+| rotation | 2026-12-08T08:34:54.930766+00:00 |
 
 ## 4. İleri test ve aday durumu
 

@@ -2,13 +2,13 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-08T08:25:48+00:00
+Son gözlem (UTC): 2026-12-08T08:36:59+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 57,344 |
-| Şu anda veri eksik | 95,728 |
+| Şu anda hesaplanabilir | 56,704 |
+| Şu anda veri eksik | 96,368 |
 | En az bir kez hesaplanabilir | 61,462 |
 | İleri fiyat bekliyor | 58,890 |
 | Gerçek fiyatla sonuçlanmış yöntem | 12,080 |
@@ -73,12 +73,12 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SLV/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SLV/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SLV/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| CPER/4S | 2126 | 174 | 1952 | 174 | 300 | 1826 |
-| CPER/1G | 2126 | 174 | 1952 | 174 | 300 | 1826 |
-| CPER/1H | 2126 | 302 | 1824 | 302 | 0 | 2126 |
-| CPER/1A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
-| CPER/3A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
-| CPER/1Y | 2126 | 296 | 1830 | 296 | 0 | 2126 |
+| CPER/4S | 2126 | 110 | 2016 | 174 | 300 | 1826 |
+| CPER/1G | 2126 | 110 | 2016 | 174 | 300 | 1826 |
+| CPER/1H | 2126 | 174 | 1952 | 302 | 0 | 2126 |
+| CPER/1A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
+| CPER/3A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
+| CPER/1Y | 2126 | 168 | 1958 | 296 | 0 | 2126 |
 | USO/4S | 2126 | 568 | 1558 | 568 | 310 | 1816 |
 | USO/1G | 2126 | 568 | 1558 | 568 | 310 | 1816 |
 | USO/1H | 2126 | 2102 | 24 | 2102 | 0 | 2126 |

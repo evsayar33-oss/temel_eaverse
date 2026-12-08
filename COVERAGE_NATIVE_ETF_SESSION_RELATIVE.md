@@ -21,15 +21,15 @@ SGOV nakit kontrolüdür. Sonuçlar işlem onayı değildir.
 | GLD/1G | 216 | 164 | 52 | 164 | 0 | 0 |
 | SLV/4S | 216 | 164 | 52 | 164 | 0 | 0 |
 | SLV/1G | 216 | 164 | 52 | 164 | 0 | 0 |
-| CPER/4S | 216 | 136 | 80 | 136 | 0 | 0 |
-| CPER/1G | 216 | 136 | 80 | 136 | 0 | 0 |
+| CPER/4S | 216 | 128 | 88 | 136 | 0 | 0 |
+| CPER/1G | 216 | 128 | 88 | 136 | 0 | 0 |
 | USO/4S | 216 | 172 | 44 | 172 | 0 | 0 |
 | USO/1G | 216 | 172 | 44 | 172 | 0 | 0 |
 | IBIT/4S | 216 | 176 | 40 | 176 | 0 | 0 |
 | IBIT/1G | 216 | 176 | 40 | 176 | 0 | 0 |
 | ETHA/4S | 216 | 176 | 40 | 176 | 0 | 0 |
 | ETHA/1G | 216 | 176 | 40 | 176 | 0 | 0 |
-| Toplam | 4752 | 3552 | 1200 | 3552 | 0 | 0 |
+| Toplam | 4752 | 3536 | 1216 | 3552 | 0 | 0 |
 
 [Kanıt defteri](state/coverage_native_etf_session_relative_v1/report.json).
 
