@@ -4,13 +4,13 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-08T07:30:17+00:00
+Son gözlem (UTC): 2026-12-08T07:43:41+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 8,152 |
-| Şu anda veri eksik | 22,952 |
+| Şu anda hesaplanabilir | 8,484 |
+| Şu anda veri eksik | 22,620 |
 | En az bir kez hesaplanabilir | 9,824 |
 | İleri fiyat bekliyor | 9,272 |
 | Gerçek fiyatla sonuçlanmış yöntem | 1,692 |
@@ -28,11 +28,11 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
 |---|---:|---:|---:|---:|---:|---:|
 | SPY/4S | 432 | 0 | 432 | 128 | 156 | 276 |
-| SPY/1G | 432 | 128 | 304 | 164 | 132 | 300 |
-| SPY/1H | 432 | 140 | 292 | 184 | 0 | 432 |
-| SPY/1A | 432 | 140 | 292 | 184 | 0 | 432 |
-| SPY/3A | 432 | 140 | 292 | 176 | 0 | 432 |
-| SPY/1Y | 432 | 128 | 304 | 152 | 0 | 432 |
+| SPY/1G | 432 | 164 | 268 | 164 | 132 | 300 |
+| SPY/1H | 432 | 184 | 248 | 184 | 0 | 432 |
+| SPY/1A | 432 | 184 | 248 | 184 | 0 | 432 |
+| SPY/3A | 432 | 176 | 256 | 176 | 0 | 432 |
+| SPY/1Y | 432 | 152 | 280 | 152 | 0 | 432 |
 | QQQ/4S | 432 | 0 | 432 | 140 | 124 | 308 |
 | QQQ/1G | 432 | 132 | 300 | 140 | 132 | 300 |
 | QQQ/1H | 432 | 136 | 296 | 156 | 0 | 432 |
@@ -41,10 +41,10 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | QQQ/1Y | 432 | 112 | 320 | 112 | 0 | 432 |
 | DIA/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | DIA/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| DIA/1H | 432 | 140 | 292 | 184 | 0 | 432 |
-| DIA/1A | 432 | 140 | 292 | 184 | 0 | 432 |
-| DIA/3A | 432 | 140 | 292 | 176 | 0 | 432 |
-| DIA/1Y | 432 | 128 | 304 | 152 | 0 | 432 |
+| DIA/1H | 432 | 184 | 248 | 184 | 0 | 432 |
+| DIA/1A | 432 | 184 | 248 | 184 | 0 | 432 |
+| DIA/3A | 432 | 176 | 256 | 176 | 0 | 432 |
+| DIA/1Y | 432 | 152 | 280 | 152 | 0 | 432 |
 | IWM/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | IWM/1G | 432 | 0 | 432 | 0 | 0 | 432 |
 | IWM/1H | 432 | 184 | 248 | 184 | 0 | 432 |
