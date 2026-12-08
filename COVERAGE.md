@@ -2,19 +2,19 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-08T15:38:22+00:00
+Son gözlem (UTC): 2026-12-08T20:56:53+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 56,064 |
-| Şu anda veri eksik | 97,008 |
+| Şu anda hesaplanabilir | 56,448 |
+| Şu anda veri eksik | 96,624 |
 | En az bir kez hesaplanabilir | 61,462 |
-| İleri fiyat bekliyor | 57,672 |
-| Gerçek fiyatla sonuçlanmış yöntem | 26,104 |
-| Henüz fiyatlı sonucu olmayan | 126,968 |
+| İleri fiyat bekliyor | 56,836 |
+| Gerçek fiyatla sonuçlanmış yöntem | 26,362 |
+| Henüz fiyatlı sonucu olmayan | 126,710 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 51,356 |
+| Toplam fiyatlı yöntem-pencere | 57,128 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -25,13 +25,13 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 
 | Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
 |---|---:|---:|---:|---:|---:|---:|
-| SPY/4S | 2126 | 312 | 1814 | 568 | 568 | 1558 |
+| SPY/4S | 2126 | 312 | 1814 | 312 | 568 | 1558 |
 | SPY/1G | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SPY/1H | 2126 | 1088 | 1038 | 1088 | 1082 | 1044 |
 | SPY/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| QQQ/4S | 2126 | 172 | 1954 | 304 | 568 | 1558 |
+| QQQ/4S | 2126 | 300 | 1826 | 300 | 568 | 1558 |
 | QQQ/1G | 2126 | 300 | 1826 | 304 | 568 | 1558 |
 | QQQ/1H | 2126 | 304 | 1822 | 304 | 1074 | 1052 |
 | QQQ/1A | 2126 | 304 | 1822 | 304 | 0 | 2126 |
@@ -67,32 +67,32 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | GLD/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | GLD/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| SLV/4S | 2126 | 312 | 1814 | 568 | 568 | 1558 |
+| SLV/4S | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SLV/1G | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SLV/1H | 2126 | 1088 | 1038 | 1088 | 1088 | 1038 |
 | SLV/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SLV/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SLV/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| CPER/4S | 2126 | 110 | 2016 | 174 | 300 | 1826 |
+| CPER/4S | 2126 | 110 | 2016 | 110 | 300 | 1826 |
 | CPER/1G | 2126 | 110 | 2016 | 110 | 300 | 1826 |
 | CPER/1H | 2126 | 174 | 1952 | 174 | 302 | 1824 |
 | CPER/1A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
 | CPER/3A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
 | CPER/1Y | 2126 | 168 | 1958 | 296 | 0 | 2126 |
-| USO/4S | 2126 | 568 | 1558 | 568 | 310 | 1816 |
+| USO/4S | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | USO/1G | 2126 | 568 | 1558 | 568 | 310 | 1816 |
 | USO/1H | 2126 | 2102 | 24 | 2102 | 1072 | 1054 |
 | USO/1A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
 | USO/3A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
 | USO/1Y | 2126 | 296 | 1830 | 296 | 0 | 2126 |
 | IBIT/4S | 2126 | 570 | 1556 | 570 | 1082 | 1044 |
-| IBIT/1G | 2126 | 570 | 1556 | 826 | 1082 | 1044 |
+| IBIT/1G | 2126 | 570 | 1556 | 570 | 1082 | 1044 |
 | IBIT/1H | 2126 | 2114 | 12 | 2114 | 2114 | 12 |
 | IBIT/1A | 2126 | 2114 | 12 | 2114 | 0 | 2126 |
 | IBIT/3A | 2126 | 2114 | 12 | 2114 | 0 | 2126 |
 | IBIT/1Y | 2126 | 1074 | 1052 | 1074 | 0 | 2126 |
 | ETHA/4S | 2126 | 570 | 1556 | 570 | 1082 | 1044 |
-| ETHA/1G | 2126 | 570 | 1556 | 826 | 1082 | 1044 |
+| ETHA/1G | 2126 | 570 | 1556 | 570 | 1082 | 1044 |
 | ETHA/1H | 2126 | 2114 | 12 | 2114 | 2114 | 12 |
 | ETHA/1A | 2126 | 2114 | 12 | 2114 | 0 | 2126 |
 | ETHA/3A | 2126 | 2110 | 16 | 2110 | 0 | 2126 |

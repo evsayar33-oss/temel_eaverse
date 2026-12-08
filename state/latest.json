@@ -3,11 +3,11 @@
     "cell_count": 72,
     "expected_cell_count": 72,
     "radar_observed": 61,
-    "tier1_observed": 3,
+    "tier1_observed": 5,
     "observable_cells": 72,
     "proven_cells": 0,
     "source_as_of": "2026-12-08T10:59:02.240665+00:00",
-    "observed_at": "2026-12-08T15:38:22.714094+00:00",
+    "observed_at": "2026-12-08T20:56:53.580290+00:00",
     "market_regime": {
       "regime": "SIDEWAYS",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
@@ -17,9 +17,9 @@
     },
     "fusion_version": "CAPITAL_FUSION_V1",
     "fusion_registered": 11,
-    "fusion_settled": 44,
+    "fusion_settled": 55,
     "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-    "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c",
+    "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f",
     "source_manifest": {
       "rotation": {
         "observed_at": "2026-12-08T10:59:02.240665+00:00",
@@ -291,7 +291,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -640,7 +640,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1025,7 +1025,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1410,7 +1410,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1795,7 +1795,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2180,7 +2180,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2275,332 +2275,6 @@
       "flow_percentile": null,
       "flow_pressure_pct": null,
       "reference_count": 21,
-      "tier1_status": "VADE YOK",
-      "tier1_n": 0,
-      "tier1_hit": null,
-      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
-      "as_of": "2026-12-08T10:59:02.240665+00:00",
-      "evidence": {
-        "radar": {
-          "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
-          "magnitude_percentile": null,
-          "reference_count": 21,
-          "robust_z_signed": null,
-          "robust_z_reference_count": 21,
-          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "net_usd_m": -98.7
-        },
-        "tier1": {},
-        "tier1_key": "NQ",
-        "fusion": {
-          "version": "CAPITAL_FUSION_V1",
-          "families": {
-            "flow": -1,
-            "statistics": null,
-            "liquidity": 1,
-            "macro": 1,
-            "position": 1,
-            "rotation": null,
-            "technical": null,
-            "native": null,
-            "regime": -1
-          },
-          "variants": {
-            "flow_percentile": null,
-            "directional_pressure": null,
-            "flow_aum": null,
-            "pct60": null,
-            "pct90": null,
-            "pressure40": null,
-            "aum025": null,
-            "robust_z": null,
-            "signed_z": null,
-            "ewma_z": null,
-            "acceleration": null,
-            "persistence": null,
-            "robust_z15": null,
-            "macro_FORTREASNET69995": 1,
-            "macro_FORLTEQTYNET69995": -1,
-            "macro_FORLTCORPNET69995": -1,
-            "macro_DTWEXBGS": -1,
-            "macro_DEXJPUS": 1,
-            "macro_DEXUSEU": 1,
-            "macro_M2SL": 1,
-            "macro_TOTLL": 1,
-            "macro_DRTSCILM": 1,
-            "macro_BAMLH0A0HYM2": 1,
-            "macro_VIXCLS": 1,
-            "macro_NFCI": 1,
-            "macro_DCOILBRENTEU": -1,
-            "macro_DHHNGSP": 1,
-            "macro_IR": 1,
-            "macro_CPIAUCSL": 1,
-            "macro_CPILFESL": 1,
-            "macro_PCEPILFE": 1,
-            "macro_PCEPI": 1,
-            "macro_PPIACO": -1,
-            "macro_CES0500000003": 1,
-            "macro_T5YIE": -1,
-            "macro_DGS2": -1,
-            "macro_DFII10": -1,
-            "macro_DFF": 0,
-            "macro_BOPGIMP": 1,
-            "macro_BOPGEXP": 1,
-            "fed_futures_change": -1,
-            "cot_anomaly": null,
-            "cross_rank": null,
-            "tier_direction": null,
-            "price_momentum": null,
-            "funding_contrarian": null,
-            "native_basis": null,
-            "native_inventory": null,
-            "native_curve": null
-          },
-          "evidence": {
-            "flow": {
-              "source": "GCR_SELECTED_FLOW",
-              "observed_at": "2026-12-08T10:59:02.240665+00:00",
-              "date": "2026-12-04",
-              "provider": "PWD_DAILY_ROUNDED",
-              "context_horizon": "1G",
-              "net_usd_m": -98.7,
-              "percentile": null,
-              "pressure": null,
-              "flow_aum_pct": null
-            },
-            "statistics": {
-              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-08T08:34:49.682423+00:00",
-              "selected_observed_at": "2026-12-08T10:59:02.240665+00:00",
-              "selected_flow_date": "2026-12-04",
-              "adaptive_date": null,
-              "robust_z": null,
-              "adaptive": {}
-            },
-            "liquidity": {
-              "source": "GCR_FRED_LIQUIDITY",
-              "observed_at": "2026-12-08T08:34:38.963178+00:00",
-              "lookback_context": "1A",
-              "changes": {
-                "M2SL": 0.5061,
-                "TOTLL": 0.4949,
-                "DRTSCILM": 1.7
-              },
-              "periods": {
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01"
-              },
-              "hypothesis": "more liquidity supports risk assets; test, not fact"
-            },
-            "macro": {
-              "source": "GCR_MACRO",
-              "observed_at": "2026-12-08T08:34:38.963178+00:00",
-              "changes": {
-                "FORTREASNET69995": 18821.0,
-                "FORLTEQTYNET69995": -82814.0,
-                "FORLTCORPNET69995": -22066.0,
-                "DTWEXBGS": -0.021,
-                "DEXJPUS": 0.1993,
-                "DEXUSEU": 0.2033,
-                "M2SL": 0.5061,
-                "TOTLL": 0.1517,
-                "DRTSCILM": 1.7,
-                "BAMLH0A0HYM2": 7.0,
-                "VIXCLS": 3.21,
-                "NFCI": 0.013,
-                "DCOILBRENTEU": -0.8575,
-                "DHHNGSP": 1.2903,
-                "IR": 1.0512,
-                "CPIAUCSL": 0.3503,
-                "CPILFESL": 0.2963,
-                "PCEPILFE": 0.2925,
-                "PCEPI": 0.3175,
-                "PPIACO": -0.1875,
-                "CES0500000003": 0.2104,
-                "T5YIE": -1.0,
-                "DGS2": -7.0,
-                "DFII10": -5.0,
-                "DFF": 0.0,
-                "BOPGIMP": 1.2853,
-                "BOPGEXP": 2.4863
-              },
-              "periods": {
-                "FORTREASNET69995": "2026-09-01",
-                "FORLTEQTYNET69995": "2026-09-01",
-                "FORLTCORPNET69995": "2026-09-01",
-                "DTWEXBGS": "2026-12-04",
-                "DEXJPUS": "2026-12-04",
-                "DEXUSEU": "2026-12-04",
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01",
-                "BAMLH0A0HYM2": "2026-12-04",
-                "VIXCLS": "2026-12-04",
-                "NFCI": "2026-11-27",
-                "DCOILBRENTEU": "2026-12-01",
-                "DHHNGSP": "2026-12-01",
-                "IR": "2026-10-01",
-                "CPIAUCSL": "2026-10-01",
-                "CPILFESL": "2026-10-01",
-                "PCEPILFE": "2026-10-01",
-                "PCEPI": "2026-10-01",
-                "PPIACO": "2026-10-01",
-                "CES0500000003": "2026-11-01",
-                "T5YIE": "2026-12-07",
-                "DGS2": "2026-12-04",
-                "DFII10": "2026-12-04",
-                "DFF": "2026-12-04",
-                "BOPGIMP": "2026-09-01",
-                "BOPGEXP": "2026-09-01"
-              },
-              "hypothesis_weights": {
-                "DFII10": -1,
-                "DTWEXBGS": -1,
-                "DGS2": -1,
-                "FORLTEQTYNET69995": 1
-              }
-            },
-            "position": {
-              "source": "GCR_CFTC",
-              "observed_at": "2026-12-08T10:59:02.240665+00:00",
-              "date": "2026-12-01",
-              "change_pp": 0.509,
-              "cot_z": null,
-              "scope": "futures position, not cash flow"
-            },
-            "rotation": {
-              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
-              "observed_at": "2026-12-08T10:59:02.240665+00:00",
-              "price_asof": "2026-12-07",
-              "excess_sgov_pp": null,
-              "cross_rank": null,
-              "relative_rank": null
-            },
-            "technical": {
-              "source": "TIER1_DIRECTION",
-              "tier": {},
-              "price_return_pct": null,
-              "price_asof": "2026-12-07",
-              "observed_at": "2026-12-08T10:59:02.240665+00:00"
-            },
-            "native": {
-              "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-08T08:34:49.682423+00:00",
-              "context": {},
-              "not_independent_price_confirmation": false
-            },
-            "regime": {
-              "source": "GCR_RISK_CONDITIONS",
-              "observed_at": "2026-12-08T08:34:38.963178+00:00",
-              "changes": {
-                "VIXCLS": 3.21,
-                "BAMLH0A0HYM2": 7.0,
-                "NFCI": 0.013
-              },
-              "periods": {
-                "VIXCLS": "2026-12-04",
-                "BAMLH0A0HYM2": "2026-12-04",
-                "NFCI": "2026-11-27"
-              }
-            }
-          },
-          "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
-        },
-        "fusion_coverage": {
-          "registered": 2126,
-          "evaluated": 172,
-          "missing": 1954,
-          "available_families": 5
-        },
-        "methods": [
-          {
-            "method_id": "flow_percentile",
-            "name": "Akış yüzdeliği",
-            "family": "flow",
-            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "directional_pressure",
-            "name": "Yön baskısı",
-            "family": "flow",
-            "description": "Net akışı mutlak akış toplamına oranlar.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_percentile_pressure",
-            "name": "Akış + yön baskısı",
-            "family": "flow",
-            "description": "Yüzdeliği yön baskısıyla birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "robust_z",
-            "name": "Robust z-score",
-            "family": "normalization",
-            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "REQUIRES_HISTORY",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "tier1_gate",
-            "name": "Tier-1 teyit kapısı",
-            "family": "timing",
-            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_then_tier1",
-            "name": "Akış + Tier-1",
-            "family": "combined",
-            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          }
-        ]
-      }
-    },
-    {
-      "asset": "QQQ",
-      "label": "Nasdaq-100",
-      "horizon": "1G",
-      "horizon_label": "1 gün",
-      "radar_status": "VAR",
-      "radar_action": "BEKLE · veri yok",
-      "flow_usd_m": -98.7,
-      "flow_percentile": null,
-      "flow_pressure_pct": null,
-      "reference_count": 21,
       "tier1_status": "DIRECTION_ONLY",
       "tier1_n": 0,
       "tier1_hit": null,
@@ -2619,11 +2293,11 @@
         "tier1": {
           "side": -1,
           "asset": "NQ",
-          "publication_utc": "2026-12-08T08:02:39.635076+00:00",
-          "observed_utc": "2026-12-08T08:17:25.107263+00:00",
-          "source_hash": "2e2ccdf7a79e5327d3edaa4cbadbb67ea1573e4c10a8812dce8cf84793c9ecaf",
+          "publication_utc": "2026-12-08T20:02:42.696280+00:00",
+          "observed_utc": "2026-12-08T20:31:51.259580+00:00",
+          "source_hash": "92ce440ee19b2e4bf5e0cbacf84961c8cc8730b5b4b8033c175e62cb5f547d0c",
           "entry_allowed": false,
-          "model_stage": "EARLY",
+          "model_stage": "HELD",
           "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
           "verdict": "DIRECTION_ONLY",
           "independent_by_asset_n": 0
@@ -2819,11 +2493,11 @@
               "tier": {
                 "side": -1,
                 "asset": "NQ",
-                "publication_utc": "2026-12-08T08:02:39.635076+00:00",
-                "observed_utc": "2026-12-08T08:17:25.107263+00:00",
-                "source_hash": "2e2ccdf7a79e5327d3edaa4cbadbb67ea1573e4c10a8812dce8cf84793c9ecaf",
+                "publication_utc": "2026-12-08T20:02:42.696280+00:00",
+                "observed_utc": "2026-12-08T20:31:51.259580+00:00",
+                "source_hash": "92ce440ee19b2e4bf5e0cbacf84961c8cc8730b5b4b8033c175e62cb5f547d0c",
                 "entry_allowed": false,
-                "model_stage": "EARLY",
+                "model_stage": "HELD",
                 "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
               },
               "price_return_pct": null,
@@ -2852,7 +2526,353 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
+        },
+        "fusion_coverage": {
+          "registered": 2126,
+          "evaluated": 300,
+          "missing": 1826,
+          "available_families": 6
+        },
+        "methods": [
+          {
+            "method_id": "flow_percentile",
+            "name": "Akış yüzdeliği",
+            "family": "flow",
+            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "directional_pressure",
+            "name": "Yön baskısı",
+            "family": "flow",
+            "description": "Net akışı mutlak akış toplamına oranlar.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_percentile_pressure",
+            "name": "Akış + yön baskısı",
+            "family": "flow",
+            "description": "Yüzdeliği yön baskısıyla birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "robust_z",
+            "name": "Robust z-score",
+            "family": "normalization",
+            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
+            "signal": "REQUIRES_HISTORY",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "tier1_gate",
+            "name": "Tier-1 teyit kapısı",
+            "family": "timing",
+            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_then_tier1",
+            "name": "Akış + Tier-1",
+            "family": "combined",
+            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          }
+        ]
+      }
+    },
+    {
+      "asset": "QQQ",
+      "label": "Nasdaq-100",
+      "horizon": "1G",
+      "horizon_label": "1 gün",
+      "radar_status": "VAR",
+      "radar_action": "BEKLE · veri yok",
+      "flow_usd_m": -98.7,
+      "flow_percentile": null,
+      "flow_pressure_pct": null,
+      "reference_count": 21,
+      "tier1_status": "DIRECTION_ONLY",
+      "tier1_n": 0,
+      "tier1_hit": null,
+      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
+      "as_of": "2026-12-08T10:59:02.240665+00:00",
+      "evidence": {
+        "radar": {
+          "strength": "Yuvarlanmış gözlem · güç ölçülmedi",
+          "magnitude_percentile": null,
+          "reference_count": 21,
+          "robust_z_signed": null,
+          "robust_z_reference_count": 21,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+          "net_usd_m": -98.7
+        },
+        "tier1": {
+          "side": -1,
+          "asset": "NQ",
+          "publication_utc": "2026-12-08T20:02:42.696280+00:00",
+          "observed_utc": "2026-12-08T20:31:51.259580+00:00",
+          "source_hash": "92ce440ee19b2e4bf5e0cbacf84961c8cc8730b5b4b8033c175e62cb5f547d0c",
+          "entry_allowed": false,
+          "model_stage": "HELD",
+          "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
+          "verdict": "DIRECTION_ONLY",
+          "independent_by_asset_n": 0
+        },
+        "tier1_key": "NQ",
+        "fusion": {
+          "version": "CAPITAL_FUSION_V1",
+          "families": {
+            "flow": -1,
+            "statistics": null,
+            "liquidity": 1,
+            "macro": 1,
+            "position": 1,
+            "rotation": null,
+            "technical": -1,
+            "native": null,
+            "regime": -1
+          },
+          "variants": {
+            "flow_percentile": null,
+            "directional_pressure": null,
+            "flow_aum": null,
+            "pct60": null,
+            "pct90": null,
+            "pressure40": null,
+            "aum025": null,
+            "robust_z": null,
+            "signed_z": null,
+            "ewma_z": null,
+            "acceleration": null,
+            "persistence": null,
+            "robust_z15": null,
+            "macro_FORTREASNET69995": 1,
+            "macro_FORLTEQTYNET69995": -1,
+            "macro_FORLTCORPNET69995": -1,
+            "macro_DTWEXBGS": -1,
+            "macro_DEXJPUS": 1,
+            "macro_DEXUSEU": 1,
+            "macro_M2SL": 1,
+            "macro_TOTLL": 1,
+            "macro_DRTSCILM": 1,
+            "macro_BAMLH0A0HYM2": 1,
+            "macro_VIXCLS": 1,
+            "macro_NFCI": 1,
+            "macro_DCOILBRENTEU": -1,
+            "macro_DHHNGSP": 1,
+            "macro_IR": 1,
+            "macro_CPIAUCSL": 1,
+            "macro_CPILFESL": 1,
+            "macro_PCEPILFE": 1,
+            "macro_PCEPI": 1,
+            "macro_PPIACO": -1,
+            "macro_CES0500000003": 1,
+            "macro_T5YIE": -1,
+            "macro_DGS2": -1,
+            "macro_DFII10": -1,
+            "macro_DFF": 0,
+            "macro_BOPGIMP": 1,
+            "macro_BOPGEXP": 1,
+            "fed_futures_change": -1,
+            "cot_anomaly": null,
+            "cross_rank": null,
+            "tier_direction": -1,
+            "price_momentum": null,
+            "funding_contrarian": null,
+            "native_basis": null,
+            "native_inventory": null,
+            "native_curve": null
+          },
+          "evidence": {
+            "flow": {
+              "source": "GCR_SELECTED_FLOW",
+              "observed_at": "2026-12-08T10:59:02.240665+00:00",
+              "date": "2026-12-04",
+              "provider": "PWD_DAILY_ROUNDED",
+              "context_horizon": "1G",
+              "net_usd_m": -98.7,
+              "percentile": null,
+              "pressure": null,
+              "flow_aum_pct": null
+            },
+            "statistics": {
+              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
+              "observed_at": "2026-12-08T08:34:49.682423+00:00",
+              "selected_observed_at": "2026-12-08T10:59:02.240665+00:00",
+              "selected_flow_date": "2026-12-04",
+              "adaptive_date": null,
+              "robust_z": null,
+              "adaptive": {}
+            },
+            "liquidity": {
+              "source": "GCR_FRED_LIQUIDITY",
+              "observed_at": "2026-12-08T08:34:38.963178+00:00",
+              "lookback_context": "1A",
+              "changes": {
+                "M2SL": 0.5061,
+                "TOTLL": 0.4949,
+                "DRTSCILM": 1.7
+              },
+              "periods": {
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01"
+              },
+              "hypothesis": "more liquidity supports risk assets; test, not fact"
+            },
+            "macro": {
+              "source": "GCR_MACRO",
+              "observed_at": "2026-12-08T08:34:38.963178+00:00",
+              "changes": {
+                "FORTREASNET69995": 18821.0,
+                "FORLTEQTYNET69995": -82814.0,
+                "FORLTCORPNET69995": -22066.0,
+                "DTWEXBGS": -0.021,
+                "DEXJPUS": 0.1993,
+                "DEXUSEU": 0.2033,
+                "M2SL": 0.5061,
+                "TOTLL": 0.1517,
+                "DRTSCILM": 1.7,
+                "BAMLH0A0HYM2": 7.0,
+                "VIXCLS": 3.21,
+                "NFCI": 0.013,
+                "DCOILBRENTEU": -0.8575,
+                "DHHNGSP": 1.2903,
+                "IR": 1.0512,
+                "CPIAUCSL": 0.3503,
+                "CPILFESL": 0.2963,
+                "PCEPILFE": 0.2925,
+                "PCEPI": 0.3175,
+                "PPIACO": -0.1875,
+                "CES0500000003": 0.2104,
+                "T5YIE": -1.0,
+                "DGS2": -7.0,
+                "DFII10": -5.0,
+                "DFF": 0.0,
+                "BOPGIMP": 1.2853,
+                "BOPGEXP": 2.4863
+              },
+              "periods": {
+                "FORTREASNET69995": "2026-09-01",
+                "FORLTEQTYNET69995": "2026-09-01",
+                "FORLTCORPNET69995": "2026-09-01",
+                "DTWEXBGS": "2026-12-04",
+                "DEXJPUS": "2026-12-04",
+                "DEXUSEU": "2026-12-04",
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01",
+                "BAMLH0A0HYM2": "2026-12-04",
+                "VIXCLS": "2026-12-04",
+                "NFCI": "2026-11-27",
+                "DCOILBRENTEU": "2026-12-01",
+                "DHHNGSP": "2026-12-01",
+                "IR": "2026-10-01",
+                "CPIAUCSL": "2026-10-01",
+                "CPILFESL": "2026-10-01",
+                "PCEPILFE": "2026-10-01",
+                "PCEPI": "2026-10-01",
+                "PPIACO": "2026-10-01",
+                "CES0500000003": "2026-11-01",
+                "T5YIE": "2026-12-07",
+                "DGS2": "2026-12-04",
+                "DFII10": "2026-12-04",
+                "DFF": "2026-12-04",
+                "BOPGIMP": "2026-09-01",
+                "BOPGEXP": "2026-09-01"
+              },
+              "hypothesis_weights": {
+                "DFII10": -1,
+                "DTWEXBGS": -1,
+                "DGS2": -1,
+                "FORLTEQTYNET69995": 1
+              }
+            },
+            "position": {
+              "source": "GCR_CFTC",
+              "observed_at": "2026-12-08T10:59:02.240665+00:00",
+              "date": "2026-12-01",
+              "change_pp": 0.509,
+              "cot_z": null,
+              "scope": "futures position, not cash flow"
+            },
+            "rotation": {
+              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
+              "observed_at": "2026-12-08T10:59:02.240665+00:00",
+              "price_asof": "2026-12-07",
+              "excess_sgov_pp": null,
+              "cross_rank": null,
+              "relative_rank": null
+            },
+            "technical": {
+              "source": "TIER1_DIRECTION",
+              "tier": {
+                "side": -1,
+                "asset": "NQ",
+                "publication_utc": "2026-12-08T20:02:42.696280+00:00",
+                "observed_utc": "2026-12-08T20:31:51.259580+00:00",
+                "source_hash": "92ce440ee19b2e4bf5e0cbacf84961c8cc8730b5b4b8033c175e62cb5f547d0c",
+                "entry_allowed": false,
+                "model_stage": "HELD",
+                "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
+              },
+              "price_return_pct": null,
+              "price_asof": "2026-12-07",
+              "observed_at": "2026-12-08T10:59:02.240665+00:00"
+            },
+            "native": {
+              "source": "GCR_NATIVE_CONTEXT_ONLY",
+              "observed_at": "2026-12-08T08:34:49.682423+00:00",
+              "context": {},
+              "not_independent_price_confirmation": false
+            },
+            "regime": {
+              "source": "GCR_RISK_CONDITIONS",
+              "observed_at": "2026-12-08T08:34:38.963178+00:00",
+              "changes": {
+                "VIXCLS": 3.21,
+                "BAMLH0A0HYM2": 7.0,
+                "NFCI": 0.013
+              },
+              "periods": {
+                "VIXCLS": "2026-12-04",
+                "BAMLH0A0HYM2": "2026-12-04",
+                "NFCI": "2026-11-27"
+              }
+            }
+          },
+          "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3218,7 +3238,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3584,7 +3604,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3902,7 +3922,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4220,7 +4240,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4549,7 +4569,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4878,7 +4898,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -5263,7 +5283,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -5648,7 +5668,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6033,7 +6053,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6418,7 +6438,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6747,7 +6767,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7076,7 +7096,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7461,7 +7481,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7846,7 +7866,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8231,7 +8251,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8616,7 +8636,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8960,7 +8980,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9304,7 +9324,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9704,7 +9724,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10104,7 +10124,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10504,7 +10524,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10904,7 +10924,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11232,7 +11252,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11560,7 +11580,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11944,7 +11964,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12328,7 +12348,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12712,7 +12732,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13096,7 +13116,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13422,7 +13442,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13748,7 +13768,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14131,7 +14151,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14514,7 +14534,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14897,7 +14917,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15280,7 +15300,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15375,333 +15395,6 @@
       "flow_percentile": 55.8,
       "flow_pressure_pct": null,
       "reference_count": 52,
-      "tier1_status": "VADE YOK",
-      "tier1_n": 0,
-      "tier1_hit": null,
-      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
-      "as_of": "2026-12-08T10:59:02.240665+00:00",
-      "evidence": {
-        "radar": {
-          "strength": "Olağan çıkış",
-          "magnitude_percentile": 55.8,
-          "reference_count": 52,
-          "robust_z_signed": -0.790324,
-          "robust_z_reference_count": 52,
-          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
-          "flow_aum_pct": -0.16910002439720453,
-          "aum_asof": "2026-12-04",
-          "aum_basis": "official shares outstanding times NAV; estimated net assets",
-          "net_usd_m": -36.9074673
-        },
-        "tier1": {},
-        "tier1_key": "XAG",
-        "fusion": {
-          "version": "CAPITAL_FUSION_V1",
-          "families": {
-            "flow": -1,
-            "statistics": 0,
-            "liquidity": 1,
-            "macro": 1,
-            "position": -1,
-            "rotation": null,
-            "technical": null,
-            "native": null,
-            "regime": -1
-          },
-          "variants": {
-            "flow_percentile": 0,
-            "directional_pressure": null,
-            "flow_aum": -1,
-            "pct60": 0,
-            "pct90": 0,
-            "pressure40": null,
-            "aum025": 0,
-            "robust_z": 0,
-            "signed_z": null,
-            "ewma_z": null,
-            "acceleration": null,
-            "persistence": null,
-            "robust_z15": 0,
-            "macro_FORTREASNET69995": 1,
-            "macro_FORLTEQTYNET69995": -1,
-            "macro_FORLTCORPNET69995": -1,
-            "macro_DTWEXBGS": -1,
-            "macro_DEXJPUS": 1,
-            "macro_DEXUSEU": 1,
-            "macro_M2SL": 1,
-            "macro_TOTLL": 1,
-            "macro_DRTSCILM": 1,
-            "macro_BAMLH0A0HYM2": 1,
-            "macro_VIXCLS": 1,
-            "macro_NFCI": 1,
-            "macro_DCOILBRENTEU": -1,
-            "macro_DHHNGSP": 1,
-            "macro_IR": 1,
-            "macro_CPIAUCSL": 1,
-            "macro_CPILFESL": 1,
-            "macro_PCEPILFE": 1,
-            "macro_PCEPI": 1,
-            "macro_PPIACO": -1,
-            "macro_CES0500000003": 1,
-            "macro_T5YIE": -1,
-            "macro_DGS2": -1,
-            "macro_DFII10": -1,
-            "macro_DFF": 0,
-            "macro_BOPGIMP": 1,
-            "macro_BOPGEXP": 1,
-            "fed_futures_change": -1,
-            "cot_anomaly": null,
-            "cross_rank": null,
-            "tier_direction": null,
-            "price_momentum": null,
-            "funding_contrarian": null,
-            "native_basis": null,
-            "native_inventory": null,
-            "native_curve": null
-          },
-          "evidence": {
-            "flow": {
-              "source": "GCR_SELECTED_FLOW",
-              "observed_at": "2026-12-08T10:59:02.240665+00:00",
-              "date": "2026-12-07",
-              "provider": "ISHARES_HISTORY",
-              "context_horizon": "1G",
-              "net_usd_m": -36.9074673,
-              "percentile": 55.8,
-              "pressure": null,
-              "flow_aum_pct": -0.16910002439720453
-            },
-            "statistics": {
-              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-08T08:34:49.682423+00:00",
-              "selected_observed_at": "2026-12-08T10:59:02.240665+00:00",
-              "selected_flow_date": "2026-12-07",
-              "adaptive_date": "2026-12-04",
-              "robust_z": -0.790324,
-              "adaptive": {}
-            },
-            "liquidity": {
-              "source": "GCR_FRED_LIQUIDITY",
-              "observed_at": "2026-12-08T08:34:38.963178+00:00",
-              "lookback_context": "1A",
-              "changes": {
-                "M2SL": 0.5061,
-                "TOTLL": 0.4949,
-                "DRTSCILM": 1.7
-              },
-              "periods": {
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01"
-              },
-              "hypothesis": "more liquidity supports risk assets; test, not fact"
-            },
-            "macro": {
-              "source": "GCR_MACRO",
-              "observed_at": "2026-12-08T08:34:38.963178+00:00",
-              "changes": {
-                "FORTREASNET69995": 18821.0,
-                "FORLTEQTYNET69995": -82814.0,
-                "FORLTCORPNET69995": -22066.0,
-                "DTWEXBGS": -0.021,
-                "DEXJPUS": 0.1993,
-                "DEXUSEU": 0.2033,
-                "M2SL": 0.5061,
-                "TOTLL": 0.1517,
-                "DRTSCILM": 1.7,
-                "BAMLH0A0HYM2": 7.0,
-                "VIXCLS": 3.21,
-                "NFCI": 0.013,
-                "DCOILBRENTEU": -0.8575,
-                "DHHNGSP": 1.2903,
-                "IR": 1.0512,
-                "CPIAUCSL": 0.3503,
-                "CPILFESL": 0.2963,
-                "PCEPILFE": 0.2925,
-                "PCEPI": 0.3175,
-                "PPIACO": -0.1875,
-                "CES0500000003": 0.2104,
-                "T5YIE": -1.0,
-                "DGS2": -7.0,
-                "DFII10": -5.0,
-                "DFF": 0.0,
-                "BOPGIMP": 1.2853,
-                "BOPGEXP": 2.4863
-              },
-              "periods": {
-                "FORTREASNET69995": "2026-09-01",
-                "FORLTEQTYNET69995": "2026-09-01",
-                "FORLTCORPNET69995": "2026-09-01",
-                "DTWEXBGS": "2026-12-04",
-                "DEXJPUS": "2026-12-04",
-                "DEXUSEU": "2026-12-04",
-                "M2SL": "2026-10-01",
-                "TOTLL": "2026-11-25",
-                "DRTSCILM": "2026-10-01",
-                "BAMLH0A0HYM2": "2026-12-04",
-                "VIXCLS": "2026-12-04",
-                "NFCI": "2026-11-27",
-                "DCOILBRENTEU": "2026-12-01",
-                "DHHNGSP": "2026-12-01",
-                "IR": "2026-10-01",
-                "CPIAUCSL": "2026-10-01",
-                "CPILFESL": "2026-10-01",
-                "PCEPILFE": "2026-10-01",
-                "PCEPI": "2026-10-01",
-                "PPIACO": "2026-10-01",
-                "CES0500000003": "2026-11-01",
-                "T5YIE": "2026-12-07",
-                "DGS2": "2026-12-04",
-                "DFII10": "2026-12-04",
-                "DFF": "2026-12-04",
-                "BOPGIMP": "2026-09-01",
-                "BOPGEXP": "2026-09-01"
-              },
-              "hypothesis_weights": {
-                "DFII10": -1,
-                "DTWEXBGS": -1
-              }
-            },
-            "position": {
-              "source": "GCR_CFTC",
-              "observed_at": "2026-12-08T10:59:02.240665+00:00",
-              "date": "2026-12-01",
-              "change_pp": -0.11,
-              "cot_z": null,
-              "scope": "futures position, not cash flow"
-            },
-            "rotation": {
-              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
-              "observed_at": "2026-12-08T10:59:02.240665+00:00",
-              "price_asof": "2026-12-07",
-              "excess_sgov_pp": null,
-              "cross_rank": null,
-              "relative_rank": null
-            },
-            "technical": {
-              "source": "TIER1_DIRECTION",
-              "tier": {},
-              "price_return_pct": null,
-              "price_asof": "2026-12-07",
-              "observed_at": "2026-12-08T10:59:02.240665+00:00"
-            },
-            "native": {
-              "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-08T08:34:49.682423+00:00",
-              "context": {},
-              "not_independent_price_confirmation": false
-            },
-            "regime": {
-              "source": "GCR_RISK_CONDITIONS",
-              "observed_at": "2026-12-08T08:34:38.963178+00:00",
-              "changes": {
-                "VIXCLS": 3.21,
-                "BAMLH0A0HYM2": 7.0,
-                "NFCI": 0.013
-              },
-              "periods": {
-                "VIXCLS": "2026-12-04",
-                "BAMLH0A0HYM2": "2026-12-04",
-                "NFCI": "2026-11-27"
-              }
-            }
-          },
-          "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
-        },
-        "fusion_coverage": {
-          "registered": 2126,
-          "evaluated": 312,
-          "missing": 1814,
-          "available_families": 6
-        },
-        "methods": [
-          {
-            "method_id": "flow_percentile",
-            "name": "Akış yüzdeliği",
-            "family": "flow",
-            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
-            "signal": "WAIT",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "directional_pressure",
-            "name": "Yön baskısı",
-            "family": "flow",
-            "description": "Net akışı mutlak akış toplamına oranlar.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_percentile_pressure",
-            "name": "Akış + yön baskısı",
-            "family": "flow",
-            "description": "Yüzdeliği yön baskısıyla birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "robust_z",
-            "name": "Robust z-score",
-            "family": "normalization",
-            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
-            "signal": "WAIT",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "tier1_gate",
-            "name": "Tier-1 teyit kapısı",
-            "family": "timing",
-            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          },
-          {
-            "method_id": "flow_then_tier1",
-            "name": "Akış + Tier-1",
-            "family": "combined",
-            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
-            "signal": "UNAVAILABLE",
-            "status": "PENDING · ileri test günlüğü bekleniyor",
-            "observations": 0,
-            "coverage": 0.0,
-            "mean_excess_bps": null,
-            "selected": false
-          }
-        ]
-      }
-    },
-    {
-      "asset": "SLV",
-      "label": "Gümüş",
-      "horizon": "1G",
-      "horizon_label": "1 gün",
-      "radar_status": "VAR",
-      "radar_action": "BEKLE · veri yok",
-      "flow_usd_m": -36.9074673,
-      "flow_percentile": 55.8,
-      "flow_pressure_pct": null,
-      "reference_count": 52,
       "tier1_status": "DIRECTION_ONLY",
       "tier1_n": 0,
       "tier1_hit": null,
@@ -15723,9 +15416,9 @@
         "tier1": {
           "side": -1,
           "asset": "XAG",
-          "publication_utc": "2026-12-08T08:02:39.635076+00:00",
-          "observed_utc": "2026-12-08T08:17:25.107263+00:00",
-          "source_hash": "2e2ccdf7a79e5327d3edaa4cbadbb67ea1573e4c10a8812dce8cf84793c9ecaf",
+          "publication_utc": "2026-12-08T20:02:42.696280+00:00",
+          "observed_utc": "2026-12-08T20:31:51.259580+00:00",
+          "source_hash": "92ce440ee19b2e4bf5e0cbacf84961c8cc8730b5b4b8033c175e62cb5f547d0c",
           "entry_allowed": false,
           "model_stage": "CONFIRMED",
           "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
@@ -15921,9 +15614,9 @@
               "tier": {
                 "side": -1,
                 "asset": "XAG",
-                "publication_utc": "2026-12-08T08:02:39.635076+00:00",
-                "observed_utc": "2026-12-08T08:17:25.107263+00:00",
-                "source_hash": "2e2ccdf7a79e5327d3edaa4cbadbb67ea1573e4c10a8812dce8cf84793c9ecaf",
+                "publication_utc": "2026-12-08T20:02:42.696280+00:00",
+                "observed_utc": "2026-12-08T20:31:51.259580+00:00",
+                "source_hash": "92ce440ee19b2e4bf5e0cbacf84961c8cc8730b5b4b8033c175e62cb5f547d0c",
                 "entry_allowed": false,
                 "model_stage": "CONFIRMED",
                 "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
@@ -15954,7 +15647,354 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
+        },
+        "fusion_coverage": {
+          "registered": 2126,
+          "evaluated": 568,
+          "missing": 1558,
+          "available_families": 7
+        },
+        "methods": [
+          {
+            "method_id": "flow_percentile",
+            "name": "Akış yüzdeliği",
+            "family": "flow",
+            "description": "Mutlak akışı geçmiş eş uzunluklu dönemlerle karşılaştırır.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "directional_pressure",
+            "name": "Yön baskısı",
+            "family": "flow",
+            "description": "Net akışı mutlak akış toplamına oranlar.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_percentile_pressure",
+            "name": "Akış + yön baskısı",
+            "family": "flow",
+            "description": "Yüzdeliği yön baskısıyla birleştirir.",
+            "signal": "UNAVAILABLE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "robust_z",
+            "name": "Robust z-score",
+            "family": "normalization",
+            "description": "Medyan ve MAD ile geçmiş uç değerleri ölçekler.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "tier1_gate",
+            "name": "Tier-1 teyit kapısı",
+            "family": "timing",
+            "description": "Kısa vadeli bağımsız denetim yeterli değilse bekler.",
+            "signal": "REDUCE_CANDIDATE",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          },
+          {
+            "method_id": "flow_then_tier1",
+            "name": "Akış + Tier-1",
+            "family": "combined",
+            "description": "Temel akış yönünü zamanlama teyidiyle birleştirir.",
+            "signal": "WAIT",
+            "status": "PENDING · ileri test günlüğü bekleniyor",
+            "observations": 0,
+            "coverage": 0.0,
+            "mean_excess_bps": null,
+            "selected": false
+          }
+        ]
+      }
+    },
+    {
+      "asset": "SLV",
+      "label": "Gümüş",
+      "horizon": "1G",
+      "horizon_label": "1 gün",
+      "radar_status": "VAR",
+      "radar_action": "BEKLE · veri yok",
+      "flow_usd_m": -36.9074673,
+      "flow_percentile": 55.8,
+      "flow_pressure_pct": null,
+      "reference_count": 52,
+      "tier1_status": "DIRECTION_ONLY",
+      "tier1_n": 0,
+      "tier1_hit": null,
+      "combined_status": "FÜZYON GÖZLEMİ VAR · doğrulama bekleniyor",
+      "as_of": "2026-12-08T10:59:02.240665+00:00",
+      "evidence": {
+        "radar": {
+          "strength": "Olağan çıkış",
+          "magnitude_percentile": 55.8,
+          "reference_count": 52,
+          "robust_z_signed": -0.790324,
+          "robust_z_reference_count": 52,
+          "robust_z_basis": "SIGNED_NONOVERLAPPING_MEDIAN_MAD_V1",
+          "flow_aum_pct": -0.16910002439720453,
+          "aum_asof": "2026-12-04",
+          "aum_basis": "official shares outstanding times NAV; estimated net assets",
+          "net_usd_m": -36.9074673
+        },
+        "tier1": {
+          "side": -1,
+          "asset": "XAG",
+          "publication_utc": "2026-12-08T20:02:42.696280+00:00",
+          "observed_utc": "2026-12-08T20:31:51.259580+00:00",
+          "source_hash": "92ce440ee19b2e4bf5e0cbacf84961c8cc8730b5b4b8033c175e62cb5f547d0c",
+          "entry_allowed": false,
+          "model_stage": "CONFIRMED",
+          "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION",
+          "verdict": "DIRECTION_ONLY",
+          "independent_by_asset_n": 0
+        },
+        "tier1_key": "XAG",
+        "fusion": {
+          "version": "CAPITAL_FUSION_V1",
+          "families": {
+            "flow": -1,
+            "statistics": 0,
+            "liquidity": 1,
+            "macro": 1,
+            "position": -1,
+            "rotation": null,
+            "technical": -1,
+            "native": null,
+            "regime": -1
+          },
+          "variants": {
+            "flow_percentile": 0,
+            "directional_pressure": null,
+            "flow_aum": -1,
+            "pct60": 0,
+            "pct90": 0,
+            "pressure40": null,
+            "aum025": 0,
+            "robust_z": 0,
+            "signed_z": null,
+            "ewma_z": null,
+            "acceleration": null,
+            "persistence": null,
+            "robust_z15": 0,
+            "macro_FORTREASNET69995": 1,
+            "macro_FORLTEQTYNET69995": -1,
+            "macro_FORLTCORPNET69995": -1,
+            "macro_DTWEXBGS": -1,
+            "macro_DEXJPUS": 1,
+            "macro_DEXUSEU": 1,
+            "macro_M2SL": 1,
+            "macro_TOTLL": 1,
+            "macro_DRTSCILM": 1,
+            "macro_BAMLH0A0HYM2": 1,
+            "macro_VIXCLS": 1,
+            "macro_NFCI": 1,
+            "macro_DCOILBRENTEU": -1,
+            "macro_DHHNGSP": 1,
+            "macro_IR": 1,
+            "macro_CPIAUCSL": 1,
+            "macro_CPILFESL": 1,
+            "macro_PCEPILFE": 1,
+            "macro_PCEPI": 1,
+            "macro_PPIACO": -1,
+            "macro_CES0500000003": 1,
+            "macro_T5YIE": -1,
+            "macro_DGS2": -1,
+            "macro_DFII10": -1,
+            "macro_DFF": 0,
+            "macro_BOPGIMP": 1,
+            "macro_BOPGEXP": 1,
+            "fed_futures_change": -1,
+            "cot_anomaly": null,
+            "cross_rank": null,
+            "tier_direction": -1,
+            "price_momentum": null,
+            "funding_contrarian": null,
+            "native_basis": null,
+            "native_inventory": null,
+            "native_curve": null
+          },
+          "evidence": {
+            "flow": {
+              "source": "GCR_SELECTED_FLOW",
+              "observed_at": "2026-12-08T10:59:02.240665+00:00",
+              "date": "2026-12-07",
+              "provider": "ISHARES_HISTORY",
+              "context_horizon": "1G",
+              "net_usd_m": -36.9074673,
+              "percentile": 55.8,
+              "pressure": null,
+              "flow_aum_pct": -0.16910002439720453
+            },
+            "statistics": {
+              "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
+              "observed_at": "2026-12-08T08:34:49.682423+00:00",
+              "selected_observed_at": "2026-12-08T10:59:02.240665+00:00",
+              "selected_flow_date": "2026-12-07",
+              "adaptive_date": "2026-12-04",
+              "robust_z": -0.790324,
+              "adaptive": {}
+            },
+            "liquidity": {
+              "source": "GCR_FRED_LIQUIDITY",
+              "observed_at": "2026-12-08T08:34:38.963178+00:00",
+              "lookback_context": "1A",
+              "changes": {
+                "M2SL": 0.5061,
+                "TOTLL": 0.4949,
+                "DRTSCILM": 1.7
+              },
+              "periods": {
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01"
+              },
+              "hypothesis": "more liquidity supports risk assets; test, not fact"
+            },
+            "macro": {
+              "source": "GCR_MACRO",
+              "observed_at": "2026-12-08T08:34:38.963178+00:00",
+              "changes": {
+                "FORTREASNET69995": 18821.0,
+                "FORLTEQTYNET69995": -82814.0,
+                "FORLTCORPNET69995": -22066.0,
+                "DTWEXBGS": -0.021,
+                "DEXJPUS": 0.1993,
+                "DEXUSEU": 0.2033,
+                "M2SL": 0.5061,
+                "TOTLL": 0.1517,
+                "DRTSCILM": 1.7,
+                "BAMLH0A0HYM2": 7.0,
+                "VIXCLS": 3.21,
+                "NFCI": 0.013,
+                "DCOILBRENTEU": -0.8575,
+                "DHHNGSP": 1.2903,
+                "IR": 1.0512,
+                "CPIAUCSL": 0.3503,
+                "CPILFESL": 0.2963,
+                "PCEPILFE": 0.2925,
+                "PCEPI": 0.3175,
+                "PPIACO": -0.1875,
+                "CES0500000003": 0.2104,
+                "T5YIE": -1.0,
+                "DGS2": -7.0,
+                "DFII10": -5.0,
+                "DFF": 0.0,
+                "BOPGIMP": 1.2853,
+                "BOPGEXP": 2.4863
+              },
+              "periods": {
+                "FORTREASNET69995": "2026-09-01",
+                "FORLTEQTYNET69995": "2026-09-01",
+                "FORLTCORPNET69995": "2026-09-01",
+                "DTWEXBGS": "2026-12-04",
+                "DEXJPUS": "2026-12-04",
+                "DEXUSEU": "2026-12-04",
+                "M2SL": "2026-10-01",
+                "TOTLL": "2026-11-25",
+                "DRTSCILM": "2026-10-01",
+                "BAMLH0A0HYM2": "2026-12-04",
+                "VIXCLS": "2026-12-04",
+                "NFCI": "2026-11-27",
+                "DCOILBRENTEU": "2026-12-01",
+                "DHHNGSP": "2026-12-01",
+                "IR": "2026-10-01",
+                "CPIAUCSL": "2026-10-01",
+                "CPILFESL": "2026-10-01",
+                "PCEPILFE": "2026-10-01",
+                "PCEPI": "2026-10-01",
+                "PPIACO": "2026-10-01",
+                "CES0500000003": "2026-11-01",
+                "T5YIE": "2026-12-07",
+                "DGS2": "2026-12-04",
+                "DFII10": "2026-12-04",
+                "DFF": "2026-12-04",
+                "BOPGIMP": "2026-09-01",
+                "BOPGEXP": "2026-09-01"
+              },
+              "hypothesis_weights": {
+                "DFII10": -1,
+                "DTWEXBGS": -1
+              }
+            },
+            "position": {
+              "source": "GCR_CFTC",
+              "observed_at": "2026-12-08T10:59:02.240665+00:00",
+              "date": "2026-12-01",
+              "change_pp": -0.11,
+              "cot_z": null,
+              "scope": "futures position, not cash flow"
+            },
+            "rotation": {
+              "source": "GCR_RELATIVE_RETURNS_AND_CROSS_FLOW",
+              "observed_at": "2026-12-08T10:59:02.240665+00:00",
+              "price_asof": "2026-12-07",
+              "excess_sgov_pp": null,
+              "cross_rank": null,
+              "relative_rank": null
+            },
+            "technical": {
+              "source": "TIER1_DIRECTION",
+              "tier": {
+                "side": -1,
+                "asset": "XAG",
+                "publication_utc": "2026-12-08T20:02:42.696280+00:00",
+                "observed_utc": "2026-12-08T20:31:51.259580+00:00",
+                "source_hash": "92ce440ee19b2e4bf5e0cbacf84961c8cc8730b5b4b8033c175e62cb5f547d0c",
+                "entry_allowed": false,
+                "model_stage": "CONFIRMED",
+                "role": "DIRECTION_ONLY_NOT_ENTRY_PERMISSION"
+              },
+              "price_return_pct": null,
+              "price_asof": "2026-12-07",
+              "observed_at": "2026-12-08T10:59:02.240665+00:00"
+            },
+            "native": {
+              "source": "GCR_NATIVE_CONTEXT_ONLY",
+              "observed_at": "2026-12-08T08:34:49.682423+00:00",
+              "context": {},
+              "not_independent_price_confirmation": false
+            },
+            "regime": {
+              "source": "GCR_RISK_CONDITIONS",
+              "observed_at": "2026-12-08T08:34:38.963178+00:00",
+              "changes": {
+                "VIXCLS": 3.21,
+                "BAMLH0A0HYM2": 7.0,
+                "NFCI": 0.013
+              },
+              "periods": {
+                "VIXCLS": "2026-12-04",
+                "BAMLH0A0HYM2": "2026-12-04",
+                "NFCI": "2026-11-27"
+              }
+            }
+          },
+          "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16337,7 +16377,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16720,7 +16760,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17103,7 +17143,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17486,7 +17526,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17808,7 +17848,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18130,7 +18170,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18452,7 +18492,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18774,7 +18814,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19096,7 +19136,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19418,7 +19458,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19769,7 +19809,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20120,7 +20160,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20527,7 +20567,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20871,7 +20911,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21215,7 +21255,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21559,7 +21599,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21904,7 +21944,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -22249,7 +22289,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -22650,7 +22690,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23051,7 +23091,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23452,7 +23492,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23853,7 +23893,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24198,7 +24238,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24543,7 +24583,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24944,7 +24984,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25345,7 +25385,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25746,7 +25786,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -26147,7 +26187,7 @@
             }
           },
           "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-          "tier_sha": "8efec21dcaebf4adc07ec2d776031f6343f66f8c"
+          "tier_sha": "41e6e82733c733d959719d9f2f7c4a50e916778f"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -26238,9 +26278,9 @@
       "issues": [
         "radar: birincil akış doğrulanamadı: SPY, QQQ, DIA, IWM, SGOV, SHY, GLD, SLV, CPER, USO, IBIT, ETHA",
         "radar: vade bazlı güncel veri eksik: QQQ/3A, QQQ/1Y, CPER/1G, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1A, USO/3A, USO/1Y",
-        "tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, QQQ/4S, GLD/4S, GLD/1G, SLV/4S, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G"
+        "tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, GLD/4S, GLD/1G, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G"
       ],
-      "checked_at": "2026-12-08T15:38:22.714094+00:00",
+      "checked_at": "2026-12-08T20:56:53.580290+00:00",
       "primary_current": 0,
       "primary_expected": 12,
       "flow_horizons_available": 50,
@@ -26259,10 +26299,8 @@
       ],
       "tier_missing": [
         "SPY/4S",
-        "QQQ/4S",
         "GLD/4S",
         "GLD/1G",
-        "SLV/4S",
         "IBIT/4S",
         "IBIT/1G",
         "ETHA/4S",
@@ -26276,7 +26314,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-12-08T15:38:24.597303+00:00",
+      "checked_at": "2026-12-08T20:56:55.025919+00:00",
       "sources": {
         "radar_primary": {
           "role": "flow_and_macro",
@@ -26389,10 +26427,10 @@
       },
       {
         "track": "CPER/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -26467,10 +26505,10 @@
       },
       {
         "track": "DIA/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -26545,10 +26583,10 @@
       },
       {
         "track": "ETHA/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -26623,10 +26661,10 @@
       },
       {
         "track": "GLD/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -26701,10 +26739,10 @@
       },
       {
         "track": "IBIT/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -26779,10 +26817,10 @@
       },
       {
         "track": "IWM/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -26857,10 +26895,10 @@
       },
       {
         "track": "QQQ/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -26935,10 +26973,10 @@
       },
       {
         "track": "SHY/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -27013,10 +27051,10 @@
       },
       {
         "track": "SLV/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -27091,10 +27129,10 @@
       },
       {
         "track": "SPY/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -27169,10 +27207,10 @@
       },
       {
         "track": "USO/4S",
-        "scheduled": 21,
-        "overlapping_windows_excluded": 11,
-        "settled_nonoverlap": 5,
-        "priced": 5,
+        "scheduled": 22,
+        "overlapping_windows_excluded": 15,
+        "settled_nonoverlap": 6,
+        "priced": 6,
         "registered_methods": 2126,
         "status": "FORWARD_PENDING",
         "candidate": null,
@@ -27181,8 +27219,8 @@
         "completed_trials": 0
       }
     ],
-    "decision_count": 374,
-    "outcome_count": 264,
+    "decision_count": 385,
+    "outcome_count": 319,
     "paper_approved": false,
     "live_allowed": false
   },
@@ -27194,12 +27232,12 @@
         "available_now": 312,
         "missing_now": 1814,
         "ever_available": 568,
-        "pending": 568,
+        "pending": 312,
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
-        "priced_method_windows": 1914,
-        "observations": 26,
+        "priced_method_windows": 2482,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27230,8 +27268,8 @@
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
-        "priced_method_windows": 1242,
-        "observations": 26,
+        "priced_method_windows": 1432,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "native",
@@ -27261,7 +27299,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 1082,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27285,7 +27323,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27309,7 +27347,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27333,7 +27371,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27352,19 +27390,18 @@
       {
         "track": "QQQ/4S",
         "registered": 2126,
-        "available_now": 172,
-        "missing_now": 1954,
+        "available_now": 300,
+        "missing_now": 1826,
         "ever_available": 568,
-        "pending": 304,
+        "pending": 300,
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
-        "priced_method_windows": 1646,
-        "observations": 26,
+        "priced_method_windows": 1950,
+        "observations": 27,
         "missing_factors": [
           "statistics",
           "rotation",
-          "technical",
           "native",
           "flow_percentile",
           "directional_pressure",
@@ -27378,7 +27415,6 @@
           "cross_rank",
           "funding_contrarian",
           "price_momentum",
-          "tier_direction",
           "pct60",
           "pct90",
           "pressure40",
@@ -27399,8 +27435,8 @@
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
-        "priced_method_windows": 1038,
-        "observations": 26,
+        "priced_method_windows": 1164,
+        "observations": 27,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -27438,7 +27474,7 @@
         "never_tested": 1052,
         "only_unpriceable": 0,
         "priced_method_windows": 1074,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "statistics",
           "position",
@@ -27474,7 +27510,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "statistics",
           "position",
@@ -27510,7 +27546,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -27549,7 +27585,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -27590,8 +27626,8 @@
         "tested": 312,
         "never_tested": 1814,
         "only_unpriceable": 0,
-        "priced_method_windows": 1210,
-        "observations": 26,
+        "priced_method_windows": 1522,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27622,8 +27658,8 @@
         "tested": 312,
         "never_tested": 1814,
         "only_unpriceable": 0,
-        "priced_method_windows": 730,
-        "observations": 26,
+        "priced_method_windows": 792,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27655,7 +27691,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 1082,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27679,7 +27715,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27703,7 +27739,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27727,7 +27763,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27753,8 +27789,8 @@
         "tested": 312,
         "never_tested": 1814,
         "only_unpriceable": 0,
-        "priced_method_windows": 1552,
-        "observations": 26,
+        "priced_method_windows": 1864,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27786,7 +27822,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 932,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27818,7 +27854,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27842,7 +27878,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27866,7 +27902,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27890,7 +27926,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "position",
           "native",
@@ -27918,8 +27954,8 @@
         "tested": 186,
         "never_tested": 1940,
         "only_unpriceable": 0,
-        "priced_method_windows": 922,
-        "observations": 26,
+        "priced_method_windows": 1108,
+        "observations": 27,
         "missing_factors": [
           "position",
           "rotation",
@@ -27952,7 +27988,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 554,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "position",
           "rotation",
@@ -27985,7 +28021,7 @@
         "never_tested": 1550,
         "only_unpriceable": 0,
         "priced_method_windows": 576,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "position",
           "native",
@@ -28011,7 +28047,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "position",
           "native",
@@ -28037,7 +28073,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "position",
           "native",
@@ -28063,7 +28099,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "position",
           "native",
@@ -28093,8 +28129,8 @@
         "tested": 312,
         "never_tested": 1814,
         "only_unpriceable": 0,
-        "priced_method_windows": 1552,
-        "observations": 26,
+        "priced_method_windows": 1864,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28126,7 +28162,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 932,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28158,7 +28194,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28182,7 +28218,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28206,7 +28242,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28230,7 +28266,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28256,8 +28292,8 @@
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
-        "priced_method_windows": 2064,
-        "observations": 26,
+        "priced_method_windows": 2376,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28289,7 +28325,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1444,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28321,7 +28357,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28345,7 +28381,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28369,7 +28405,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28393,7 +28429,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28412,18 +28448,17 @@
       {
         "track": "SLV/4S",
         "registered": 2126,
-        "available_now": 312,
-        "missing_now": 1814,
+        "available_now": 568,
+        "missing_now": 1558,
         "ever_available": 568,
         "pending": 568,
         "tested": 568,
         "never_tested": 1558,
         "only_unpriceable": 0,
-        "priced_method_windows": 2576,
-        "observations": 26,
+        "priced_method_windows": 3144,
+        "observations": 27,
         "missing_factors": [
           "rotation",
-          "technical",
           "native",
           "directional_pressure",
           "signed_z",
@@ -28434,7 +28469,6 @@
           "cross_rank",
           "funding_contrarian",
           "price_momentum",
-          "tier_direction",
           "pressure40",
           "native_basis",
           "native_inventory",
@@ -28452,7 +28486,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1700,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "native",
@@ -28482,7 +28516,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28506,7 +28540,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28530,7 +28564,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28554,7 +28588,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28576,12 +28610,12 @@
         "available_now": 110,
         "missing_now": 2016,
         "ever_available": 300,
-        "pending": 174,
+        "pending": 110,
         "tested": 300,
         "never_tested": 1826,
         "only_unpriceable": 0,
-        "priced_method_windows": 1114,
-        "observations": 26,
+        "priced_method_windows": 1288,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28622,7 +28656,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 644,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28663,7 +28697,7 @@
         "never_tested": 1824,
         "only_unpriceable": 0,
         "priced_method_windows": 302,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28702,7 +28736,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28741,7 +28775,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28780,7 +28814,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28818,11 +28852,11 @@
         "missing_now": 1558,
         "ever_available": 568,
         "pending": 568,
-        "tested": 310,
-        "never_tested": 1816,
+        "tested": 568,
+        "never_tested": 1558,
         "only_unpriceable": 0,
-        "priced_method_windows": 1386,
-        "observations": 26,
+        "priced_method_windows": 1954,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28851,8 +28885,8 @@
         "tested": 310,
         "never_tested": 1816,
         "only_unpriceable": 0,
-        "priced_method_windows": 780,
-        "observations": 26,
+        "priced_method_windows": 906,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28882,7 +28916,7 @@
         "never_tested": 1054,
         "only_unpriceable": 0,
         "priced_method_windows": 1072,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow_percentile",
           "robust_z",
@@ -28909,7 +28943,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28946,7 +28980,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28983,7 +29017,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29022,8 +29056,8 @@
         "tested": 1082,
         "never_tested": 1044,
         "only_unpriceable": 0,
-        "priced_method_windows": 3610,
-        "observations": 26,
+        "priced_method_windows": 4180,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -29047,12 +29081,12 @@
         "available_now": 570,
         "missing_now": 1556,
         "ever_available": 1082,
-        "pending": 826,
+        "pending": 570,
         "tested": 1082,
         "never_tested": 1044,
         "only_unpriceable": 0,
-        "priced_method_windows": 2218,
-        "observations": 26,
+        "priced_method_windows": 2474,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -29081,7 +29115,7 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29102,7 +29136,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29123,7 +29157,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29144,7 +29178,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29174,8 +29208,8 @@
         "tested": 1082,
         "never_tested": 1044,
         "only_unpriceable": 0,
-        "priced_method_windows": 3610,
-        "observations": 26,
+        "priced_method_windows": 4180,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -29199,12 +29233,12 @@
         "available_now": 570,
         "missing_now": 1556,
         "ever_available": 1082,
-        "pending": 826,
+        "pending": 570,
         "tested": 1082,
         "never_tested": 1044,
         "only_unpriceable": 0,
-        "priced_method_windows": 2218,
-        "observations": 26,
+        "priced_method_windows": 2474,
+        "observations": 27,
         "missing_factors": [
           "rotation",
           "technical",
@@ -29233,7 +29267,7 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29254,7 +29288,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29275,7 +29309,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "robust_z",
           "signed_z",
@@ -29298,7 +29332,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 26,
+        "observations": 27,
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29332,18 +29366,18 @@
     "status": "CROSS_OBSERVED",
     "totals": {
       "registered": 31104,
-      "available_now": 8508,
-      "missing_now": 22596,
-      "pending": 9356,
-      "tested": 1732,
-      "priced_method_windows": 2852
+      "available_now": 8804,
+      "missing_now": 22300,
+      "pending": 8872,
+      "tested": 1764,
+      "priced_method_windows": 3640
     }
   },
   "native_etf_research": {
     "schema": "CAPITAL_NATIVE_ETF_OPEN_MOMENTUM_V1",
     "session_relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_COMPLETED_SESSION_SGOV_V1",
-      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/fc9467dfa41d5422a9651ddebfdcb7081d1209e9924e49d1abf29ae3ea561fe0.json",
+      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/ea12becc4abf83d1af9d8f08e51f18618828d3ae23b35fb172af0e9701b0f5cf.json",
       "daily_flow_v1": {
         "schema": "CAPITAL_COMPLETED_SESSION_ETFIQ_DAILY_V1",
         "available_inputs": 18,
@@ -29352,10 +29386,10 @@
           "available_now": 464,
           "missing_now": 152,
           "pending": 464,
-          "tested": 0,
-          "priced_method_windows": 0
+          "tested": 232,
+          "priced_method_windows": 232
         },
-        "receipt": "state/coverage_daily_session_flow_v1/receipts/6b764ce461ccf7f549b215a3c0d5be8c14452789df2516667d9ea87a685f5b75.json",
+        "receipt": "state/coverage_daily_session_flow_v1/receipts/65290523a2aa3096e873ac36fc0d4ca41c6d581a72b180ddffd7812e9dd6fdcc.json",
         "research_only": true,
         "paper_approved": false,
         "live_allowed": false
@@ -29365,9 +29399,9 @@
         "registered": 4752,
         "available_now": 3536,
         "missing_now": 1216,
-        "pending": 3552,
-        "tested": 0,
-        "priced_method_windows": 0
+        "pending": 3544,
+        "tested": 1776,
+        "priced_method_windows": 1776
       },
       "historical_tested_method_cells": 3352,
       "research_only": true,
@@ -29376,22 +29410,22 @@
     },
     "relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_SGOV_EXCESS_V1",
-      "receipt": "state/coverage_native_etf_relative_v1/receipts/f72ca9f818a300830fe6350433a9a10725b7bb4f6447bf8ebbecb15aed288655.json",
-      "available": 11,
+      "receipt": "state/coverage_native_etf_relative_v1/receipts/76a420d6fcf5362e69363ba66c342b6e5703b5c463882f82e7a4a3da4cdd7eb0.json",
+      "available": 22,
       "method_cells": {
         "registered": 4752,
-        "available_now": 1768,
-        "missing_now": 2984,
-        "pending": 1768,
+        "available_now": 3536,
+        "missing_now": 1216,
+        "pending": 3536,
         "tested": 0,
         "priced_method_windows": 0
       },
       "research_only": true
     },
     "status": "OBSERVED",
-    "receipt": "state/coverage_native_etf_v1/receipts/81109b86e6ef6024708084e5b2d46ac1c26175c15e2db14e7ecb2998ff14ddc6.json",
-    "observed_at": "2026-12-08T15:38:24.976927+00:00",
-    "native_available": 12,
+    "receipt": "state/coverage_native_etf_v1/receipts/f8c904a2130bfbeac4887b3624e744e29fb0bf025dcbe86b3c20563d7f01faa7.json",
+    "observed_at": "2026-12-08T20:56:55.327681+00:00",
+    "native_available": 24,
     "native_expected": 24,
     "catalogue_per_cell": 216,
     "research_only": true,
@@ -29399,11 +29433,11 @@
     "live_allowed": false,
     "method_cells": {
       "registered": 5184,
-      "available_now": 1928,
-      "missing_now": 3256,
-      "pending": 3712,
-      "tested": 0,
-      "priced_method_windows": 0
+      "available_now": 3856,
+      "missing_now": 1328,
+      "pending": 3856,
+      "tested": 1784,
+      "priced_method_windows": 1784
     }
   },
   "archive_replay": {
@@ -29605,7 +29639,711 @@
       "paper_approved": false,
       "direction_authorized": false,
       "source_sha": "a4682392f834b5e5ae4b3c7285006619a4dee947",
-      "status": "WAITING_MATCHED_INDEPENDENT_AUDIT"
+      "status": "VERIFIED_RESEARCH_ONLY",
+      "source_status": "PARTIAL",
+      "source_event_sha256": "1caf1879198cb7831dea44ae3809e13752516623333c46d61951119355f5e0c6",
+      "source_summary_sha256": "c1a81e6a1c7c9e4774b6b6f46bdce73c41e286aea29a0f3d11c26b5abac26c50",
+      "audit_sha256": "53f313d9da2e86cfc27a889693f0e477319fb8a1017d83d7827467a61e3f40bd",
+      "observed_at": "2026-12-08T08:34:45.601726+00:00",
+      "audit_checked_at": "2026-12-08T17:07:56.178905+00:00",
+      "regimes": {
+        "USD_DOMESTIC_REAL_VALUE": {
+          "available": {
+            "cpi_yoy_pct": 3.7172508442689933,
+            "usd_purchasing_power_yoy_pct": -3.5840236932720426
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_EXTERNAL_FX": {
+          "available": {
+            "fx_eur_7d_pct": -0.26620157885073326,
+            "fx_jpy_7d_pct": 0.49753003673422835,
+            "nominal_usd_7d_pct": 0.48480459011792654,
+            "real_usd_12m_pct": 1.6563215116596197,
+            "real_usd_3m_pct": 3.2419095153051414
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_FUNDING_STRESS": {
+          "available": {
+            "bgcr_policy_bp": -1.000000000000023,
+            "funding_stress_z": -0.7084062284179659,
+            "repo_policy_bp": 2.0000000000000018,
+            "sofr_volume_z": 0.9222400001532846,
+            "swap_lines_usd_m": 118.0,
+            "tgcr_policy_bp": -1.000000000000023
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_OFFICIAL_RESERVE_DEMAND": {
+          "available": {
+            "cofer_usd_share_change_pp": -0.4799999999999969,
+            "foreign_official_tic_usd": -6000000000.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_PRIVATE_GLOBAL_DEMAND": {
+          "available": {
+            "foreign_private_tic_usd": 267000000000.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": [
+            "dollarization_divergence_z"
+          ]
+        },
+        "USD_STABLECOIN_DEMAND": {
+          "available": {
+            "circle_direct_treasury_usd": 1758000000.0,
+            "circle_lookthrough_repo_usd": 36653750169.905945,
+            "circle_lookthrough_ust_usd": 27119405553.041634,
+            "issuer_direct_ust_delta_usd": 26474164606.967712,
+            "redemption_proxy_7d_pct": 0.6866589721280514,
+            "stablecoin_supply_change_7d_pct": -0.6866589721280514,
+            "tether_bill_est_usd": 122839738995.00002,
+            "tether_repo_est_usd": 16696244243.000002,
+            "token_hhi": 0.43555950280595157,
+            "usdc_depeg_bp": -1.2043200000011467,
+            "usdt_depeg_bp": -7.300000000000084
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "UST_DURATION_RISK": {
+          "available": {
+            "inflation_expectation_pct": 2.12,
+            "marketable_refi_365d_pct": 34.48232298880294,
+            "real_yield_pct": 2.9,
+            "term_curve_bp": 67.0,
+            "term_premium_pct": 0.8733
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "UST_SHORT_END_DEMAND": {
+          "available": {
+            "auction_bid_to_cover": 2.717601709860173,
+            "auction_direct_share_pct": 11.67424534772688,
+            "auction_indirect_share_pct": 64.4181474256681,
+            "bill_absorption_pct": 6.193414772316822,
+            "net_bill_stock_change_usd": 226904144800.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "US_FISCAL_SUSTAINABILITY": {
+          "available": {
+            "effective_interest_pct": 4.147154427109925,
+            "interest_receipts_pct": 25.168813845313174,
+            "nominal_gdp_yoy_pct": 6.015652157905271,
+            "primary_balance_gdp_pct": -1.8137400000000001,
+            "public_debt_gdp_pct": 97.36667,
+            "r_minus_g_pp": -1.8684977307953465
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        }
+      },
+      "missing_features": [
+        "dollarization_divergence_z"
+      ],
+      "unresolved": {
+        "acm_specific_model": null,
+        "auction_tail": null,
+        "bill_absorption_same_period": 6.193414772316822,
+        "cofer_quarterly_divergence": null,
+        "cross_currency_basis": null,
+        "issuer_actual_redemptions": null,
+        "issuer_grouped_hhi": null,
+        "msp_actual_refi_yield": null,
+        "regulatory_effective_date_verified": null,
+        "treasury_only_official_private_tic": null
+      },
+      "registered_tracks": 6336,
+      "pending_tracks": 6192,
+      "formula_checks": 3725,
+      "scenario_not_forecast": [
+        {
+          "debt_gdp_pct": {
+            "1": 101.36667,
+            "10": 137.36667,
+            "3": 109.36667,
+            "5": 117.36667
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.36667,
+            "10": 117.36667,
+            "3": 103.36667,
+            "5": 107.36667
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.36667,
+            "10": 97.36667,
+            "3": 97.36667,
+            "5": 97.36667
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.36667,
+            "10": 77.36667,
+            "3": 91.36667,
+            "5": 87.36667
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.49423403846153,
+            "10": 116.89246233916172,
+            "3": 103.62740485726273,
+            "5": 107.6031361071525
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.49423403846153,
+            "10": 98.5373933624544,
+            "3": 97.74204982767692,
+            "5": 97.98042588823508
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.49423403846153,
+            "10": 80.18232438574705,
+            "3": 91.85669479809113,
+            "5": 88.35771566931767
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 93.49423403846153,
+            "10": 61.82725540903975,
+            "3": 85.97133976850533,
+            "5": 78.73500545040028
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.69245603773585,
+            "10": 100.12346392365505,
+            "3": 98.30761059243537,
+            "5": 98.87721436487163
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.69245603773585,
+            "10": 83.1995101359836,
+            "3": 92.53117769816696,
+            "5": 89.60398476074484
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 93.69245603773585,
+            "10": 66.27555634831216,
+            "3": 86.75474480389853,
+            "5": 80.33075515661804
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 91.69245603773585,
+            "10": 49.35160256064072,
+            "3": 80.97831190963011,
+            "5": 71.05752555249126
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.27582039215686,
+            "10": 161.95433384698438,
+            "3": 115.44399013471438,
+            "5": 128.09402127038356
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.27582039215686,
+            "10": 140.0941138286512,
+            "3": 109.32557414086587,
+            "5": 117.69409937597126
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.27582039215686,
+            "10": 118.23389381031798,
+            "3": 103.20715814701734,
+            "5": 107.29417748155896
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.27582039215686,
+            "10": 96.3736737919848,
+            "3": 97.08874215316884,
+            "5": 96.89425558714667
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.36667,
+            "10": 137.36667,
+            "3": 109.36667,
+            "5": 117.36667
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.36667,
+            "10": 117.36667,
+            "3": 103.36667,
+            "5": 107.36667
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.36667,
+            "10": 97.36667,
+            "3": 97.36667,
+            "5": 97.36667
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.36667,
+            "10": 77.36667,
+            "3": 91.36667,
+            "5": 87.36667
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.52956301886792,
+            "10": 117.24859711899119,
+            "3": 103.73369113671016,
+            "5": 107.7806695741062
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.52956301886792,
+            "10": 98.86402890821806,
+            "3": 97.84618668672798,
+            "5": 98.1509750092248
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.52956301886792,
+            "10": 80.47946069744494,
+            "3": 91.95868223674577,
+            "5": 88.52128044434339
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 93.52956301886792,
+            "10": 62.09489248667178,
+            "3": 86.07117778676357,
+            "5": 78.89158587946197
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 105.18497078431373,
+            "10": 190.89333558922692,
+            "3": 121.75339597583134,
+            "5": 139.64678558097282
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.18497078431373,
+            "10": 166.96827356631923,
+            "3": 115.51502611808432,
+            "5": 128.83110663810032
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.18497078431373,
+            "10": 143.04321154341153,
+            "3": 109.27665626033729,
+            "5": 118.0154276952278
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.18497078431373,
+            "10": 119.11814952050386,
+            "3": 103.03828640259027,
+            "5": 107.19974875235529
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.23910596153846,
+            "10": 161.44253265644517,
+            "3": 115.32494402587334,
+            "5": 127.88009163042831
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.23910596153846,
+            "10": 139.61994895315394,
+            "3": 109.2088197655183,
+            "5": 117.48800840286275
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.23910596153846,
+            "10": 117.79736524986276,
+            "3": 103.09269550516328,
+            "5": 107.0959251752972
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.23910596153846,
+            "10": 95.97478154657155,
+            "3": 96.97657124480824,
+            "5": 96.70384194773162
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.36667,
+            "10": 137.36667,
+            "3": 109.36667,
+            "5": 117.36667
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.36667,
+            "10": 117.36667,
+            "3": 103.36667,
+            "5": 107.36667
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.36667,
+            "10": 97.36667,
+            "3": 97.36667,
+            "5": 97.36667
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.36667,
+            "10": 77.36667,
+            "3": 91.36667,
+            "5": 87.36667
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 107.0941211764706,
+            "10": 224.87602282896043,
+            "3": 128.29929156116427,
+            "5": 152.07256216545753
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 105.0941211764706,
+            "10": 198.6596274925565,
+            "3": 121.93942996946876,
+            "5": 140.82482806265705
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.0941211764706,
+            "10": 172.44323215615248,
+            "3": 115.57956837777327,
+            "5": 129.57709395985654
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.0941211764706,
+            "10": 146.2268368197485,
+            "3": 109.21970678607775,
+            "5": 118.32935985705602
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 105.11154192307693,
+            "10": 189.6917520371052,
+            "3": 121.50638174840694,
+            "5": 139.18661582039746
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.11154192307693,
+            "10": 165.850148727434,
+            "3": 115.27265393775605,
+            "5": 128.3872259180831
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.11154192307693,
+            "10": 142.0085454177628,
+            "3": 109.03892612710516,
+            "5": 117.58783601576874
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.11154192307693,
+            "10": 118.16694210809165,
+            "3": 102.80519831645428,
+            "5": 106.78844611345441
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.20377698113208,
+            "10": 160.9515572292324,
+            "3": 115.21047122712038,
+            "5": 127.67452264089819
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.20377698113208,
+            "10": 139.16511835299974,
+            "3": 109.09655168279856,
+            "5": 117.28997675579943
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.20377698113208,
+            "10": 117.37867947676712,
+            "3": 102.98263213847673,
+            "5": 106.90543087070066
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.20377698113208,
+            "10": 95.59224060053448,
+            "3": 96.86871259415491,
+            "5": 96.5208849856019
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        }
+      ],
+      "note": "Independent arithmetic + manifest only; no direction or trade authorization."
     }
   },
   "methods_legacy_archive": [
