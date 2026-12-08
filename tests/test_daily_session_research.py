@@ -1,7 +1,13 @@
 import unittest
 from copy import deepcopy
 from datetime import datetime,timezone
-from test_native_etf_research import Cell
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class Cell:
+    asset:str
+    horizon:str
+    evidence:dict
 from daily_session_research import inputs,LANE
 from fusion import VERSION,FAMILIES,VARIANTS
 from fusion_coverage import encoded,signals
