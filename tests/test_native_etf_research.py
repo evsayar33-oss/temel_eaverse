@@ -67,3 +67,41 @@ class NativeETF(unittest.TestCase):
         self.assertIsNone(marks["DIA/4S"])
         self.assertIsNone(marks["SGOV/4S"])
         self.assertNotEqual(RELATIVE_LANE.catalogue_sha,LANE.catalogue_sha)
+
+    def test_completed_session_is_distinct_and_weekend_is_not_24h(self):
+        from native_etf_research import session_signal, session_relative, SESSION_LANE, RELATIVE_LANE, NY
+        def session(day,base):
+            return [(int(datetime(2026,12,day,h,30,tzinfo=NY).timestamp()),base+h) for h in range(9,16)]
+        cutoff=int(datetime(2026,12,7,17,tzinfo=NY).timestamp())
+        bars=session(4,100)+session(7,110)
+        r=session_signal(bars,"1G",cutoff)
+        self.assertEqual(r["hours"],72)
+        self.assertGreater(r["return_value"],0)
+        self.assertIsNone(signal(bars,24,cutoff,cutoff))
+        self.assertIsNone(session_signal(bars[:-1],"1G",cutoff))
+        self.assertEqual(session_signal(bars,"4S",cutoff)["hours"],4)
+        self.assertIsNone(session_relative(r,dict(r,latest_ts=r["latest_ts"]+3600)))
+        self.assertNotEqual(SESSION_LANE.catalogue_sha,RELATIVE_LANE.catalogue_sha)
+        self.assertIsNone(session_signal(bars+[bars[-1]],"4S",cutoff))
+        # An unfinished Monday afternoon does not become a completed session.
+        earlier=int(datetime(2026,12,7,14,tzinfo=NY).timestamp())
+        self.assertEqual(session_signal(bars,"4S",earlier)["latest_ts"],bars[6][0])
+
+    def test_session_relative_full_matrix_preserves_factors(self):
+        from native_etf_research import session_inputs, SESSION_LANE, NY
+        from fusion_coverage import fresh_state,register
+        now=datetime(2026,12,8,8,tzinfo=NY)
+        cells=[Cell(a.symbol,h,{"fusion":{"version":VERSION,
+               "families":{k:1 for k in FAMILIES},"variants":{k:1 for k in VARIANTS},"evidence":{}}})
+               for a in ASSETS for h in HORIZONS]
+        before=deepcopy(cells)
+        rows={}
+        for sym in [a.symbol for a in ASSETS]:
+            rows[sym]=[(int(datetime(2026,12,day,h,30,tzinfo=NY).timestamp()),100+day+h*(1 if sym=="SGOV" else 2))
+                      for day in (4,7) for h in range(9,16)]
+        adjusted,marks=session_inputs(cells,rows,int(now.timestamp()))
+        self.assertEqual(before,cells)
+        self.assertEqual(sum(m is not None for m in marks.values()),22)
+        self.assertIsNone(marks["SGOV/4S"])
+        reg=register(fresh_state(SESSION_LANE),adjusted,now,"a"*40,None,"b"*40,SESSION_LANE)
+        self.assertEqual(len([r for r in reg["cells"] if r[3] is not None]),22)
