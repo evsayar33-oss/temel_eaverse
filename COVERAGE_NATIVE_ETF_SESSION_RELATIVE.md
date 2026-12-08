@@ -33,4 +33,4 @@ SGOV nakit kontrolüdür. Sonuçlar işlem onayı değildir.
 
 [Kanıt defteri](state/coverage_native_etf_session_relative_v1/report.json).
 
-Geçmiş fiyatlı yöntem hücresi (ileri kayıtlar değil): 1676
+Geçmiş fiyatlı yöntem hücresi (ileri kayıtlar değil): 3352
