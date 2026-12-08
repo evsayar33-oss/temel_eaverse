@@ -9,6 +9,7 @@ on:
       - 'engine.py'
       - 'run.py'
       - 'native_etf_research.py'
+      - 'daily_session_research.py'
       - 'usd_regime_context.py'
       - 'status_report.py'
       - 'sources.py'
@@ -88,6 +89,8 @@ jobs:
           if test -f COVERAGE_NATIVE_ETF_RELATIVE.md; then git add COVERAGE_NATIVE_ETF_RELATIVE.md; fi
           if test -d state/coverage_native_etf_session_relative_v1; then git add state/coverage_native_etf_session_relative_v1; fi
           if test -f COVERAGE_NATIVE_ETF_SESSION_RELATIVE.md; then git add COVERAGE_NATIVE_ETF_SESSION_RELATIVE.md; fi
+          if test -d state/coverage_daily_session_flow_v1; then git add state/coverage_daily_session_flow_v1; fi
+          if test -f COVERAGE_DAILY_SESSION_FLOW.md; then git add COVERAGE_DAILY_SESSION_FLOW.md; fi
           for file in state/observations.jsonl state/fusion_decisions.jsonl state/fusion_outcomes.jsonl state/fusion_locks.json state/fusion_trials.jsonl state/fusion_replay.json; do
             if test -f "$file"; then git add "$file"; fi
           done
