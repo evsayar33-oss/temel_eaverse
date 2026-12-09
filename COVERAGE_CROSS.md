@@ -4,19 +4,19 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-09T03:56:32+00:00
+Son gözlem (UTC): 2026-12-09T17:59:43+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 8,460 |
-| Şu anda veri eksik | 22,644 |
+| Şu anda hesaplanabilir | 8,296 |
+| Şu anda veri eksik | 22,808 |
 | En az bir kez hesaplanabilir | 9,880 |
-| İleri fiyat bekliyor | 8,872 |
-| Gerçek fiyatla sonuçlanmış yöntem | 1,764 |
-| Henüz fiyatlı sonucu olmayan | 29,340 |
+| İleri fiyat bekliyor | 8,696 |
+| Gerçek fiyatla sonuçlanmış yöntem | 1,780 |
+| Henüz fiyatlı sonucu olmayan | 29,324 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 3,640 |
+| Toplam fiyatlı yöntem-pencere | 4,108 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -28,13 +28,13 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | Varlık/vade | Kayıtlı | Hesaplanabilir | Eksik | Bekleyen | Fiyatlı yöntem | Hiç fiyatlanmamış |
 |---|---:|---:|---:|---:|---:|---:|
 | SPY/4S | 432 | 0 | 432 | 0 | 164 | 268 |
-| SPY/1G | 432 | 164 | 268 | 164 | 164 | 268 |
+| SPY/1G | 432 | 0 | 432 | 4 | 164 | 268 |
 | SPY/1H | 432 | 184 | 248 | 184 | 0 | 432 |
 | SPY/1A | 432 | 184 | 248 | 184 | 0 | 432 |
 | SPY/3A | 432 | 184 | 248 | 184 | 0 | 432 |
 | SPY/1Y | 432 | 172 | 260 | 172 | 0 | 432 |
 | QQQ/4S | 432 | 0 | 432 | 132 | 140 | 292 |
-| QQQ/1G | 432 | 128 | 304 | 140 | 132 | 300 |
+| QQQ/1G | 432 | 128 | 304 | 132 | 140 | 292 |
 | QQQ/1H | 432 | 124 | 308 | 156 | 0 | 432 |
 | QQQ/1A | 432 | 124 | 308 | 136 | 0 | 432 |
 | QQQ/3A | 432 | 124 | 308 | 124 | 0 | 432 |
@@ -88,7 +88,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | USO/3A | 432 | 132 | 300 | 132 | 0 | 432 |
 | USO/1Y | 432 | 120 | 312 | 120 | 0 | 432 |
 | IBIT/4S | 432 | 0 | 432 | 0 | 168 | 264 |
-| IBIT/1G | 432 | 0 | 432 | 8 | 168 | 264 |
+| IBIT/1G | 432 | 0 | 432 | 0 | 176 | 256 |
 | IBIT/1H | 432 | 196 | 236 | 196 | 0 | 432 |
 | IBIT/1A | 432 | 196 | 236 | 196 | 0 | 432 |
 | IBIT/3A | 432 | 196 | 236 | 196 | 0 | 432 |
