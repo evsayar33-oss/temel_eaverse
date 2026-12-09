@@ -2,19 +2,19 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-09T17:59:43+00:00
+Son gözlem (UTC): 2026-12-09T23:45:07+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 53,542 |
-| Şu anda veri eksik | 99,530 |
+| Şu anda hesaplanabilir | 53,798 |
+| Şu anda veri eksik | 99,274 |
 | En az bir kez hesaplanabilir | 61,462 |
-| İleri fiyat bekliyor | 56,436 |
+| İleri fiyat bekliyor | 55,852 |
 | Gerçek fiyatla sonuçlanmış yöntem | 26,620 |
 | Henüz fiyatlı sonucu olmayan | 126,452 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 61,316 |
+| Toplam fiyatlı yöntem-pencere | 65,748 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -31,7 +31,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SPY/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| QQQ/4S | 2126 | 110 | 2016 | 300 | 568 | 1558 |
+| QQQ/4S | 2126 | 110 | 2016 | 110 | 568 | 1558 |
 | QQQ/1G | 2126 | 174 | 1952 | 300 | 568 | 1558 |
 | QQQ/1H | 2126 | 174 | 1952 | 304 | 1074 | 1052 |
 | QQQ/1A | 2126 | 174 | 1952 | 304 | 0 | 2126 |
@@ -67,7 +67,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | GLD/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | GLD/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| SLV/4S | 2126 | 312 | 1814 | 568 | 568 | 1558 |
+| SLV/4S | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SLV/1G | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SLV/1H | 2126 | 1088 | 1038 | 1088 | 1088 | 1038 |
 | SLV/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
@@ -79,7 +79,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | CPER/1A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
 | CPER/3A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
 | CPER/1Y | 2126 | 168 | 1958 | 296 | 0 | 2126 |
-| USO/4S | 2126 | 174 | 1952 | 568 | 568 | 1558 |
+| USO/4S | 2126 | 174 | 1952 | 174 | 568 | 1558 |
 | USO/1G | 2126 | 174 | 1952 | 300 | 568 | 1558 |
 | USO/1H | 2126 | 1072 | 1054 | 2102 | 1072 | 1054 |
 | USO/1A | 2126 | 302 | 1824 | 302 | 0 | 2126 |
