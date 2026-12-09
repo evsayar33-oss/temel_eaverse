@@ -2,13 +2,13 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-09T01:55:26+00:00
+Son gözlem (UTC): 2026-12-09T03:56:32+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 54,118 |
-| Şu anda veri eksik | 98,954 |
+| Şu anda hesaplanabilir | 53,798 |
+| Şu anda veri eksik | 99,274 |
 | En az bir kez hesaplanabilir | 61,462 |
 | İleri fiyat bekliyor | 56,836 |
 | Gerçek fiyatla sonuçlanmış yöntem | 26,362 |
@@ -31,7 +31,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SPY/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| QQQ/4S | 2126 | 174 | 1952 | 300 | 568 | 1558 |
+| QQQ/4S | 2126 | 110 | 2016 | 300 | 568 | 1558 |
 | QQQ/1G | 2126 | 174 | 1952 | 304 | 568 | 1558 |
 | QQQ/1H | 2126 | 174 | 1952 | 304 | 1074 | 1052 |
 | QQQ/1A | 2126 | 174 | 1952 | 304 | 0 | 2126 |
@@ -67,7 +67,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | GLD/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | GLD/1Y | 2126 | 1082 | 1044 | 1082 | 0 | 2126 |
-| SLV/4S | 2126 | 568 | 1558 | 568 | 568 | 1558 |
+| SLV/4S | 2126 | 312 | 1814 | 568 | 568 | 1558 |
 | SLV/1G | 2126 | 568 | 1558 | 568 | 568 | 1558 |
 | SLV/1H | 2126 | 1088 | 1038 | 1088 | 1088 | 1038 |
 | SLV/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |

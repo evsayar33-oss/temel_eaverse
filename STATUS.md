@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-09T01:55:26.614829+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-09T03:56:32.189599+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -13,8 +13,8 @@
 |---|---:|
 | Varlık × vade hücresi | 72 |
 | Kayıtlı sonlu araştırma yöntemi | 2.126 |
-| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 54.118 / 153.072 (%35,4) |
-| Bu gözlemde hesaplanamayan eşleşme | 98.954 |
+| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 53.798 / 153.072 (%35,1) |
+| Bu gözlemde hesaplanamayan eşleşme | 99.274 |
 | Geçmiş arşiv kararları | 561 |
 | Fiyatla eşleşen geçmiş pencere (örtüşme dahil) | 528 |
 | Örtüşmeyen fiyatlı geçmiş pencere | 187 |
@@ -30,7 +30,7 @@
 
 | Vade | Hesaplanabilir / kayıtlı eşleşme | Geçmiş fiyatlı pencere (örtüşmeyen) | Geçmiş yöntem sonucu | İleri çalışma | İleri fiyatlı pencere |
 |---|---:|---:|---:|---:|---:|
-| 4 saat | 3.912 / 25.512 | 110 | 5.984 | 11 | 66 |
+| 4 saat | 3.592 / 25.512 | 110 | 5.984 | 11 | 66 |
 | 1 gün | 4.168 / 25.512 | 66 | 4.798 | 11 | 33 |
 | 1 hafta | 12.752 / 25.512 | 11 | 1.210 | 11 | 11 |
 | 1 ay | 11.982 / 25.512 | 0 | 0 | 11 | 0 |
@@ -48,7 +48,7 @@
 **Açık veri/teyit uyarıları:**
 - radar: birincil akış doğrulanamadı: SPY, QQQ, DIA, IWM, SGOV, SHY, GLD, SLV, CPER, USO, IBIT, ETHA
 - radar: vade bazlı güncel veri eksik: QQQ/1G, QQQ/1H, QQQ/1A, QQQ/3A, QQQ/1Y, CPER/1G, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1G, USO/1H, USO/1A, USO/3A, USO/1Y
-- tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, GLD/4S, GLD/1G, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G
+- tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, QQQ/4S, GLD/4S, GLD/1G, SLV/4S, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G
 - aynı tarihli bağımsız akış karşılaştırması yok
 
 | Analiz ailesi | Faktör bulunan hücre | Faktör bulunmayan hücre |
@@ -59,7 +59,7 @@
 | Makro | 72 | 0 |
 | Pozisyon | 52 | 20 |
 | Rotasyon | 48 | 24 |
-| Teknik | 53 | 19 |
+| Teknik | 51 | 21 |
 | Yerel piyasa | 18 | 54 |
 | Rejim | 72 | 0 |
 
