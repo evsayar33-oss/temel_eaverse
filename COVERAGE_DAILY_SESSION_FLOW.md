@@ -20,10 +20,10 @@ Tam gözlenen seans ETF–SGOV momentumu × GCR ETFIQ gerçek günlük akış d�
 | SLV/1G | 28 | 28 | 0 | 28 | 28 |
 | CPER/4S | 28 | 0 | 28 | 0 | 0 |
 | CPER/1G | 28 | 0 | 28 | 0 | 0 |
-| USO/4S | 28 | 20 | 8 | 20 | 8 |
+| USO/4S | 28 | 20 | 8 | 20 | 20 |
 | USO/1G | 28 | 20 | 8 | 20 | 8 |
 | IBIT/4S | 28 | 28 | 0 | 28 | 28 |
 | IBIT/1G | 28 | 28 | 0 | 28 | 28 |
 | ETHA/4S | 28 | 28 | 0 | 28 | 28 |
 | ETHA/1G | 28 | 28 | 0 | 28 | 28 |
-| Toplam | 616 | 488 | 128 | 488 | 464 |
+| Toplam | 616 | 488 | 128 | 488 | 476 |
