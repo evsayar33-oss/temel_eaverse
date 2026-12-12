@@ -7,7 +7,7 @@
     "observable_cells": 72,
     "proven_cells": 0,
     "source_as_of": "2026-12-12T16:45:49.797215+00:00",
-    "observed_at": "2026-12-12T17:26:13.229264+00:00",
+    "observed_at": "2026-12-12T19:46:00.550720+00:00",
     "market_regime": {
       "regime": "DOWN",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
@@ -16,7 +16,7 @@
       "return_pct": -7.175480673646395
     },
     "fusion_version": "CAPITAL_FUSION_V1",
-    "fusion_registered": 11,
+    "fusion_registered": 0,
     "fusion_settled": 0,
     "source_sha": "14944ccde425784ac8c5537f397fc34193952677",
     "tier_sha": "908c11b1134ae306e62f0f53d706819203d039a1",
@@ -26278,7 +26278,7 @@
         "radar: vade bazlı güncel veri eksik: QQQ/3A, QQQ/1Y, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1A, USO/3A, USO/1Y",
         "tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, SPY/1G, QQQ/4S, QQQ/1G, GLD/4S, GLD/1G, SLV/4S, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G"
       ],
-      "checked_at": "2026-12-12T17:26:13.229264+00:00",
+      "checked_at": "2026-12-12T19:46:00.550720+00:00",
       "primary_current": 0,
       "primary_expected": 12,
       "flow_horizons_available": 51,
@@ -26315,7 +26315,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-12-12T17:26:14.923948+00:00",
+      "checked_at": "2026-12-12T19:46:02.632874+00:00",
       "sources": {
         "radar_primary": {
           "role": "flow_and_macro",
@@ -27238,7 +27238,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3418,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27273,7 +27273,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2250,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27308,7 +27308,7 @@
         "never_tested": 1042,
         "only_unpriceable": 0,
         "priced_method_windows": 1084,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27335,7 +27335,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27362,7 +27362,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27389,7 +27389,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27417,7 +27417,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2602,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -27455,7 +27455,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1646,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -27493,7 +27493,7 @@
         "never_tested": 1052,
         "only_unpriceable": 0,
         "priced_method_windows": 1074,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "statistics",
           "position",
@@ -27530,7 +27530,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "statistics",
           "position",
@@ -27569,7 +27569,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -27611,7 +27611,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -27654,7 +27654,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2458,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27689,7 +27689,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1354,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27724,7 +27724,7 @@
         "never_tested": 1042,
         "only_unpriceable": 0,
         "priced_method_windows": 1084,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27751,7 +27751,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27778,7 +27778,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27805,7 +27805,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27833,7 +27833,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2800,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27868,7 +27868,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1556,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27903,7 +27903,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27930,7 +27930,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27957,7 +27957,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27984,7 +27984,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "native",
@@ -28014,7 +28014,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 1666,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "rotation",
@@ -28050,7 +28050,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 926,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "rotation",
@@ -28086,7 +28086,7 @@
         "never_tested": 1550,
         "only_unpriceable": 0,
         "priced_method_windows": 576,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "native",
@@ -28115,7 +28115,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "native",
@@ -28144,7 +28144,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "native",
@@ -28173,7 +28173,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "native",
@@ -28205,7 +28205,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2800,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28240,7 +28240,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1556,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28275,7 +28275,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28302,7 +28302,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28329,7 +28329,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28356,7 +28356,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28384,7 +28384,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3568,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28419,7 +28419,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2068,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28454,7 +28454,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28481,7 +28481,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28508,7 +28508,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28535,7 +28535,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28563,7 +28563,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 4848,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28598,7 +28598,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2836,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "native",
@@ -28631,7 +28631,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28658,7 +28658,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28685,7 +28685,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28712,7 +28712,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28740,7 +28740,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 1682,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -28781,7 +28781,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 864,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -28822,7 +28822,7 @@
         "never_tested": 1824,
         "only_unpriceable": 0,
         "priced_method_windows": 302,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28862,7 +28862,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28902,7 +28902,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28942,7 +28942,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28983,7 +28983,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3658,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -29024,7 +29024,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1916,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -29065,7 +29065,7 @@
         "never_tested": 28,
         "only_unpriceable": 0,
         "priced_method_windows": 2098,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow_percentile",
           "robust_z",
@@ -29095,7 +29095,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29135,7 +29135,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29175,7 +29175,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29216,7 +29216,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5890,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -29248,7 +29248,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 3614,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -29280,7 +29280,7 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29304,7 +29304,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29328,7 +29328,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29352,7 +29352,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29384,7 +29384,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5890,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -29416,7 +29416,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 3614,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "rotation",
           "technical",
@@ -29448,7 +29448,7 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29472,7 +29472,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29496,7 +29496,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "robust_z",
           "signed_z",
@@ -29522,7 +29522,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 41,
+        "observations": 42,
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29568,7 +29568,7 @@
     "schema": "CAPITAL_NATIVE_ETF_OPEN_MOMENTUM_V1",
     "session_relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_COMPLETED_SESSION_SGOV_V1",
-      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/bf3511fcd843d3119782ad4a84f2072c3cd70d0a31f430f1b5931d9fb654238c.json",
+      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/840a4cf4e4e8447572566951edc4fd772266443391dd210664b1de90e0e0d132.json",
       "daily_flow_v1": {
         "schema": "CAPITAL_COMPLETED_SESSION_ETFIQ_DAILY_V1",
         "available_inputs": 20,
@@ -29580,7 +29580,7 @@
           "tested": 476,
           "priced_method_windows": 1404
         },
-        "receipt": "state/coverage_daily_session_flow_v1/receipts/7de3e2ba81729ad32f3061f3ebc336c5f57759c96a0c8974021deb74cf04876b.json",
+        "receipt": "state/coverage_daily_session_flow_v1/receipts/f71801fefbfc8a611b1f6d541d0620f36cc2130d3560128e7b85191a574935b4.json",
         "research_only": true,
         "paper_approved": false,
         "live_allowed": false
@@ -29601,7 +29601,7 @@
     },
     "relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_SGOV_EXCESS_V1",
-      "receipt": "state/coverage_native_etf_relative_v1/receipts/ec71ea3820c36b5f170cda10e03e9ff72f52d9bef9e1bf05658d851e62c39f5d.json",
+      "receipt": "state/coverage_native_etf_relative_v1/receipts/11e2e55aee0079cf0efb8ca0900e73ce836d0b00ed3216760a35a15c5b3ebe4c.json",
       "available": 0,
       "method_cells": {
         "registered": 4752,
@@ -29614,8 +29614,8 @@
       "research_only": true
     },
     "status": "NO_FRESH_NATIVE_REFERENCE",
-    "receipt": "state/coverage_native_etf_v1/receipts/7ee8221dd2eac97be263a26db1467ce530871468587fb7403da05559e41708e3.json",
-    "observed_at": "2026-12-12T17:26:15.245917+00:00",
+    "receipt": "state/coverage_native_etf_v1/receipts/cafd3e563f6b3aa4c984130768f28ae2133a5e85b982330ec42f2272a6caa8e3.json",
+    "observed_at": "2026-12-12T19:46:03.284574+00:00",
     "native_available": 0,
     "native_expected": 24,
     "catalogue_per_cell": 216,
