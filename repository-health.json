@@ -1,11 +1,11 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-11T23:56:39.722821+00:00",
+  "observed_at": "2026-12-12T22:45:46.440267+00:00",
   "metrics": {
-    "repository_bytes": 5636096,
+    "repository_bytes": 3778560,
     "cache_bytes": 2889922566,
-    "artifact_bytes": 108376,
-    "artifact_count": 15,
+    "artifact_bytes": 125749,
+    "artifact_count": 17,
     "release_count": 0,
     "release_asset_bytes": 0
   },
@@ -76,34 +76,43 @@
           "artifact_bytes": 108376,
           "release_asset_bytes": 0
         }
+      },
+      {
+        "observed_at": "2026-12-12T22:45:46.440267+00:00",
+        "metrics": {
+          "repository_bytes": 3778560,
+          "cache_bytes": 2889922566,
+          "artifact_bytes": 125749,
+          "release_asset_bytes": 0
+        }
       }
     ],
     "forecasts": {
       "artifact_bytes": {
-        "samples": 1,
-        "intervals": 0,
-        "current_bytes": 108376,
+        "samples": 2,
+        "intervals": 1,
+        "current_bytes": 125749,
         "warning_budget_bytes": 419430400,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "cache_bytes": {
-        "samples": 1,
-        "intervals": 0,
+        "samples": 2,
+        "intervals": 1,
         "current_bytes": 2889922566,
         "warning_budget_bytes": 8589934592,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "release_asset_bytes": {
-        "samples": 1,
-        "intervals": 0,
+        "samples": 2,
+        "intervals": 1,
         "current_bytes": 0,
         "warning_budget_bytes": null,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "repository_bytes": {
-        "samples": 1,
-        "intervals": 0,
-        "current_bytes": 5636096,
+        "samples": 2,
+        "intervals": 1,
+        "current_bytes": 3778560,
         "warning_budget_bytes": 734003200,
         "basis": "INSUFFICIENT_HISTORY"
       }
@@ -181,6 +190,10 @@
         "rows": [],
         "sha256": "b610ad455a0e778f61f7f89d148531e426fe29eab94339ec01c4d891c50767b3"
       },
+      "15d51c7aaac514abb5223326a7ea486b132dc2ab": {
+        "rows": [],
+        "sha256": "1903d5bc5bd2b8df47aa5451e6e4f9fde81e9936d509ebbea00b95eb417362ee"
+      },
       "04195e63864a5f862734a82d330768b930cf25ad": {
         "rows": [],
         "sha256": "e2dceb4a5255b84153a2cce3d973f7462628081a2a92110c7df849f80d581a1e"
@@ -209,6 +222,10 @@
         "rows": [],
         "sha256": "867234afceda131d9e0962cc48e5d25ef1a5520611ede0eef73114bb552e26b8"
       },
+      "d24ded40fca9862b2d375b5ba1807555c3dc46e5": {
+        "rows": [],
+        "sha256": "984f5c07ac0e41b65d0c5a7efaf562b92681dd9f56ab7665f74e4bd2ca07d84d"
+      },
       "425f96bd6df2b758bff4ecdce2cc85909602526d": {
         "rows": [],
         "sha256": "84d43067d71e140dcec242badbdaa242febf6465358436cbbe27e870ed41e3cf"
@@ -221,9 +238,9 @@
         "rows": [],
         "sha256": "377b88673926c0cb8fb3babf5affd98bb4cc50b281c92100f1cebdf6761f3b4c"
       },
-      "dbf157146c1cf0f7b4bacc7eb05b2b3d9ca42423": {
+      "859f658b50043786a56cc95fb5600967098cc1f3": {
         "rows": [],
-        "sha256": "ec0622b7325c5a948804109b8db8efba6f9fdc4f24cec908d97ea8b9dffa3ff1"
+        "sha256": "03aa61317017a57e056c262de325edb1b5f99836e65d779c178700cac6bde80e"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -237,9 +254,9 @@
         "rows": [],
         "sha256": "1ffd9b52841fd74222041a09f816df67cdd4289523a5ad3cf40439244e42e475"
       },
-      "5b186ec7853419bfc769300c1c9dd75985500550": {
+      "bf2de3342fd8c76eaa0b4329a9af6cf91d202ec9": {
         "rows": [],
-        "sha256": "14fed9df27e2f7923d85b6f111d9e0024bd3f48e147021164cd2d1b502096663"
+        "sha256": "60e0ec052cc62a61b2aa694a7db3ce9f308fb74d42170516c3cc84ed22e91741"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -249,17 +266,17 @@
         "rows": [],
         "sha256": "207b0be86f41089fd93bd4795c56a32bfcc99d131b1b7d638e60b7b125014bdb"
       },
-      "d24a3f8b4dec0e610b1a679636af8a35cae1b7d1": {
+      "42fa546492f17e24e61f08e5ea75c653a63cf37d": {
         "rows": [],
-        "sha256": "ad59c68901f408c7b40a844d50a7e079978f52c0cf61bf664485236434c1f263"
+        "sha256": "d2686dd80f5dd756226ab6f8b7bbcc7d4c92ae66e1411164370381b611a40932"
       }
     }
   },
   "branch_tree_scan": {
-    "fetched": 2,
-    "reused": 33,
+    "fetched": 5,
+    "reused": 32,
     "incomplete": 0,
-    "cached_heads": 35
+    "cached_heads": 37
   },
   "large_files": [],
   "default_branch_commit_age_days": 0,
