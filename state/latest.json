@@ -7,7 +7,7 @@
     "observable_cells": 72,
     "proven_cells": 0,
     "source_as_of": "2026-12-11T15:14:00.511557+00:00",
-    "observed_at": "2026-12-11T21:11:49.592734+00:00",
+    "observed_at": "2026-12-12T01:36:52.188430+00:00",
     "market_regime": {
       "regime": "DOWN",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
@@ -16,8 +16,8 @@
       "return_pct": -6.189991461491373
     },
     "fusion_version": "CAPITAL_FUSION_V1",
-    "fusion_registered": 11,
-    "fusion_settled": 44,
+    "fusion_registered": 22,
+    "fusion_settled": 0,
     "source_sha": "e562086a6491d416b9304dd5b5249d8fa5b9efa7",
     "tier_sha": "e86456fc59dbbba8e71ac7d0d93e298a5ce51401",
     "source_manifest": {
@@ -21717,7 +21717,7 @@
             "position": 1,
             "rotation": null,
             "technical": null,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -21766,7 +21766,7 @@
             "cross_rank": null,
             "tier_direction": null,
             "price_momentum": null,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -21941,9 +21941,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 564,
-          "missing": 1562,
-          "available_families": 7
+          "evaluated": 308,
+          "missing": 1818,
+          "available_families": 6
         },
         "methods": [
           {
@@ -22062,7 +22062,7 @@
             "position": 1,
             "rotation": null,
             "technical": null,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -22111,7 +22111,7 @@
             "cross_rank": null,
             "tier_direction": null,
             "price_momentum": null,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -22286,9 +22286,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 564,
-          "missing": 1562,
-          "available_families": 7
+          "evaluated": 308,
+          "missing": 1818,
+          "available_families": 6
         },
         "methods": [
           {
@@ -22447,7 +22447,7 @@
             "position": null,
             "rotation": -1,
             "technical": -1,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -22496,7 +22496,7 @@
             "cross_rank": 0,
             "tier_direction": null,
             "price_momentum": -1,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -22687,9 +22687,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 1084,
-          "missing": 1042,
-          "available_families": 8
+          "evaluated": 572,
+          "missing": 1554,
+          "available_families": 7
         },
         "methods": [
           {
@@ -22848,7 +22848,7 @@
             "position": null,
             "rotation": -1,
             "technical": -1,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -22897,7 +22897,7 @@
             "cross_rank": -1,
             "tier_direction": null,
             "price_momentum": -1,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -23088,9 +23088,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 1084,
-          "missing": 1042,
-          "available_families": 8
+          "evaluated": 572,
+          "missing": 1554,
+          "available_families": 7
         },
         "methods": [
           {
@@ -23249,7 +23249,7 @@
             "position": null,
             "rotation": -1,
             "technical": -1,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -23298,7 +23298,7 @@
             "cross_rank": -1,
             "tier_direction": null,
             "price_momentum": -1,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -23489,9 +23489,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 1084,
-          "missing": 1042,
-          "available_families": 8
+          "evaluated": 572,
+          "missing": 1554,
+          "available_families": 7
         },
         "methods": [
           {
@@ -23650,7 +23650,7 @@
             "position": null,
             "rotation": -1,
             "technical": -1,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -23699,7 +23699,7 @@
             "cross_rank": 0,
             "tier_direction": null,
             "price_momentum": -1,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -23890,9 +23890,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 1072,
-          "missing": 1054,
-          "available_families": 8
+          "evaluated": 560,
+          "missing": 1566,
+          "available_families": 7
         },
         "methods": [
           {
@@ -24011,7 +24011,7 @@
             "position": 1,
             "rotation": null,
             "technical": null,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -24060,7 +24060,7 @@
             "cross_rank": null,
             "tier_direction": null,
             "price_momentum": null,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -24235,9 +24235,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 564,
-          "missing": 1562,
-          "available_families": 7
+          "evaluated": 308,
+          "missing": 1818,
+          "available_families": 6
         },
         "methods": [
           {
@@ -24356,7 +24356,7 @@
             "position": 1,
             "rotation": null,
             "technical": null,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -24405,7 +24405,7 @@
             "cross_rank": null,
             "tier_direction": null,
             "price_momentum": null,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -24580,9 +24580,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 564,
-          "missing": 1562,
-          "available_families": 7
+          "evaluated": 308,
+          "missing": 1818,
+          "available_families": 6
         },
         "methods": [
           {
@@ -24741,7 +24741,7 @@
             "position": 1,
             "rotation": -1,
             "technical": -1,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -24790,7 +24790,7 @@
             "cross_rank": -1,
             "tier_direction": null,
             "price_momentum": -1,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -24981,9 +24981,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 2106,
-          "missing": 20,
-          "available_families": 9
+          "evaluated": 1082,
+          "missing": 1044,
+          "available_families": 8
         },
         "methods": [
           {
@@ -25142,7 +25142,7 @@
             "position": null,
             "rotation": -1,
             "technical": -1,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -25191,7 +25191,7 @@
             "cross_rank": -1,
             "tier_direction": null,
             "price_momentum": -1,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -25382,9 +25382,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 1084,
-          "missing": 1042,
-          "available_families": 8
+          "evaluated": 572,
+          "missing": 1554,
+          "available_families": 7
         },
         "methods": [
           {
@@ -25543,7 +25543,7 @@
             "position": null,
             "rotation": -1,
             "technical": -1,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -25592,7 +25592,7 @@
             "cross_rank": -1,
             "tier_direction": null,
             "price_momentum": -1,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -25783,9 +25783,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 1080,
-          "missing": 1046,
-          "available_families": 8
+          "evaluated": 568,
+          "missing": 1558,
+          "available_families": 7
         },
         "methods": [
           {
@@ -25944,7 +25944,7 @@
             "position": null,
             "rotation": -1,
             "technical": -1,
-            "native": -1,
+            "native": null,
             "regime": -1
           },
           "variants": {
@@ -25993,7 +25993,7 @@
             "cross_rank": -1,
             "tier_direction": null,
             "price_momentum": -1,
-            "funding_contrarian": -1,
+            "funding_contrarian": null,
             "native_basis": -1,
             "native_inventory": null,
             "native_curve": null
@@ -26184,9 +26184,9 @@
         },
         "fusion_coverage": {
           "registered": 2126,
-          "evaluated": 1072,
-          "missing": 1054,
-          "available_families": 8
+          "evaluated": 560,
+          "missing": 1566,
+          "available_families": 7
         },
         "methods": [
           {
@@ -26273,7 +26273,7 @@
         "radar: vade bazlı güncel veri eksik: QQQ/3A, QQQ/1Y, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1A, USO/3A, USO/1Y",
         "tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, SPY/1G, QQQ/4S, QQQ/1G, GLD/4S, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G"
       ],
-      "checked_at": "2026-12-11T21:11:49.592734+00:00",
+      "checked_at": "2026-12-12T01:36:52.188430+00:00",
       "primary_current": 0,
       "primary_expected": 12,
       "flow_horizons_available": 51,
@@ -26308,7 +26308,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-12-11T21:11:50.875736+00:00",
+      "checked_at": "2026-12-12T01:36:58.525351+00:00",
       "sources": {
         "radar_primary": {
           "role": "flow_and_macro",
@@ -26369,7 +26369,7 @@
       },
       {
         "track": "CPER/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26421,7 +26421,7 @@
       },
       {
         "track": "CPER/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26447,7 +26447,7 @@
       },
       {
         "track": "DIA/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26499,7 +26499,7 @@
       },
       {
         "track": "DIA/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26525,7 +26525,7 @@
       },
       {
         "track": "ETHA/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26577,7 +26577,7 @@
       },
       {
         "track": "ETHA/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26603,7 +26603,7 @@
       },
       {
         "track": "GLD/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26655,7 +26655,7 @@
       },
       {
         "track": "GLD/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26681,7 +26681,7 @@
       },
       {
         "track": "IBIT/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26733,7 +26733,7 @@
       },
       {
         "track": "IBIT/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26759,7 +26759,7 @@
       },
       {
         "track": "IWM/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26811,7 +26811,7 @@
       },
       {
         "track": "IWM/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26837,7 +26837,7 @@
       },
       {
         "track": "QQQ/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26889,7 +26889,7 @@
       },
       {
         "track": "QQQ/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26915,7 +26915,7 @@
       },
       {
         "track": "SHY/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -26967,7 +26967,7 @@
       },
       {
         "track": "SHY/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26993,7 +26993,7 @@
       },
       {
         "track": "SLV/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -27045,7 +27045,7 @@
       },
       {
         "track": "SLV/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -27071,7 +27071,7 @@
       },
       {
         "track": "SPY/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -27123,7 +27123,7 @@
       },
       {
         "track": "SPY/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -27149,7 +27149,7 @@
       },
       {
         "track": "USO/1G",
-        "scheduled": 11,
+        "scheduled": 12,
         "overlapping_windows_excluded": 6,
         "settled_nonoverlap": 4,
         "priced": 4,
@@ -27201,7 +27201,7 @@
       },
       {
         "track": "USO/4S",
-        "scheduled": 32,
+        "scheduled": 33,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -27213,7 +27213,7 @@
         "completed_trials": 0
       }
     ],
-    "decision_count": 528,
+    "decision_count": 550,
     "outcome_count": 462,
     "paper_approved": false,
     "live_allowed": false
@@ -27231,7 +27231,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3418,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27266,7 +27266,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2250,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27301,7 +27301,7 @@
         "never_tested": 1042,
         "only_unpriceable": 0,
         "priced_method_windows": 1084,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27329,7 +27329,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -27358,7 +27358,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -27387,7 +27387,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -27417,7 +27417,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2602,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -27458,7 +27458,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1646,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -27499,7 +27499,7 @@
         "never_tested": 1052,
         "only_unpriceable": 0,
         "priced_method_windows": 1074,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "statistics",
           "position",
@@ -27536,7 +27536,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "statistics",
           "position",
@@ -27575,7 +27575,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -27617,7 +27617,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -27660,7 +27660,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2458,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27695,7 +27695,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1354,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27730,7 +27730,7 @@
         "never_tested": 1042,
         "only_unpriceable": 0,
         "priced_method_windows": 1084,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27758,7 +27758,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -27787,7 +27787,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -27816,7 +27816,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -27846,7 +27846,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2800,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27881,7 +27881,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1556,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -27916,7 +27916,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "native",
           "signed_z",
@@ -27944,7 +27944,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -27973,7 +27973,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28002,7 +28002,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28032,7 +28032,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 1666,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "rotation",
@@ -28068,7 +28068,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 926,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "rotation",
@@ -28104,7 +28104,7 @@
         "never_tested": 1550,
         "only_unpriceable": 0,
         "priced_method_windows": 576,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28133,7 +28133,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28162,7 +28162,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28191,7 +28191,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28223,7 +28223,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2800,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28258,7 +28258,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1556,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28293,7 +28293,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28321,7 +28321,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28350,7 +28350,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28379,7 +28379,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28409,7 +28409,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3568,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
@@ -28444,7 +28444,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2068,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "native",
@@ -28477,7 +28477,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "native",
           "signed_z",
@@ -28505,7 +28505,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28534,7 +28534,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28563,7 +28563,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28593,7 +28593,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 4848,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "native",
@@ -28626,7 +28626,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2836,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "native",
@@ -28659,7 +28659,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28688,7 +28688,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28717,7 +28717,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28746,7 +28746,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "native",
@@ -28776,7 +28776,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 1682,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -28817,7 +28817,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 864,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -28858,7 +28858,7 @@
         "never_tested": 1824,
         "only_unpriceable": 0,
         "priced_method_windows": 302,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28898,7 +28898,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28938,7 +28938,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -28978,7 +28978,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29019,7 +29019,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3658,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -29060,7 +29060,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1916,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "statistics",
           "rotation",
@@ -29101,7 +29101,7 @@
         "never_tested": 28,
         "only_unpriceable": 0,
         "priced_method_windows": 2098,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29133,7 +29133,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29173,7 +29173,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29213,7 +29213,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "flow",
           "statistics",
@@ -29246,18 +29246,19 @@
       {
         "track": "IBIT/4S",
         "registered": 2126,
-        "available_now": 564,
-        "missing_now": 1562,
+        "available_now": 308,
+        "missing_now": 1818,
         "ever_available": 1082,
         "pending": 564,
         "tested": 1082,
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5890,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
+          "native",
           "directional_pressure",
           "signed_z",
           "ewma_z",
@@ -29265,6 +29266,7 @@
           "persistence",
           "cot_anomaly",
           "cross_rank",
+          "funding_contrarian",
           "price_momentum",
           "tier_direction",
           "macro_FORTREASNET69995",
@@ -29278,18 +29280,19 @@
       {
         "track": "IBIT/1G",
         "registered": 2126,
-        "available_now": 564,
-        "missing_now": 1562,
+        "available_now": 308,
+        "missing_now": 1818,
         "ever_available": 1082,
         "pending": 570,
         "tested": 1082,
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 3614,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
+          "native",
           "directional_pressure",
           "signed_z",
           "ewma_z",
@@ -29297,6 +29300,7 @@
           "persistence",
           "cot_anomaly",
           "cross_rank",
+          "funding_contrarian",
           "price_momentum",
           "tier_direction",
           "macro_FORTREASNET69995",
@@ -29310,21 +29314,23 @@
       {
         "track": "IBIT/1H",
         "registered": 2126,
-        "available_now": 1084,
-        "missing_now": 1042,
+        "available_now": 572,
+        "missing_now": 1554,
         "ever_available": 2114,
         "pending": 2114,
         "tested": 2114,
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
+          "native",
           "signed_z",
           "ewma_z",
           "acceleration",
           "cot_anomaly",
+          "funding_contrarian",
           "tier_direction",
           "macro_FORTREASNET69995",
           "macro_FORLTEQTYNET69995",
@@ -29336,21 +29342,23 @@
       {
         "track": "IBIT/1A",
         "registered": 2126,
-        "available_now": 1084,
-        "missing_now": 1042,
+        "available_now": 572,
+        "missing_now": 1554,
         "ever_available": 2114,
         "pending": 2114,
         "tested": 0,
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
+          "native",
           "signed_z",
           "ewma_z",
           "acceleration",
           "cot_anomaly",
+          "funding_contrarian",
           "tier_direction",
           "macro_FORTREASNET69995",
           "macro_FORLTEQTYNET69995",
@@ -29362,21 +29370,23 @@
       {
         "track": "IBIT/3A",
         "registered": 2126,
-        "available_now": 1084,
-        "missing_now": 1042,
+        "available_now": 572,
+        "missing_now": 1554,
         "ever_available": 2114,
         "pending": 2114,
         "tested": 0,
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
+          "native",
           "signed_z",
           "ewma_z",
           "acceleration",
           "cot_anomaly",
+          "funding_contrarian",
           "tier_direction",
           "macro_FORTREASNET69995",
           "macro_FORLTEQTYNET69995",
@@ -29388,23 +29398,25 @@
       {
         "track": "IBIT/1Y",
         "registered": 2126,
-        "available_now": 1072,
-        "missing_now": 1054,
+        "available_now": 560,
+        "missing_now": 1566,
         "ever_available": 1078,
         "pending": 1078,
         "tested": 0,
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
+          "native",
           "flow_percentile",
           "robust_z",
           "signed_z",
           "ewma_z",
           "acceleration",
           "cot_anomaly",
+          "funding_contrarian",
           "tier_direction",
           "macro_FORTREASNET69995",
           "macro_FORLTEQTYNET69995",
@@ -29420,18 +29432,19 @@
       {
         "track": "ETHA/4S",
         "registered": 2126,
-        "available_now": 564,
-        "missing_now": 1562,
+        "available_now": 308,
+        "missing_now": 1818,
         "ever_available": 1082,
         "pending": 564,
         "tested": 1082,
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5890,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
+          "native",
           "directional_pressure",
           "signed_z",
           "ewma_z",
@@ -29439,6 +29452,7 @@
           "persistence",
           "cot_anomaly",
           "cross_rank",
+          "funding_contrarian",
           "price_momentum",
           "tier_direction",
           "macro_FORTREASNET69995",
@@ -29452,18 +29466,19 @@
       {
         "track": "ETHA/1G",
         "registered": 2126,
-        "available_now": 564,
-        "missing_now": 1562,
+        "available_now": 308,
+        "missing_now": 1818,
         "ever_available": 1082,
         "pending": 570,
         "tested": 1082,
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 3614,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "rotation",
           "technical",
+          "native",
           "directional_pressure",
           "signed_z",
           "ewma_z",
@@ -29471,6 +29486,7 @@
           "persistence",
           "cot_anomaly",
           "cross_rank",
+          "funding_contrarian",
           "price_momentum",
           "tier_direction",
           "macro_FORTREASNET69995",
@@ -29484,20 +29500,22 @@
       {
         "track": "ETHA/1H",
         "registered": 2126,
-        "available_now": 2106,
-        "missing_now": 20,
+        "available_now": 1082,
+        "missing_now": 1044,
         "ever_available": 2114,
         "pending": 2114,
         "tested": 2114,
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
+          "native",
           "signed_z",
           "ewma_z",
           "acceleration",
           "cot_anomaly",
+          "funding_contrarian",
           "tier_direction",
           "macro_FORTREASNET69995",
           "macro_FORLTEQTYNET69995",
@@ -29509,21 +29527,23 @@
       {
         "track": "ETHA/1A",
         "registered": 2126,
-        "available_now": 1084,
-        "missing_now": 1042,
+        "available_now": 572,
+        "missing_now": 1554,
         "ever_available": 2114,
         "pending": 2114,
         "tested": 0,
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
+          "native",
           "signed_z",
           "ewma_z",
           "acceleration",
           "cot_anomaly",
+          "funding_contrarian",
           "tier_direction",
           "macro_FORTREASNET69995",
           "macro_FORLTEQTYNET69995",
@@ -29535,22 +29555,24 @@
       {
         "track": "ETHA/3A",
         "registered": 2126,
-        "available_now": 1080,
-        "missing_now": 1046,
+        "available_now": 568,
+        "missing_now": 1558,
         "ever_available": 2110,
         "pending": 2110,
         "tested": 0,
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
+          "native",
           "robust_z",
           "signed_z",
           "ewma_z",
           "acceleration",
           "cot_anomaly",
+          "funding_contrarian",
           "tier_direction",
           "macro_FORTREASNET69995",
           "macro_FORLTEQTYNET69995",
@@ -29563,23 +29585,25 @@
       {
         "track": "ETHA/1Y",
         "registered": 2126,
-        "available_now": 1072,
-        "missing_now": 1054,
+        "available_now": 560,
+        "missing_now": 1566,
         "ever_available": 1078,
         "pending": 1078,
         "tested": 0,
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 38,
+        "observations": 39,
         "missing_factors": [
           "position",
+          "native",
           "flow_percentile",
           "robust_z",
           "signed_z",
           "ewma_z",
           "acceleration",
           "cot_anomaly",
+          "funding_contrarian",
           "tier_direction",
           "macro_FORTREASNET69995",
           "macro_FORLTEQTYNET69995",
@@ -29606,8 +29630,8 @@
     "status": "CROSS_OBSERVED",
     "totals": {
       "registered": 31104,
-      "available_now": 7848,
-      "missing_now": 23256,
+      "available_now": 7784,
+      "missing_now": 23320,
       "pending": 8652,
       "tested": 4000,
       "priced_method_windows": 7240
@@ -29617,7 +29641,7 @@
     "schema": "CAPITAL_NATIVE_ETF_OPEN_MOMENTUM_V1",
     "session_relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_COMPLETED_SESSION_SGOV_V1",
-      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/7d286e257634cee7715dd747354091a6feb1e4b250d1c87d51b6a0b194484809.json",
+      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/dcfd1d22f1b7438c4d8480c605f79252fc2246ce6bfa4cf1295bc2666a84e002.json",
       "daily_flow_v1": {
         "schema": "CAPITAL_COMPLETED_SESSION_ETFIQ_DAILY_V1",
         "available_inputs": 18,
@@ -29629,7 +29653,7 @@
           "tested": 476,
           "priced_method_windows": 1404
         },
-        "receipt": "state/coverage_daily_session_flow_v1/receipts/06d5f32e6fd13cf4e7af71af6e82fec020ca992f97586093f051c89c39416b62.json",
+        "receipt": "state/coverage_daily_session_flow_v1/receipts/e2a4728cc965315c283ba948161036d5fec00fdabd84c65102834f967a187a8f.json",
         "research_only": true,
         "paper_approved": false,
         "live_allowed": false
@@ -29637,8 +29661,8 @@
       "available": 22,
       "method_cells": {
         "registered": 4752,
-        "available_now": 3248,
-        "missing_now": 1504,
+        "available_now": 3216,
+        "missing_now": 1536,
         "pending": 3380,
         "tested": 3568,
         "priced_method_windows": 10656
@@ -29650,22 +29674,22 @@
     },
     "relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_SGOV_EXCESS_V1",
-      "receipt": "state/coverage_native_etf_relative_v1/receipts/4e4b7e92da57a12a2f8cbd02829cdcc9c735ff312a405bb1e2ef747578cc4ebc.json",
-      "available": 22,
+      "receipt": "state/coverage_native_etf_relative_v1/receipts/b999d49aeecfffa5bd80e41182fc5ad329552ab8d0866357f903f41fe8f6b84f.json",
+      "available": 0,
       "method_cells": {
         "registered": 4752,
-        "available_now": 3248,
-        "missing_now": 1504,
+        "available_now": 0,
+        "missing_now": 4752,
         "pending": 3248,
         "tested": 3536,
         "priced_method_windows": 5264
       },
       "research_only": true
     },
-    "status": "OBSERVED",
-    "receipt": "state/coverage_native_etf_v1/receipts/2b598bf72919f01f0d3f77595119d13b7f19f9a6928b79c9bc3c76b5f45d6ab3.json",
-    "observed_at": "2026-12-11T21:11:51.401362+00:00",
-    "native_available": 24,
+    "status": "NO_FRESH_NATIVE_REFERENCE",
+    "receipt": "state/coverage_native_etf_v1/receipts/236c9be1207f17965a288bcc5cb53fcc5f365e438d5f925c70e45804e92831c4.json",
+    "observed_at": "2026-12-12T01:36:59.095207+00:00",
+    "native_available": 0,
     "native_expected": 24,
     "catalogue_per_cell": 216,
     "research_only": true,
@@ -29673,8 +29697,8 @@
     "live_allowed": false,
     "method_cells": {
       "registered": 5184,
-      "available_now": 3544,
-      "missing_now": 1640,
+      "available_now": 0,
+      "missing_now": 5184,
       "pending": 3544,
       "tested": 3864,
       "priced_method_windows": 7528
@@ -29682,16 +29706,16 @@
   },
   "archive_replay": {
     "schema": "CAPITAL_ARCHIVE_EXPLORATORY_V1",
-    "as_of": "2026-12-11T05:57:33.066653+00:00",
-    "source_sha": "03acbcf7ac92f0c07f059dbce6fa66c9e9053e82",
+    "as_of": "2026-12-12T01:36:52.188430+00:00",
+    "source_sha": "e562086a6491d416b9304dd5b5249d8fa5b9efa7",
     "archive_counts": {
-      "rotation": 86,
-      "macro": 19,
-      "adaptive": 24,
-      "native": 24
+      "rotation": 89,
+      "macro": 20,
+      "adaptive": 25,
+      "native": 25
     },
-    "decision_count": 627,
-    "priced_count": 594,
+    "decision_count": 660,
+    "priced_count": 627,
     "format": [
       "method",
       "paired_reference_windows",
@@ -29884,7 +29908,711 @@
       "paper_approved": false,
       "direction_authorized": false,
       "source_sha": "e562086a6491d416b9304dd5b5249d8fa5b9efa7",
-      "status": "WAITING_MATCHED_INDEPENDENT_AUDIT"
+      "status": "VERIFIED_RESEARCH_ONLY",
+      "source_status": "PARTIAL",
+      "source_event_sha256": "0de7497f534bb2e4176804b3163ed29b3a8af5cd7887f9cf44687c147a4bdfd0",
+      "source_summary_sha256": "fbed90c40290e74f516658f333562bf61f241fb91e0baa95141d9ba7c11a438c",
+      "audit_sha256": "d77171a63da72c2b5d1949d34074427814a8ca9f3d7b642498773bad257200e4",
+      "observed_at": "2026-12-11T12:12:00.104290+00:00",
+      "audit_checked_at": "2026-12-11T22:21:48.653908+00:00",
+      "regimes": {
+        "USD_DOMESTIC_REAL_VALUE": {
+          "available": {
+            "cpi_yoy_pct": 3.7325072370586687,
+            "usd_purchasing_power_yoy_pct": -3.59820401191
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_EXTERNAL_FX": {
+          "available": {
+            "fx_eur_7d_pct": -0.8958771368498097,
+            "fx_jpy_7d_pct": 0.645687061183553,
+            "nominal_usd_7d_pct": 0.48480459011792654,
+            "real_usd_12m_pct": 1.6563215116596197,
+            "real_usd_3m_pct": 3.2419095153051414
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_FUNDING_STRESS": {
+          "available": {
+            "bgcr_policy_bp": 0.0,
+            "funding_stress_z": 0.9269130159836217,
+            "repo_policy_bp": 2.0000000000000018,
+            "sofr_volume_z": 1.0555709331438354,
+            "swap_lines_usd_m": 121.0,
+            "tgcr_policy_bp": 0.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_OFFICIAL_RESERVE_DEMAND": {
+          "available": {
+            "cofer_usd_share_change_pp": -0.4799999999999969,
+            "foreign_official_tic_usd": -6000000000.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_PRIVATE_GLOBAL_DEMAND": {
+          "available": {
+            "foreign_private_tic_usd": 267000000000.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": [
+            "dollarization_divergence_z"
+          ]
+        },
+        "USD_STABLECOIN_DEMAND": {
+          "available": {
+            "circle_direct_treasury_usd": 1758000000.0,
+            "circle_lookthrough_repo_usd": 36653750169.905945,
+            "circle_lookthrough_ust_usd": 27119405553.041634,
+            "issuer_direct_ust_delta_usd": 26474164606.967712,
+            "redemption_proxy_7d_pct": 0,
+            "stablecoin_supply_change_7d_pct": 0.13883941316612525,
+            "tether_bill_est_usd": 122839738995.00002,
+            "tether_repo_est_usd": 16696244243.000002,
+            "token_hhi": 0.4341064573424121,
+            "usdc_depeg_bp": -1.0554854999988983,
+            "usdt_depeg_bp": -7.899999999999574
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "UST_DURATION_RISK": {
+          "available": {
+            "inflation_expectation_pct": 2.13,
+            "marketable_refi_365d_pct": 34.48232298880294,
+            "real_yield_pct": 2.81,
+            "term_curve_bp": 54.0,
+            "term_premium_pct": 0.9048
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "UST_SHORT_END_DEMAND": {
+          "available": {
+            "auction_bid_to_cover": 2.7159444784543476,
+            "auction_direct_share_pct": 5.692515399227861,
+            "auction_indirect_share_pct": 58.48156447216827,
+            "bill_absorption_pct": 6.193414772316822,
+            "net_bill_stock_change_usd": 226904144800.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "US_FISCAL_SUSTAINABILITY": {
+          "available": {
+            "effective_interest_pct": 4.147154427109925,
+            "interest_receipts_pct": 25.168813845313174,
+            "nominal_gdp_yoy_pct": 6.015652157905271,
+            "primary_balance_gdp_pct": -1.8137400000000001,
+            "public_debt_gdp_pct": 97.36667,
+            "r_minus_g_pp": -1.8684977307953465
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        }
+      },
+      "missing_features": [
+        "dollarization_divergence_z"
+      ],
+      "unresolved": {
+        "acm_specific_model": null,
+        "auction_tail": null,
+        "bill_absorption_same_period": 6.193414772316822,
+        "cofer_quarterly_divergence": null,
+        "cross_currency_basis": null,
+        "issuer_actual_redemptions": null,
+        "issuer_grouped_hhi": null,
+        "msp_actual_refi_yield": null,
+        "regulatory_effective_date_verified": null,
+        "treasury_only_official_private_tic": null
+      },
+      "registered_tracks": 6336,
+      "pending_tracks": 6192,
+      "formula_checks": 4430,
+      "scenario_not_forecast": [
+        {
+          "debt_gdp_pct": {
+            "1": 101.36667,
+            "10": 137.36667,
+            "3": 109.36667,
+            "5": 117.36667
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.36667,
+            "10": 117.36667,
+            "3": 103.36667,
+            "5": 107.36667
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.36667,
+            "10": 97.36667,
+            "3": 97.36667,
+            "5": 97.36667
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.36667,
+            "10": 77.36667,
+            "3": 91.36667,
+            "5": 87.36667
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.49423403846153,
+            "10": 116.89246233916172,
+            "3": 103.62740485726273,
+            "5": 107.6031361071525
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.49423403846153,
+            "10": 98.5373933624544,
+            "3": 97.74204982767692,
+            "5": 97.98042588823508
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.49423403846153,
+            "10": 80.18232438574705,
+            "3": 91.85669479809113,
+            "5": 88.35771566931767
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 93.49423403846153,
+            "10": 61.82725540903975,
+            "3": 85.97133976850533,
+            "5": 78.73500545040028
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.69245603773585,
+            "10": 100.12346392365505,
+            "3": 98.30761059243537,
+            "5": 98.87721436487163
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.69245603773585,
+            "10": 83.1995101359836,
+            "3": 92.53117769816696,
+            "5": 89.60398476074484
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 93.69245603773585,
+            "10": 66.27555634831216,
+            "3": 86.75474480389853,
+            "5": 80.33075515661804
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 91.69245603773585,
+            "10": 49.35160256064072,
+            "3": 80.97831190963011,
+            "5": 71.05752555249126
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.27582039215686,
+            "10": 161.95433384698438,
+            "3": 115.44399013471438,
+            "5": 128.09402127038356
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.27582039215686,
+            "10": 140.0941138286512,
+            "3": 109.32557414086587,
+            "5": 117.69409937597126
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.27582039215686,
+            "10": 118.23389381031798,
+            "3": 103.20715814701734,
+            "5": 107.29417748155896
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.27582039215686,
+            "10": 96.3736737919848,
+            "3": 97.08874215316884,
+            "5": 96.89425558714667
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.36667,
+            "10": 137.36667,
+            "3": 109.36667,
+            "5": 117.36667
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.36667,
+            "10": 117.36667,
+            "3": 103.36667,
+            "5": 107.36667
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.36667,
+            "10": 97.36667,
+            "3": 97.36667,
+            "5": 97.36667
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.36667,
+            "10": 77.36667,
+            "3": 91.36667,
+            "5": 87.36667
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.52956301886792,
+            "10": 117.24859711899119,
+            "3": 103.73369113671016,
+            "5": 107.7806695741062
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.52956301886792,
+            "10": 98.86402890821806,
+            "3": 97.84618668672798,
+            "5": 98.1509750092248
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.52956301886792,
+            "10": 80.47946069744494,
+            "3": 91.95868223674577,
+            "5": 88.52128044434339
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 93.52956301886792,
+            "10": 62.09489248667178,
+            "3": 86.07117778676357,
+            "5": 78.89158587946197
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 105.18497078431373,
+            "10": 190.89333558922692,
+            "3": 121.75339597583134,
+            "5": 139.64678558097282
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.18497078431373,
+            "10": 166.96827356631923,
+            "3": 115.51502611808432,
+            "5": 128.83110663810032
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.18497078431373,
+            "10": 143.04321154341153,
+            "3": 109.27665626033729,
+            "5": 118.0154276952278
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.18497078431373,
+            "10": 119.11814952050386,
+            "3": 103.03828640259027,
+            "5": 107.19974875235529
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.23910596153846,
+            "10": 161.44253265644517,
+            "3": 115.32494402587334,
+            "5": 127.88009163042831
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.23910596153846,
+            "10": 139.61994895315394,
+            "3": 109.2088197655183,
+            "5": 117.48800840286275
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.23910596153846,
+            "10": 117.79736524986276,
+            "3": 103.09269550516328,
+            "5": 107.0959251752972
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.23910596153846,
+            "10": 95.97478154657155,
+            "3": 96.97657124480824,
+            "5": 96.70384194773162
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.36667,
+            "10": 137.36667,
+            "3": 109.36667,
+            "5": 117.36667
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.36667,
+            "10": 117.36667,
+            "3": 103.36667,
+            "5": 107.36667
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.36667,
+            "10": 97.36667,
+            "3": 97.36667,
+            "5": 97.36667
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 95.36667,
+            "10": 77.36667,
+            "3": 91.36667,
+            "5": 87.36667
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 107.0941211764706,
+            "10": 224.87602282896043,
+            "3": 128.29929156116427,
+            "5": 152.07256216545753
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 105.0941211764706,
+            "10": 198.6596274925565,
+            "3": 121.93942996946876,
+            "5": 140.82482806265705
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.0941211764706,
+            "10": 172.44323215615248,
+            "3": 115.57956837777327,
+            "5": 129.57709395985654
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.0941211764706,
+            "10": 146.2268368197485,
+            "3": 109.21970678607775,
+            "5": 118.32935985705602
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 105.11154192307693,
+            "10": 189.6917520371052,
+            "3": 121.50638174840694,
+            "5": 139.18661582039746
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.11154192307693,
+            "10": 165.850148727434,
+            "3": 115.27265393775605,
+            "5": 128.3872259180831
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.11154192307693,
+            "10": 142.0085454177628,
+            "3": 109.03892612710516,
+            "5": 117.58783601576874
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.11154192307693,
+            "10": 118.16694210809165,
+            "3": 102.80519831645428,
+            "5": 106.78844611345441
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.20377698113208,
+            "10": 160.9515572292324,
+            "3": 115.21047122712038,
+            "5": 127.67452264089819
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.20377698113208,
+            "10": 139.16511835299974,
+            "3": 109.09655168279856,
+            "5": 117.28997675579943
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.20377698113208,
+            "10": 117.37867947676712,
+            "3": 102.98263213847673,
+            "5": 106.90543087070066
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 97.20377698113208,
+            "10": 95.59224060053448,
+            "3": 96.86871259415491,
+            "5": 96.5208849856019
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        }
+      ],
+      "note": "Independent arithmetic + manifest only; no direction or trade authorization."
     }
   },
   "methods_legacy_archive": [
