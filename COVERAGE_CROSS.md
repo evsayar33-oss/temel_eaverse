@@ -4,7 +4,7 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-12T19:46:00+00:00
+Son gözlem (UTC): 2026-12-12T22:09:36+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
