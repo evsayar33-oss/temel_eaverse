@@ -7,7 +7,7 @@ the forward ledger contains enough independent, costed observations.
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass
-from typing import Any
+from typing import Any, Iterable
 import math
 from forward import QUALIFICATION_VERSION
 from validation import validation_gate, validation_metrics
@@ -65,24 +65,31 @@ def current_signal(method_id: str, flow_percentile: Any, pressure: Any, tier_hit
     raise KeyError(method_id)
 
 
-def compare_methods(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def compare_methods(records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
     """Rank only methods with a locked, sufficient forward sample.
 
     Records must contain method_id, net_excess_return, observation_id and
     coverage. No record is silently discarded for missing values.
     """
+    # One pass over the ledger. Preserve counts for archived and overlapping
+    # records; keep every qualified candidate for the original chronological
+    # selection and validation, without retaining ineligible payloads.
+    counts={spec.method_id:0 for spec in METHODS}
+    groups={spec.method_id:[] for spec in METHODS}
+    for r in records:
+        mid=r.get("method_id")
+        if mid not in counts:continue
+        counts[mid]+=1
+        if (r.get("qualification_version") == QUALIFICATION_VERSION
+            and r.get("signal") == "LONG_CANDIDATE"
+            and isinstance(r.get("net_excess_return"), (int, float))
+            and math.isfinite(r["net_excess_return"])
+            and isinstance(r.get("entry_ts"), int) and isinstance(r.get("exit_ts"), int)
+            and r["entry_ts"] < r["exit_ts"] and r.get("asset") and r.get("horizon")):
+            groups[mid].append(r)
     results = []
     for spec in METHODS:
-        rows = [r for r in records if r.get("method_id") == spec.method_id]
-        # Old archived records have no decision-time regime or aligned entry
-        # timestamps. WAIT is a decision, not a completed risk-taking sample.
-        candidates = [r for r in rows
-                      if r.get("qualification_version") == QUALIFICATION_VERSION
-                      and r.get("signal") == "LONG_CANDIDATE"
-                      and isinstance(r.get("net_excess_return"), (int, float))
-                      and math.isfinite(r["net_excess_return"])
-                      and isinstance(r.get("entry_ts"), int) and isinstance(r.get("exit_ts"), int)
-                      and r["entry_ts"] < r["exit_ts"] and r.get("asset") and r.get("horizon")]
+        candidates=groups.pop(spec.method_id)
         valid, last_exit, seen = [], {}, set()
         for r in sorted(candidates, key=lambda row: (row["entry_ts"], row["exit_ts"], row.get("observation_id", ""))):
             track = (r["asset"], r["horizon"])
@@ -106,7 +113,7 @@ def compare_methods(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
             status = "PENDING · " + "; ".join(failures)
         results.append({
             **asdict(spec), "observations": len(valid), "coverage": coverage,
-            "archived_or_overlapping_records": len(rows) - len(valid),
+            "archived_or_overlapping_records": counts[spec.method_id] - len(valid),
             "mean_excess_bps": round(mean_bps, 4) if mean_bps is not None else None,
             "status": status, "selected": False, "validation": metrics,
         })
