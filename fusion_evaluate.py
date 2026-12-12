@@ -198,6 +198,39 @@ def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
     return report,lock
 
 
+def normal_cost_followthrough(receipt, first_after, decisions, outcomes):
+    """Reuse the ordinary frozen first-seen mark; 40 bp is never a route gate."""
+    method=receipt.get("candidate")
+    if method not in RULES:
+        return None
+    normal=receipt.get("stress",{}).get("20",{})
+    normal_mean=normal.get("mean_excess")
+    if (not isinstance(normal_mean,(int,float)) or isinstance(normal_mean,bool)
+            or not math.isfinite(normal_mean) or normal_mean<=0 or not normal.get("n")):
+        return None
+    stress=receipt.get("stress",{}).get("40",{}).get("mean_excess")
+    review=receipt.get("superlab",{})
+    independently_verified=(receipt.get("checks",{}).get("independent_statistical_review") is True
+                            and review.get("status")=="REPRODUCED_RESEARCH_DIAGNOSTIC"
+                            and method in review.get("cohort",())
+                            and bool(review.get("panel_sha")) and bool(review.get("source_sha")))
+    result={"method":method,"normal_cost_bps":20,"normal_mean_net_excess":normal_mean,
+            "stress_cost_bps":40,"stress_mean_net_excess":stress,
+            "independent_review_passed":independently_verified,
+            "paper_approved":False,"live_allowed":False,"research_only":True,
+            "status":"INDEPENDENT_REVIEW_PENDING"}
+    if not independently_verified:
+        return result
+    future=next((r for r in sorted(decisions,key=lambda r:r["observed_ts"])
+                 if r["observed_ts"]>first_after and decision(r,RULES[method])!=MISSING),None)
+    result["status"]="WAITING_NEW_FIRST_SEEN_DECISION"
+    if future:
+        result.update(status="FIRST_SEEN_DECISION_REUSED",decision_id=future["id"],
+                      observed_ts=future["observed_ts"],
+                      outcome_status=outcomes.get(future["id"],{}).get("status","PENDING"))
+    return result
+
+
 def evaluate(root=Path("state"),qs=None,now=None):
     decision_rows=read(root/"fusion_decisions.jsonl")
     outcomes={r["id"]:r for r in read(root/"fusion_outcomes.jsonl")}
@@ -230,6 +263,10 @@ def evaluate(root=Path("state"),qs=None,now=None):
         report["completed_trials"]=len(state["completed"])
         if state["completed"]:
             report["previous_completed"]={k:state["completed"][-1].get(k) for k in ("candidate","status","checks","stress","risk","superlab","last_holdout_observed_ts")}
+        if state["completed"]:
+            followthrough=normal_cost_followthrough(state["completed"][-1],state["start_after"],rows,outcomes)
+            if followthrough is not None:
+                report["normal_cost_followthrough"]=followthrough
         result.append({"track":track,**report})
     if locks:
         tmp=lockpath.with_suffix(".tmp");tmp.write_text(json.dumps(locks,sort_keys=True,allow_nan=False));tmp.replace(lockpath)
