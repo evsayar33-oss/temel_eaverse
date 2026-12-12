@@ -171,3 +171,22 @@ def test_archive_replay_does_not_use_later_sources_or_write_forward(tmp_path):
     out=replay(tmp_path,{"calls":[call()]},"a"*40,NOW,price_reader=lambda *a:[])
     assert out["decision_count"]>0 and not out["selection_permitted"] and out["priced_count"]==0
     assert not list(tmp_path.glob("fusion_*.jsonl"))
+
+
+def test_normal_cost_continues_using_one_existing_future_id_despite_stress_loss():
+    first=row(5)
+    later=row(6)
+    receipt={"candidate":"flow:all",
+             "stress":{"20":{"n":25,"mean_excess":.0005},"40":{"n":25,"mean_excess":-.0015}},
+             "checks":{"independent_statistical_review":True,"positive_40bps":False},
+             "superlab":{"status":"REPRODUCED_RESEARCH_DIAGNOSTIC","source_sha":"a"*40,
+                         "panel_sha":"b"*64,"cohort":["flow:all","baseline:cash"]}}
+    before=first["observed_ts"]
+    got=ev.normal_cost_followthrough(receipt,before,[later,first],{})
+    assert got["decision_id"]==later["id"]
+    assert got["status"]=="FIRST_SEEN_DECISION_REUSED" and got["outcome_status"]=="PENDING"
+    assert got["stress_mean_net_excess"]<0 and not got["paper_approved"] and not got["live_allowed"]
+    assert ev.normal_cost_followthrough(receipt,before,[first],{})["status"]=="WAITING_NEW_FIRST_SEEN_DECISION"
+    invalid={**receipt,"superlab":{**receipt["superlab"],"cohort":["baseline:cash"]}}
+    assert ev.normal_cost_followthrough(invalid,before,[later],{})["status"]=="INDEPENDENT_REVIEW_PENDING"
+    assert ev.normal_cost_followthrough(receipt|{"stress":{"20":{"n":25,"mean_excess":0}}},before,[later],{}) is None
