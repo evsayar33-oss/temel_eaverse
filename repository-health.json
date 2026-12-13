@@ -1,8 +1,8 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-13T20:36:21.078967+00:00",
+  "observed_at": "2026-12-13T22:19:17.602185+00:00",
   "metrics": {
-    "repository_bytes": 4940800,
+    "repository_bytes": 5082112,
     "cache_bytes": 2942340902,
     "artifact_bytes": 143025,
     "artifact_count": 19,
@@ -11,7 +11,9 @@
     "recovery_store_largest_tree_bytes": 3136,
     "recovery_store_max_file_bytes": 1778
   },
-  "alerts": [],
+  "alerts": [
+    "Native research receipt: UNVERIFIED"
+  ],
   "errors": [],
   "repaired": [],
   "archives": [],
@@ -286,6 +288,16 @@
         },
         "sha256": "2e7a6556e6e5215cf326b5434b6cd624efed800c9a6fab02706f73bcec17243d"
       },
+      "470861e5536e35a578112d6376100ac45b954a84": {
+        "rows": [],
+        "recovery": {
+          "bytes": 3136,
+          "files": 3,
+          "max_file_bytes": 1778,
+          "compressed_bytes": 1358
+        },
+        "sha256": "b7f7630a4e71fcf70dffa55f0b6ff433c288ac94387e7306a19fe9e20017c292"
+      },
       "9b64e5bf9c4461ba55b41315f4c314df88ddec87": {
         "rows": [],
         "recovery": {
@@ -546,7 +558,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "7a945f6b9fc6fcd999587ce7bb1faa888cf78a56": {
+      "5903087f9eb5b3d0f8b95e223a2b7777a16cd3a6": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -554,7 +566,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "c14b759c776ce94607695e08b5b6f56266de5c01c503a96ccd1d3e7d98dc6dc4"
+        "sha256": "f590918391353fc34f77987dc37782013f8e8c3b1ce07df736fe0319ceabd900"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -589,16 +601,16 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 3,
-    "reused": 48,
+    "fetched": 2,
+    "reused": 50,
     "incomplete": 0,
-    "cached_heads": 51
+    "cached_heads": 52
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
     "max_branch_bytes": 3136,
     "max_file_bytes": 1778,
-    "branches_with_evidence": 15,
+    "branches_with_evidence": 16,
     "largest_branches": [
       {
         "branch": "fix/guardian-archive-reconciliation-20261213",
@@ -609,6 +621,13 @@
       },
       {
         "branch": "fix/guardian-native-evidence-health-20261213",
+        "bytes": 3136,
+        "files": 3,
+        "max_file_bytes": 1778,
+        "compressed_bytes": 1358
+      },
+      {
+        "branch": "fix/guardian-native-integrity-real-digest-20261213",
         "bytes": 3136,
         "files": 3,
         "max_file_bytes": 1778,
@@ -648,13 +667,6 @@
         "files": 2,
         "max_file_bytes": 890,
         "compressed_bytes": 678
-      },
-      {
-        "branch": "dependabot/pip/pandas-gte-3.1.1",
-        "bytes": 1568,
-        "files": 2,
-        "max_file_bytes": 890,
-        "compressed_bytes": 678
       }
     ],
     "basis": "largest current branch tree, not sum of copies or Git history"
@@ -664,7 +676,7 @@
     "schema": 1,
     "status": "UNVERIFIED",
     "reason": "ValueError",
-    "unverified_streak": 1,
+    "unverified_streak": 2,
     "last_verified": null,
     "research_effectiveness_verified": false,
     "trade_authorized": false
@@ -690,9 +702,9 @@
         }
       },
       {
-        "observed_at": "2026-12-13T20:36:21.078967+00:00",
+        "observed_at": "2026-12-13T22:19:17.602185+00:00",
         "metrics": {
-          "repository_bytes": 4940800,
+          "repository_bytes": 5082112,
           "cache_bytes": 2942340902,
           "artifact_bytes": 143025,
           "release_asset_bytes": 7917,
@@ -740,7 +752,7 @@
       "repository_bytes": {
         "samples": 3,
         "intervals": 2,
-        "current_bytes": 4940800,
+        "current_bytes": 5082112,
         "warning_budget_bytes": 734003200,
         "basis": "INSUFFICIENT_HISTORY"
       }
@@ -761,5 +773,5 @@
     "items": {}
   },
   "default_branch_commit_age_days": 0,
-  "status": "ok"
+  "status": "attention"
 }
