@@ -1,6 +1,6 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-13T20:20:40.192493+00:00",
+  "observed_at": "2026-12-13T20:36:21.078967+00:00",
   "metrics": {
     "repository_bytes": 4940800,
     "cache_bytes": 2942340902,
@@ -276,6 +276,16 @@
         },
         "sha256": "9e4301a29219fd44925de7eb8d7afda30cddf5a31d813f09a76db6db394cccbf"
       },
+      "0e99640906f00df60b717e56d667cd958fc79ec7": {
+        "rows": [],
+        "recovery": {
+          "bytes": 3136,
+          "files": 3,
+          "max_file_bytes": 1778,
+          "compressed_bytes": 1358
+        },
+        "sha256": "2e7a6556e6e5215cf326b5434b6cd624efed800c9a6fab02706f73bcec17243d"
+      },
       "9b64e5bf9c4461ba55b41315f4c314df88ddec87": {
         "rows": [],
         "recovery": {
@@ -496,7 +506,7 @@
         },
         "sha256": "f1991a633a0d73689f034c57ee67083e0fb69d519ba8f12b85fe01f37af62c20"
       },
-      "d1eb34f5d90467c29665c455215bab09a60a8f72": {
+      "9244a409b4acd92922c2da332ba6b19f9d16462d": {
         "rows": [],
         "recovery": {
           "bytes": 3136,
@@ -504,7 +514,7 @@
           "max_file_bytes": 1778,
           "compressed_bytes": 1358
         },
-        "sha256": "fa5909d3553e6e5905ddbaf9d2c117c29232daedfed72df4542d1ca0baf5dd83"
+        "sha256": "853296ad61b30cdfb92ed912cf0c63fbad25b6324a51f081cdbfa37e1213d37b"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -536,7 +546,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "03fabed5b48f8cc9dafb963e9776e8625affbfb7": {
+      "7a945f6b9fc6fcd999587ce7bb1faa888cf78a56": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -544,7 +554,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "89b80ffddc25607a101d71d1a37b55badb269f3c3c8bf702944acd6f9d8f1b0e"
+        "sha256": "c14b759c776ce94607695e08b5b6f56266de5c01c503a96ccd1d3e7d98dc6dc4"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -580,18 +590,25 @@
   },
   "branch_tree_scan": {
     "fetched": 3,
-    "reused": 47,
+    "reused": 48,
     "incomplete": 0,
-    "cached_heads": 50
+    "cached_heads": 51
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
     "max_branch_bytes": 3136,
     "max_file_bytes": 1778,
-    "branches_with_evidence": 14,
+    "branches_with_evidence": 15,
     "largest_branches": [
       {
         "branch": "fix/guardian-archive-reconciliation-20261213",
+        "bytes": 3136,
+        "files": 3,
+        "max_file_bytes": 1778,
+        "compressed_bytes": 1358
+      },
+      {
+        "branch": "fix/guardian-native-evidence-health-20261213",
         "bytes": 3136,
         "files": 3,
         "max_file_bytes": 1778,
@@ -638,18 +655,20 @@
         "files": 2,
         "max_file_bytes": 890,
         "compressed_bytes": 678
-      },
-      {
-        "branch": "dependabot/pip/pytest-gte-9.2.0",
-        "bytes": 1568,
-        "files": 2,
-        "max_file_bytes": 890,
-        "compressed_bytes": 678
       }
     ],
     "basis": "largest current branch tree, not sum of copies or Git history"
   },
   "large_files": [],
+  "native_evidence_health": {
+    "schema": 1,
+    "status": "UNVERIFIED",
+    "reason": "ValueError",
+    "unverified_streak": 1,
+    "last_verified": null,
+    "research_effectiveness_verified": false,
+    "trade_authorized": false
+  },
   "capacity_history": {
     "schema": 1,
     "release_inventory_version": 1,
@@ -671,7 +690,7 @@
         }
       },
       {
-        "observed_at": "2026-12-13T20:20:40.192493+00:00",
+        "observed_at": "2026-12-13T20:36:21.078967+00:00",
         "metrics": {
           "repository_bytes": 4940800,
           "cache_bytes": 2942340902,
@@ -726,6 +745,20 @@
         "basis": "INSUFFICIENT_HISTORY"
       }
     }
+  },
+  "preventive_capacity": {
+    "schema": 1,
+    "scenario_only": true,
+    "forecast_horizons_days": [
+      7,
+      30,
+      90,
+      365,
+      1095,
+      1825
+    ],
+    "account_quota_verified": false,
+    "items": {}
   },
   "default_branch_commit_age_days": 0,
   "status": "ok"
