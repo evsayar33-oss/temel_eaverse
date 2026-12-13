@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-13T12:21:38.032828+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-13T12:46:45.015260+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -67,9 +67,9 @@
 
 | Kaynak | Alınan kaydın zamanı |
 |---|---|
-| adaptive | 2026-12-13T12:19:35.360683+00:00 |
+| adaptive | 2026-12-13T12:41:09.960633+00:00 |
 | macro | 2026-12-13T10:09:29.247058+00:00 |
-| native | 2026-12-13T12:19:35.360683+00:00 |
+| native | 2026-12-13T12:41:09.960633+00:00 |
 | rotation | 2026-12-13T10:09:43.865506+00:00 |
 
 ## 4. İleri test ve aday durumu

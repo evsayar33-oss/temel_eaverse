@@ -7,7 +7,7 @@
     "observable_cells": 72,
     "proven_cells": 0,
     "source_as_of": "2026-12-13T10:09:43.865506+00:00",
-    "observed_at": "2026-12-13T12:21:38.032828+00:00",
+    "observed_at": "2026-12-13T12:46:45.015260+00:00",
     "market_regime": {
       "regime": "DOWN",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
@@ -16,9 +16,9 @@
       "return_pct": -7.175480673646395
     },
     "fusion_version": "CAPITAL_FUSION_V1",
-    "fusion_registered": 11,
+    "fusion_registered": 0,
     "fusion_settled": 0,
-    "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+    "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
     "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209",
     "source_manifest": {
       "rotation": {
@@ -32,14 +32,14 @@
         "sha256": "be6c9e5b378cb3f6df6b8f59eed5885760a55b022f0eab56866172c1b3b4cb0d"
       },
       "native": {
-        "observed_at": "2026-12-13T12:19:35.360683+00:00",
-        "path": "native_research/native_inputs/20261213T121935360683Z-cd3df03c3edf.json",
-        "sha256": "cd3df03c3edffe751174112a37bdcd3da3ff19f059a4752a5e2019054dcce8cc"
+        "observed_at": "2026-12-13T12:41:09.960633+00:00",
+        "path": "native_research/native_inputs/20261213T124109960633Z-5601705d1d5c.json",
+        "sha256": "5601705d1d5c505cd129d4414978fa3dd7eaf4735546f3493303056be258bbe1"
       },
       "adaptive": {
-        "observed_at": "2026-12-13T12:19:35.360683+00:00",
-        "path": "native_research/observations/20261213T121935360683Z-f2c120c17efa.json",
-        "sha256": "982645e659705a092fd88af3e06e41b0551603b0f0f73ced9ad9530e8cfbeb2f"
+        "observed_at": "2026-12-13T12:41:09.960633+00:00",
+        "path": "native_research/observations/20261213T124109960633Z-d68d5c042daf.json",
+        "sha256": "df21cada903ee8f44b5ed134bd6ee77adb628cdecdfdb025fb93da983c363940"
       }
     },
     "source_unavailable": {},
@@ -155,7 +155,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -271,7 +271,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -290,7 +290,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -484,7 +484,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -600,7 +600,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -619,7 +619,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -853,7 +853,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -985,7 +985,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -1004,7 +1004,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -1238,7 +1238,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -1370,7 +1370,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -1389,7 +1389,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -1623,7 +1623,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -1755,7 +1755,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -1774,7 +1774,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -2008,7 +2008,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -2140,7 +2140,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -2159,7 +2159,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -2352,7 +2352,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -2468,7 +2468,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -2487,7 +2487,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -2680,7 +2680,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -2796,7 +2796,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -2815,7 +2815,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -3048,7 +3048,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -3180,7 +3180,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -3199,7 +3199,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -3430,7 +3430,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -3549,7 +3549,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -3568,7 +3568,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -3751,7 +3751,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": "2026-12-10",
@@ -3870,7 +3870,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -3889,7 +3889,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -4072,7 +4072,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": "2026-12-10",
@@ -4191,7 +4191,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -4210,7 +4210,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -4404,7 +4404,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -4520,7 +4520,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -4539,7 +4539,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -4733,7 +4733,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -4849,7 +4849,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -4868,7 +4868,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -5102,7 +5102,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -5234,7 +5234,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -5253,7 +5253,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -5487,7 +5487,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -5619,7 +5619,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -5638,7 +5638,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -5872,7 +5872,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -6004,7 +6004,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -6023,7 +6023,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -6257,7 +6257,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -6389,7 +6389,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -6408,7 +6408,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -6602,7 +6602,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -6718,7 +6718,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -6737,7 +6737,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -6931,7 +6931,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -7047,7 +7047,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -7066,7 +7066,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -7300,7 +7300,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -7432,7 +7432,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -7451,7 +7451,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -7685,7 +7685,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -7817,7 +7817,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -7836,7 +7836,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -8070,7 +8070,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -8202,7 +8202,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -8221,7 +8221,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -8455,7 +8455,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -8587,7 +8587,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -8606,7 +8606,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -8800,7 +8800,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -8914,7 +8914,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_AUCTION_CONTEXT",
                 "source": "US TreasuryDirect",
@@ -8950,7 +8950,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -9144,7 +9144,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -9258,7 +9258,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_AUCTION_CONTEXT",
                 "source": "US TreasuryDirect",
@@ -9294,7 +9294,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -9528,7 +9528,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -9658,7 +9658,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_AUCTION_CONTEXT",
                 "source": "US TreasuryDirect",
@@ -9694,7 +9694,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -9928,7 +9928,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -10058,7 +10058,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_AUCTION_CONTEXT",
                 "source": "US TreasuryDirect",
@@ -10094,7 +10094,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -10328,7 +10328,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -10458,7 +10458,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_AUCTION_CONTEXT",
                 "source": "US TreasuryDirect",
@@ -10494,7 +10494,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -10728,7 +10728,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -10858,7 +10858,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_AUCTION_CONTEXT",
                 "source": "US TreasuryDirect",
@@ -10894,7 +10894,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -11088,7 +11088,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -11203,7 +11203,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -11222,7 +11222,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -11416,7 +11416,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -11531,7 +11531,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -11550,7 +11550,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -11784,7 +11784,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -11915,7 +11915,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -11934,7 +11934,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -12168,7 +12168,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -12299,7 +12299,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -12318,7 +12318,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -12552,7 +12552,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -12683,7 +12683,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -12702,7 +12702,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -12936,7 +12936,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -13067,7 +13067,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -13086,7 +13086,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -13279,7 +13279,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -13393,7 +13393,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -13412,7 +13412,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -13605,7 +13605,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -13719,7 +13719,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -13738,7 +13738,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -13972,7 +13972,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -14102,7 +14102,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -14121,7 +14121,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -14355,7 +14355,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -14485,7 +14485,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -14504,7 +14504,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -14738,7 +14738,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -14868,7 +14868,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -14887,7 +14887,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -15121,7 +15121,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -15251,7 +15251,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -15270,7 +15270,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -15464,7 +15464,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -15578,7 +15578,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -15597,7 +15597,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -15802,7 +15802,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -15925,7 +15925,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -15944,7 +15944,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -16178,7 +16178,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -16308,7 +16308,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -16327,7 +16327,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -16561,7 +16561,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -16691,7 +16691,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -16710,7 +16710,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -16944,7 +16944,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -17074,7 +17074,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -17093,7 +17093,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -17327,7 +17327,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -17457,7 +17457,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {},
               "not_independent_price_confirmation": false
             },
@@ -17476,7 +17476,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -17667,7 +17667,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": null,
@@ -17783,7 +17783,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "SHFE",
@@ -17793,7 +17793,7 @@
                 "change_tonnes": 3901,
                 "regions": 4,
                 "scope": "SHFE copper warrants only; not COMEX inventories",
-                "source_sha256": "95038f850f4d6430c18659d518522e6970033f8d9f9e358050a1db409d3c30c2",
+                "source_sha256": "c72392b8cddc39ddf608afb2033a1b74feb2553b53fd15b385484edeb0a4706f",
                 "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261211&query_params=dailystock",
                 "transport": "RENDERED_HTTP_200"
               },
@@ -17814,7 +17814,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -18005,7 +18005,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": null,
@@ -18121,7 +18121,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "SHFE",
@@ -18131,7 +18131,7 @@
                 "change_tonnes": 3901,
                 "regions": 4,
                 "scope": "SHFE copper warrants only; not COMEX inventories",
-                "source_sha256": "95038f850f4d6430c18659d518522e6970033f8d9f9e358050a1db409d3c30c2",
+                "source_sha256": "c72392b8cddc39ddf608afb2033a1b74feb2553b53fd15b385484edeb0a4706f",
                 "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261211&query_params=dailystock",
                 "transport": "RENDERED_HTTP_200"
               },
@@ -18152,7 +18152,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -18335,7 +18335,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": null,
@@ -18451,7 +18451,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "SHFE",
@@ -18461,7 +18461,7 @@
                 "change_tonnes": 3901,
                 "regions": 4,
                 "scope": "SHFE copper warrants only; not COMEX inventories",
-                "source_sha256": "95038f850f4d6430c18659d518522e6970033f8d9f9e358050a1db409d3c30c2",
+                "source_sha256": "c72392b8cddc39ddf608afb2033a1b74feb2553b53fd15b385484edeb0a4706f",
                 "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261211&query_params=dailystock",
                 "transport": "RENDERED_HTTP_200"
               },
@@ -18482,7 +18482,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -18665,7 +18665,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": null,
@@ -18781,7 +18781,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "SHFE",
@@ -18791,7 +18791,7 @@
                 "change_tonnes": 3901,
                 "regions": 4,
                 "scope": "SHFE copper warrants only; not COMEX inventories",
-                "source_sha256": "95038f850f4d6430c18659d518522e6970033f8d9f9e358050a1db409d3c30c2",
+                "source_sha256": "c72392b8cddc39ddf608afb2033a1b74feb2553b53fd15b385484edeb0a4706f",
                 "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261211&query_params=dailystock",
                 "transport": "RENDERED_HTTP_200"
               },
@@ -18812,7 +18812,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -18995,7 +18995,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": null,
@@ -19111,7 +19111,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "SHFE",
@@ -19121,7 +19121,7 @@
                 "change_tonnes": 3901,
                 "regions": 4,
                 "scope": "SHFE copper warrants only; not COMEX inventories",
-                "source_sha256": "95038f850f4d6430c18659d518522e6970033f8d9f9e358050a1db409d3c30c2",
+                "source_sha256": "c72392b8cddc39ddf608afb2033a1b74feb2553b53fd15b385484edeb0a4706f",
                 "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261211&query_params=dailystock",
                 "transport": "RENDERED_HTTP_200"
               },
@@ -19142,7 +19142,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -19325,7 +19325,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": null,
@@ -19441,7 +19441,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "SHFE",
@@ -19451,7 +19451,7 @@
                 "change_tonnes": 3901,
                 "regions": 4,
                 "scope": "SHFE copper warrants only; not COMEX inventories",
-                "source_sha256": "95038f850f4d6430c18659d518522e6970033f8d9f9e358050a1db409d3c30c2",
+                "source_sha256": "c72392b8cddc39ddf608afb2033a1b74feb2553b53fd15b385484edeb0a4706f",
                 "source_url": "https://www.shfe.com.cn/eng/reports/StatisticalData/DailyData/?query_date=20261211&query_params=dailystock",
                 "transport": "RENDERED_HTTP_200"
               },
@@ -19472,7 +19472,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -19663,7 +19663,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -19779,7 +19779,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_DELAYED_CLOSE_PAIR",
                 "source": "Yahoo Finance NYMEX contract charts",
@@ -19788,13 +19788,13 @@
                   "contract": "CLF27.NYM",
                   "delivery_month": "2027-01",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-                  "source_sha256": "5644c68656ccc9f77463b17a5064076645a8cfd4e941270c56d69510cc727fd5"
+                  "source_sha256": "78c92ac1315d07920ceff47db4669688ccb0b55e8a2642084edb80acb8212799"
                 },
                 "next_contract": {
                   "contract": "CLG27.NYM",
                   "delivery_month": "2027-02",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-                  "source_sha256": "a0624c36c008715b29536acde03c53d33abe993345ffca08a339746b659e76ab"
+                  "source_sha256": "9a955a2144c164f1fed5e94d0afd9a021378c4c31d1d501a29b6297b7829e16c"
                 },
                 "front_close_usd_per_barrel": 77.19999694824219,
                 "next_close_usd_per_barrel": 76.55000305175781,
@@ -19821,7 +19821,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -20012,7 +20012,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -20128,7 +20128,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_DELAYED_CLOSE_PAIR",
                 "source": "Yahoo Finance NYMEX contract charts",
@@ -20137,13 +20137,13 @@
                   "contract": "CLF27.NYM",
                   "delivery_month": "2027-01",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-                  "source_sha256": "5644c68656ccc9f77463b17a5064076645a8cfd4e941270c56d69510cc727fd5"
+                  "source_sha256": "78c92ac1315d07920ceff47db4669688ccb0b55e8a2642084edb80acb8212799"
                 },
                 "next_contract": {
                   "contract": "CLG27.NYM",
                   "delivery_month": "2027-02",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-                  "source_sha256": "a0624c36c008715b29536acde03c53d33abe993345ffca08a339746b659e76ab"
+                  "source_sha256": "9a955a2144c164f1fed5e94d0afd9a021378c4c31d1d501a29b6297b7829e16c"
                 },
                 "front_close_usd_per_barrel": 77.19999694824219,
                 "next_close_usd_per_barrel": 76.55000305175781,
@@ -20170,7 +20170,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -20403,7 +20403,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-10",
               "adaptive_date": "2026-12-10",
@@ -20535,7 +20535,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_DELAYED_CLOSE_PAIR",
                 "source": "Yahoo Finance NYMEX contract charts",
@@ -20544,13 +20544,13 @@
                   "contract": "CLF27.NYM",
                   "delivery_month": "2027-01",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-                  "source_sha256": "5644c68656ccc9f77463b17a5064076645a8cfd4e941270c56d69510cc727fd5"
+                  "source_sha256": "78c92ac1315d07920ceff47db4669688ccb0b55e8a2642084edb80acb8212799"
                 },
                 "next_contract": {
                   "contract": "CLG27.NYM",
                   "delivery_month": "2027-02",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-                  "source_sha256": "a0624c36c008715b29536acde03c53d33abe993345ffca08a339746b659e76ab"
+                  "source_sha256": "9a955a2144c164f1fed5e94d0afd9a021378c4c31d1d501a29b6297b7829e16c"
                 },
                 "front_close_usd_per_barrel": 77.19999694824219,
                 "next_close_usd_per_barrel": 76.55000305175781,
@@ -20577,7 +20577,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -20760,7 +20760,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": "2026-12-10",
@@ -20879,7 +20879,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_DELAYED_CLOSE_PAIR",
                 "source": "Yahoo Finance NYMEX contract charts",
@@ -20888,13 +20888,13 @@
                   "contract": "CLF27.NYM",
                   "delivery_month": "2027-01",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-                  "source_sha256": "5644c68656ccc9f77463b17a5064076645a8cfd4e941270c56d69510cc727fd5"
+                  "source_sha256": "78c92ac1315d07920ceff47db4669688ccb0b55e8a2642084edb80acb8212799"
                 },
                 "next_contract": {
                   "contract": "CLG27.NYM",
                   "delivery_month": "2027-02",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-                  "source_sha256": "a0624c36c008715b29536acde03c53d33abe993345ffca08a339746b659e76ab"
+                  "source_sha256": "9a955a2144c164f1fed5e94d0afd9a021378c4c31d1d501a29b6297b7829e16c"
                 },
                 "front_close_usd_per_barrel": 77.19999694824219,
                 "next_close_usd_per_barrel": 76.55000305175781,
@@ -20921,7 +20921,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -21104,7 +21104,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": "2026-12-10",
@@ -21223,7 +21223,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_DELAYED_CLOSE_PAIR",
                 "source": "Yahoo Finance NYMEX contract charts",
@@ -21232,13 +21232,13 @@
                   "contract": "CLF27.NYM",
                   "delivery_month": "2027-01",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-                  "source_sha256": "5644c68656ccc9f77463b17a5064076645a8cfd4e941270c56d69510cc727fd5"
+                  "source_sha256": "78c92ac1315d07920ceff47db4669688ccb0b55e8a2642084edb80acb8212799"
                 },
                 "next_contract": {
                   "contract": "CLG27.NYM",
                   "delivery_month": "2027-02",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-                  "source_sha256": "a0624c36c008715b29536acde03c53d33abe993345ffca08a339746b659e76ab"
+                  "source_sha256": "9a955a2144c164f1fed5e94d0afd9a021378c4c31d1d501a29b6297b7829e16c"
                 },
                 "front_close_usd_per_barrel": 77.19999694824219,
                 "next_close_usd_per_barrel": 76.55000305175781,
@@ -21265,7 +21265,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -21448,7 +21448,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": null,
               "adaptive_date": "2026-12-10",
@@ -21567,7 +21567,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED_DELAYED_CLOSE_PAIR",
                 "source": "Yahoo Finance NYMEX contract charts",
@@ -21576,13 +21576,13 @@
                   "contract": "CLF27.NYM",
                   "delivery_month": "2027-01",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLF27.NYM?range=10d&interval=1d",
-                  "source_sha256": "5644c68656ccc9f77463b17a5064076645a8cfd4e941270c56d69510cc727fd5"
+                  "source_sha256": "78c92ac1315d07920ceff47db4669688ccb0b55e8a2642084edb80acb8212799"
                 },
                 "next_contract": {
                   "contract": "CLG27.NYM",
                   "delivery_month": "2027-02",
                   "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/CLG27.NYM?range=10d&interval=1d",
-                  "source_sha256": "a0624c36c008715b29536acde03c53d33abe993345ffca08a339746b659e76ab"
+                  "source_sha256": "9a955a2144c164f1fed5e94d0afd9a021378c4c31d1d501a29b6297b7829e16c"
                 },
                 "front_close_usd_per_barrel": 77.19999694824219,
                 "next_close_usd_per_barrel": 76.55000305175781,
@@ -21609,7 +21609,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -21803,7 +21803,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -21919,7 +21919,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -21929,12 +21929,12 @@
                 "funding_rate": 1.335438184e-07,
                 "interval_hours": 8.0,
                 "annualized_pct": 0.014623048114799999,
-                "basis_pct": -0.053274717161588825,
-                "quoted_spread_bps": 0.020985632186617843,
+                "basis_pct": -0.05634381034966829,
+                "quoted_spread_bps": 0.020957572442163872,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.190000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.105000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.263000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.262000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -21954,7 +21954,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -22148,7 +22148,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -22264,7 +22264,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -22274,12 +22274,12 @@
                 "funding_rate": 1.335438184e-07,
                 "interval_hours": 8.0,
                 "annualized_pct": 0.014623048114799999,
-                "basis_pct": -0.053274717161588825,
-                "quoted_spread_bps": 0.020985632186617843,
+                "basis_pct": -0.05634381034966829,
+                "quoted_spread_bps": 0.020957572442163872,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.190000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.105000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.263000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.262000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -22299,7 +22299,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -22533,7 +22533,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -22665,7 +22665,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -22675,12 +22675,12 @@
                 "funding_rate": 1.335438184e-07,
                 "interval_hours": 8.0,
                 "annualized_pct": 0.014623048114799999,
-                "basis_pct": -0.053274717161588825,
-                "quoted_spread_bps": 0.020985632186617843,
+                "basis_pct": -0.05634381034966829,
+                "quoted_spread_bps": 0.020957572442163872,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.190000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.105000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.263000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.262000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -22700,7 +22700,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -22934,7 +22934,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -23066,7 +23066,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -23076,12 +23076,12 @@
                 "funding_rate": 1.335438184e-07,
                 "interval_hours": 8.0,
                 "annualized_pct": 0.014623048114799999,
-                "basis_pct": -0.053274717161588825,
-                "quoted_spread_bps": 0.020985632186617843,
+                "basis_pct": -0.05634381034966829,
+                "quoted_spread_bps": 0.020957572442163872,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.190000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.105000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.263000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.262000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -23101,7 +23101,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -23335,7 +23335,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -23467,7 +23467,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -23477,12 +23477,12 @@
                 "funding_rate": 1.335438184e-07,
                 "interval_hours": 8.0,
                 "annualized_pct": 0.014623048114799999,
-                "basis_pct": -0.053274717161588825,
-                "quoted_spread_bps": 0.020985632186617843,
+                "basis_pct": -0.05634381034966829,
+                "quoted_spread_bps": 0.020957572442163872,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.190000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.105000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.263000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.262000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -23502,7 +23502,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -23736,7 +23736,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -23868,7 +23868,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -23878,12 +23878,12 @@
                 "funding_rate": 1.335438184e-07,
                 "interval_hours": 8.0,
                 "annualized_pct": 0.014623048114799999,
-                "basis_pct": -0.053274717161588825,
-                "quoted_spread_bps": 0.020985632186617843,
+                "basis_pct": -0.05634381034966829,
+                "quoted_spread_bps": 0.020957572442163872,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.190000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.105000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.263000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.262000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -23903,7 +23903,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -24097,7 +24097,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -24213,7 +24213,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -24223,12 +24223,12 @@
                 "funding_rate": -1.0029307706e-05,
                 "interval_hours": 8.0,
                 "annualized_pct": -1.098209193807,
-                "basis_pct": -0.04420024752137541,
-                "quoted_spread_bps": 0.0680288306183542,
+                "basis_pct": -0.03394963232548065,
+                "quoted_spread_bps": 0.06792440014257947,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.637000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.057000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.566000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.166000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -24248,7 +24248,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -24442,7 +24442,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -24558,7 +24558,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -24568,12 +24568,12 @@
                 "funding_rate": -1.0029307706e-05,
                 "interval_hours": 8.0,
                 "annualized_pct": -1.098209193807,
-                "basis_pct": -0.04420024752137541,
-                "quoted_spread_bps": 0.0680288306183542,
+                "basis_pct": -0.03394963232548065,
+                "quoted_spread_bps": 0.06792440014257947,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.637000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.057000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.566000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.166000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -24593,7 +24593,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -24827,7 +24827,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -24959,7 +24959,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -24969,12 +24969,12 @@
                 "funding_rate": -1.0029307706e-05,
                 "interval_hours": 8.0,
                 "annualized_pct": -1.098209193807,
-                "basis_pct": -0.04420024752137541,
-                "quoted_spread_bps": 0.0680288306183542,
+                "basis_pct": -0.03394963232548065,
+                "quoted_spread_bps": 0.06792440014257947,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.637000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.057000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.566000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.166000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -24994,7 +24994,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -25228,7 +25228,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -25360,7 +25360,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -25370,12 +25370,12 @@
                 "funding_rate": -1.0029307706e-05,
                 "interval_hours": 8.0,
                 "annualized_pct": -1.098209193807,
-                "basis_pct": -0.04420024752137541,
-                "quoted_spread_bps": 0.0680288306183542,
+                "basis_pct": -0.03394963232548065,
+                "quoted_spread_bps": 0.06792440014257947,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.637000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.057000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.566000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.166000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -25395,7 +25395,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -25629,7 +25629,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -25761,7 +25761,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -25771,12 +25771,12 @@
                 "funding_rate": -1.0029307706e-05,
                 "interval_hours": 8.0,
                 "annualized_pct": -1.098209193807,
-                "basis_pct": -0.04420024752137541,
-                "quoted_spread_bps": 0.0680288306183542,
+                "basis_pct": -0.03394963232548065,
+                "quoted_spread_bps": 0.06792440014257947,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.637000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.057000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.566000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.166000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -25796,7 +25796,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -26030,7 +26030,7 @@
             },
             "statistics": {
               "source": "GCR_SIGNED_MAD_AND_ADAPTIVE_ETFIQ",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "selected_observed_at": "2026-12-13T10:09:43.865506+00:00",
               "selected_flow_date": "2026-12-11",
               "adaptive_date": "2026-12-10",
@@ -26162,7 +26162,7 @@
             },
             "native": {
               "source": "GCR_NATIVE_CONTEXT_ONLY",
-              "observed_at": "2026-12-13T12:19:35.360683+00:00",
+              "observed_at": "2026-12-13T12:41:09.960633+00:00",
               "context": {
                 "status": "OBSERVED",
                 "source": "OKX",
@@ -26172,12 +26172,12 @@
                 "funding_rate": -1.0029307706e-05,
                 "interval_hours": 8.0,
                 "annualized_pct": -1.098209193807,
-                "basis_pct": -0.04420024752137541,
-                "quoted_spread_bps": 0.0680288306183542,
+                "basis_pct": -0.03394963232548065,
+                "quoted_spread_bps": 0.06792440014257947,
                 "caveat": "settled funding only; quoted spread is not execution cost",
-                "basis_asof": "2026-12-13T12:19:39.637000+00:00",
+                "basis_asof": "2026-12-13T12:41:13.057000+00:00",
                 "basis_status": "OBSERVED",
-                "quote_asof": "2026-12-13T12:19:39.566000+00:00",
+                "quote_asof": "2026-12-13T12:41:13.166000+00:00",
                 "spread_status": "OBSERVED"
               },
               "not_independent_price_confirmation": false
@@ -26197,7 +26197,7 @@
               }
             }
           },
-          "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+          "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
           "tier_sha": "9bb887b93fdd6a0ec4ee208feac605f441207209"
         },
         "fusion_coverage": {
@@ -26291,7 +26291,7 @@
         "radar: vade bazlı güncel veri eksik: QQQ/3A, QQQ/1Y, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1A, USO/3A, USO/1Y",
         "tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, SPY/1G, QQQ/4S, QQQ/1G, GLD/4S, GLD/1G, SLV/4S, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G"
       ],
-      "checked_at": "2026-12-13T12:21:38.032828+00:00",
+      "checked_at": "2026-12-13T12:46:45.015260+00:00",
       "primary_current": 0,
       "primary_expected": 12,
       "flow_horizons_available": 51,
@@ -26328,7 +26328,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-12-13T12:21:39.435088+00:00",
+      "checked_at": "2026-12-13T12:46:46.284617+00:00",
       "sources": {
         "radar_primary": {
           "role": "flow_and_macro",
@@ -27251,7 +27251,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3418,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -27286,7 +27287,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2250,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -27321,7 +27323,8 @@
         "never_tested": 1042,
         "only_unpriceable": 0,
         "priced_method_windows": 1084,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27348,7 +27351,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27375,7 +27379,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27402,7 +27407,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27430,7 +27436,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2602,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "statistics",
           "rotation",
@@ -27468,7 +27475,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1646,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "statistics",
           "rotation",
@@ -27506,7 +27514,8 @@
         "never_tested": 1052,
         "only_unpriceable": 0,
         "priced_method_windows": 1074,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "flow_percentile",
@@ -27538,7 +27547,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "statistics",
           "position",
@@ -27577,7 +27587,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -27619,7 +27630,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -27662,7 +27674,8 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2458,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -27697,7 +27710,8 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1354,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -27732,7 +27746,8 @@
         "never_tested": 1042,
         "only_unpriceable": 0,
         "priced_method_windows": 1084,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27759,7 +27774,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27786,7 +27802,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27813,7 +27830,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27841,7 +27859,8 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2800,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -27876,7 +27895,8 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1556,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -27911,7 +27931,8 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27938,7 +27959,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27965,7 +27987,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -27992,7 +28015,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "native",
@@ -28022,7 +28046,8 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 1666,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "rotation",
@@ -28058,7 +28083,8 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 926,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "rotation",
@@ -28094,7 +28120,8 @@
         "never_tested": 1550,
         "only_unpriceable": 0,
         "priced_method_windows": 576,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "native",
@@ -28123,7 +28150,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "native",
@@ -28152,7 +28180,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "native",
@@ -28181,7 +28210,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "native",
@@ -28213,7 +28243,8 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2800,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -28248,7 +28279,8 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1556,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -28283,7 +28315,8 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28310,7 +28343,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28337,7 +28371,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28364,7 +28399,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28392,7 +28428,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3568,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -28427,7 +28464,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2068,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -28462,7 +28500,8 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28489,7 +28528,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28516,7 +28556,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28543,7 +28584,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28571,7 +28613,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 4848,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -28606,7 +28649,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2836,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "native",
@@ -28639,7 +28683,8 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28666,7 +28711,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28693,7 +28739,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28720,7 +28767,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "native",
           "signed_z",
@@ -28748,7 +28796,8 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 1682,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "statistics",
           "rotation",
@@ -28789,7 +28838,8 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 864,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "statistics",
           "rotation",
@@ -28830,7 +28880,8 @@
         "never_tested": 1824,
         "only_unpriceable": 0,
         "priced_method_windows": 302,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -28870,7 +28921,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -28910,7 +28962,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -28950,7 +29003,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -28991,7 +29045,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3658,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "statistics",
           "rotation",
@@ -29032,7 +29087,8 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1916,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "statistics",
           "rotation",
@@ -29073,7 +29129,8 @@
         "never_tested": 28,
         "only_unpriceable": 0,
         "priced_method_windows": 2098,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow_percentile",
           "robust_z",
@@ -29103,7 +29160,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -29143,7 +29201,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -29183,7 +29242,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "flow",
           "statistics",
@@ -29224,7 +29284,8 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5890,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -29256,7 +29317,8 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 3614,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -29288,7 +29350,8 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29312,7 +29375,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29336,7 +29400,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29360,7 +29425,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29392,7 +29458,8 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5890,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -29424,7 +29491,8 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 3614,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "rotation",
           "technical",
@@ -29456,7 +29524,8 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29480,7 +29549,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
           "ewma_z",
@@ -29504,7 +29574,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "robust_z",
           "signed_z",
@@ -29530,7 +29601,8 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 46,
+        "observations": 47,
+        "exit_reference_study": {},
         "missing_factors": [
           "position",
           "flow_percentile",
@@ -29576,7 +29648,7 @@
     "schema": "CAPITAL_NATIVE_ETF_OPEN_MOMENTUM_V1",
     "session_relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_COMPLETED_SESSION_SGOV_V1",
-      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/04c1f36eebf671052b73cc92ae683846a800ae02e98b2e04fa93ebf5d375d7c5.json",
+      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/c7576fb4250919ead9ae9daf03849a772c0ab91d04bf5bfb52460707070178ff.json",
       "daily_flow_v1": {
         "schema": "CAPITAL_COMPLETED_SESSION_ETFIQ_DAILY_V1",
         "available_inputs": 20,
@@ -29588,7 +29660,7 @@
           "tested": 476,
           "priced_method_windows": 1404
         },
-        "receipt": "state/coverage_daily_session_flow_v1/receipts/3804f440fda68f9e88ebd5ce36c44eeb5e05fefda9ca37e9580c6dcc3e0b7960.json",
+        "receipt": "state/coverage_daily_session_flow_v1/receipts/3fa560afee184fae8be1c29f14949aeb84a696b5b2b88d511f28b38465f7e7a4.json",
         "research_only": true,
         "paper_approved": false,
         "live_allowed": false
@@ -29609,7 +29681,7 @@
     },
     "relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_SGOV_EXCESS_V1",
-      "receipt": "state/coverage_native_etf_relative_v1/receipts/5dc4cadeb44d36571f03061bfb7d5bec31fa4baa629330eecbc042658856cc9d.json",
+      "receipt": "state/coverage_native_etf_relative_v1/receipts/12a0921bd951f76de9155527c778541819f749b77b85bcf9681204a53cde79bd.json",
       "available": 0,
       "method_cells": {
         "registered": 4752,
@@ -29622,8 +29694,8 @@
       "research_only": true
     },
     "status": "NO_FRESH_NATIVE_REFERENCE",
-    "receipt": "state/coverage_native_etf_v1/receipts/ff5171e8f9d6e94dadce1fb2ce11acd90a6048bb9c9a1b8ac399a1636e06702c.json",
-    "observed_at": "2026-12-13T12:21:39.716548+00:00",
+    "receipt": "state/coverage_native_etf_v1/receipts/c98834512ef4ab12b8b6bf241e15d56c6da23c799c291ac6b7ee45123a488297.json",
+    "observed_at": "2026-12-13T12:46:46.538791+00:00",
     "native_available": 0,
     "native_expected": 24,
     "catalogue_per_cell": 216,
@@ -29744,7 +29816,7 @@
       "research_only": true,
       "trade_authorized": false,
       "paper_approved": false,
-      "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+      "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
       "status": "OBSERVED",
       "direction_authorized": false,
       "source_observed_at": "2026-12-13T10:09:37.206857+00:00",
@@ -29842,7 +29914,7 @@
       "trade_authorized": false,
       "paper_approved": false,
       "direction_authorized": false,
-      "source_sha": "753d61b971dfe285e988320e1c1589ec6d6ee6c3",
+      "source_sha": "33e40a3959480ceeb71600afed84bd984237cc7b",
       "status": "WAITING_MATCHED_INDEPENDENT_AUDIT"
     }
   },
