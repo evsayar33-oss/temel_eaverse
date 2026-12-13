@@ -1,6 +1,6 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-13T14:28:29.127702+00:00",
+  "observed_at": "2026-12-13T14:42:25.488119+00:00",
   "metrics": {
     "repository_bytes": 5151744,
     "cache_bytes": 2780487288,
@@ -334,6 +334,16 @@
         },
         "sha256": "068012d0bdf210fcf5da78482a189317ad6388567f8ffd400e1827b4322fb751"
       },
+      "48dd5ad4412c24f4fda79f5a5b9b37e678536661": {
+        "rows": [],
+        "recovery": {
+          "bytes": 0,
+          "files": 0,
+          "max_file_bytes": 0,
+          "compressed_bytes": 0
+        },
+        "sha256": "e4ef371a6bfbe7dcf3eaa5670e5604f55170f6d7a072332b90f876431af7d1f0"
+      },
       "ddda1ea1adc16b52d409d70327f9c94c7a68f74e": {
         "rows": [],
         "recovery": {
@@ -404,7 +414,7 @@
         },
         "sha256": "f1991a633a0d73689f034c57ee67083e0fb69d519ba8f12b85fe01f37af62c20"
       },
-      "12724daf63cc06c6523a4141366625ed57c25230": {
+      "bf33ef2e17598b5ffa3afcfc1d0384cce458ee1d": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -412,7 +422,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "a0ee3c9f5a9516dffa15347280855abe4838f122324f13890aa3c7b1d3c4b06a"
+        "sha256": "66e0efb75cc6021291570982cc8104cf2e5f1ca95185de8491e12f2a3abde5a3"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -444,7 +454,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "95227a489c15a0d84a275e5df4509acef6d0c661": {
+      "04e127e310372f35f7d29812b90855febfcafc6e": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -452,7 +462,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "5cc26ec2fd9aa36a655783d7d6a51ec201ba9f29268a8c8f188d77bbb1f93999"
+        "sha256": "c51ab34ac106323d7ae6ee169e964b253068a01f0d2ca06239a63c582d9f48a4"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -487,10 +497,10 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 41,
-    "reused": 0,
+    "fetched": 3,
+    "reused": 39,
     "incomplete": 0,
-    "cached_heads": 41
+    "cached_heads": 42
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
@@ -523,7 +533,7 @@
         }
       },
       {
-        "observed_at": "2026-12-13T14:28:29.127702+00:00",
+        "observed_at": "2026-12-13T14:42:25.488119+00:00",
         "metrics": {
           "repository_bytes": 5151744,
           "cache_bytes": 2780487288,
