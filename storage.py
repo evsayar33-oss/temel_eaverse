@@ -48,7 +48,7 @@ def last_record(path: Path):
 
 # Each new observation is an immutable independently restorable segment.
 # Legacy JSONL remains the initial history; no existing observation is rewritten.
-SEGMENT = re.compile(r"(\\d{12})-([a-f0-9]{64})\\.json(?:\\.gz)?")
+SEGMENT = re.compile(r"(\d{12})-([a-f0-9]{64})\.json(?:\.gz)?")
 MAX_OBSERVATION_BYTES = 32 * 1024 * 1024
 
 def observation_segments(root):
