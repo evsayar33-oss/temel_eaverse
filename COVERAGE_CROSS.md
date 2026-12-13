@@ -4,13 +4,13 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-12T22:09:36+00:00
+Son gözlem (UTC): 2026-12-13T07:47:26+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 7,760 |
-| Şu anda veri eksik | 23,344 |
+| Şu anda hesaplanabilir | 7,816 |
+| Şu anda veri eksik | 23,288 |
 | En az bir kez hesaplanabilir | 10,136 |
 | İleri fiyat bekliyor | 8,652 |
 | Gerçek fiyatla sonuçlanmış yöntem | 4,000 |
@@ -69,7 +69,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 432 | 172 | 260 | 184 | 0 | 432 |
 | GLD/3A | 432 | 172 | 260 | 184 | 0 | 432 |
 | GLD/1Y | 432 | 168 | 264 | 180 | 0 | 432 |
-| SLV/4S | 432 | 0 | 432 | 152 | 164 | 268 |
+| SLV/4S | 432 | 152 | 280 | 152 | 164 | 268 |
 | SLV/1G | 432 | 152 | 280 | 164 | 164 | 268 |
 | SLV/1H | 432 | 172 | 260 | 184 | 184 | 248 |
 | SLV/1A | 432 | 172 | 260 | 184 | 0 | 432 |
@@ -89,16 +89,16 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | USO/1Y | 432 | 116 | 316 | 128 | 0 | 432 |
 | IBIT/4S | 432 | 0 | 432 | 0 | 168 | 264 |
 | IBIT/1G | 432 | 0 | 432 | 0 | 176 | 256 |
-| IBIT/1H | 432 | 184 | 248 | 196 | 196 | 236 |
-| IBIT/1A | 432 | 184 | 248 | 196 | 0 | 432 |
-| IBIT/3A | 432 | 184 | 248 | 196 | 0 | 432 |
-| IBIT/1Y | 432 | 152 | 280 | 164 | 0 | 432 |
+| IBIT/1H | 432 | 172 | 260 | 196 | 196 | 236 |
+| IBIT/1A | 432 | 172 | 260 | 196 | 0 | 432 |
+| IBIT/3A | 432 | 172 | 260 | 196 | 0 | 432 |
+| IBIT/1Y | 432 | 140 | 292 | 164 | 0 | 432 |
 | ETHA/4S | 432 | 0 | 432 | 0 | 168 | 264 |
 | ETHA/1G | 432 | 0 | 432 | 0 | 168 | 264 |
-| ETHA/1H | 432 | 184 | 248 | 196 | 196 | 236 |
-| ETHA/1A | 432 | 184 | 248 | 196 | 0 | 432 |
-| ETHA/3A | 432 | 176 | 256 | 188 | 0 | 432 |
-| ETHA/1Y | 432 | 152 | 280 | 164 | 0 | 432 |
+| ETHA/1H | 432 | 172 | 260 | 196 | 196 | 236 |
+| ETHA/1A | 432 | 172 | 260 | 196 | 0 | 432 |
+| ETHA/3A | 432 | 164 | 268 | 188 | 0 | 432 |
+| ETHA/1Y | 432 | 140 | 292 | 164 | 0 | 432 |
 
 ## Ayrıntı
 
