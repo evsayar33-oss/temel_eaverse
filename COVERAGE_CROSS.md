@@ -4,15 +4,15 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-13T08:42:00+00:00
+Son gözlem (UTC): 2026-12-13T12:21:38+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 7,664 |
-| Şu anda veri eksik | 23,440 |
+| Şu anda hesaplanabilir | 7,780 |
+| Şu anda veri eksik | 23,324 |
 | En az bir kez hesaplanabilir | 10,136 |
-| İleri fiyat bekliyor | 8,652 |
+| İleri fiyat bekliyor | 8,672 |
 | Gerçek fiyatla sonuçlanmış yöntem | 4,000 |
 | Henüz fiyatlı sonucu olmayan | 27,104 |
 | Yalnız fiyatlanamayan pencere | 0 |
@@ -35,7 +35,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SPY/1Y | 432 | 168 | 264 | 180 | 0 | 432 |
 | QQQ/4S | 432 | 0 | 432 | 0 | 140 | 292 |
 | QQQ/1G | 432 | 0 | 432 | 0 | 140 | 292 |
-| QQQ/1H | 432 | 132 | 300 | 144 | 156 | 276 |
+| QQQ/1H | 432 | 152 | 280 | 164 | 156 | 276 |
 | QQQ/1A | 432 | 124 | 308 | 136 | 0 | 432 |
 | QQQ/3A | 432 | 112 | 320 | 124 | 0 | 432 |
 | QQQ/1Y | 432 | 108 | 324 | 120 | 0 | 432 |
@@ -89,16 +89,16 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | USO/1Y | 432 | 116 | 316 | 128 | 0 | 432 |
 | IBIT/4S | 432 | 0 | 432 | 0 | 168 | 264 |
 | IBIT/1G | 432 | 0 | 432 | 0 | 176 | 256 |
-| IBIT/1H | 432 | 172 | 260 | 196 | 196 | 236 |
-| IBIT/1A | 432 | 172 | 260 | 196 | 0 | 432 |
-| IBIT/3A | 432 | 172 | 260 | 196 | 0 | 432 |
-| IBIT/1Y | 432 | 140 | 292 | 164 | 0 | 432 |
+| IBIT/1H | 432 | 184 | 248 | 196 | 196 | 236 |
+| IBIT/1A | 432 | 184 | 248 | 196 | 0 | 432 |
+| IBIT/3A | 432 | 184 | 248 | 196 | 0 | 432 |
+| IBIT/1Y | 432 | 152 | 280 | 164 | 0 | 432 |
 | ETHA/4S | 432 | 0 | 432 | 0 | 168 | 264 |
 | ETHA/1G | 432 | 0 | 432 | 0 | 168 | 264 |
-| ETHA/1H | 432 | 172 | 260 | 196 | 196 | 236 |
-| ETHA/1A | 432 | 172 | 260 | 196 | 0 | 432 |
-| ETHA/3A | 432 | 164 | 268 | 188 | 0 | 432 |
-| ETHA/1Y | 432 | 140 | 292 | 164 | 0 | 432 |
+| ETHA/1H | 432 | 184 | 248 | 196 | 196 | 236 |
+| ETHA/1A | 432 | 184 | 248 | 196 | 0 | 432 |
+| ETHA/3A | 432 | 176 | 256 | 188 | 0 | 432 |
+| ETHA/1Y | 432 | 152 | 280 | 164 | 0 | 432 |
 
 ## Ayrıntı
 
