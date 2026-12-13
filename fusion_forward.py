@@ -151,14 +151,16 @@ def recover_history(now,root=STATE,price_reader=_prices,limit=4):
     old=read(root/"fusion_outcomes.jsonl")
     path=root/"fusion_strategy_recovery.jsonl"
     past=read(path);done={r["key"] for r in past if r["status"] in ("MEASURED_REFERENCE_ONLY","NO_RISK_ASSET_ENTRY")}
-    counts={}
-    for r in past:counts[r["key"]]=counts.get(r["key"],0)+1
+    counts={};last={}
+    for r in past:
+        counts[r["key"]]=counts.get(r["key"],0)+1
+        last[r["key"]]=max(last.get(r["key"],0),r.get("checked_ts",0))
     pending=[]
     for o in old:
         row=history.get(o["id"])
         if row is None or raw_returns(o) is None:continue
         key=digest({"schema":"CAPITAL_RECOVERY_V1","id":row["id"],"outcome":o})
-        if key not in done:pending.append((counts.get(key,0),o["entry_ts"],key,row,o))
+        if key not in done and int(now.timestamp())-last.get(key,0)>=86400:pending.append((counts.get(key,0),o["entry_ts"],key,row,o))
     pending.sort(key=lambda t:t[:3])
     output=[];epoch=int(now.timestamp())
     for _,_,key,row,o in pending[:limit]:
@@ -169,7 +171,7 @@ def recover_history(now,root=STATE,price_reader=_prices,limit=4):
             receipt=recovery_receipt(row,o,a,c)
         except Exception as exc:
             receipt={"key":key,"id":row["id"],"status":"BLOCKED_SOURCE","reason":type(exc).__name__,"research_only":True}
-        output.append(receipt)
+        output.append({**receipt,"checked_ts":epoch,"attempt":counts.get(key,0)+1})
     # Retry state is append only; no repeated identical blocked receipt bytes.
     seen={digest(r) for r in past}
     append(path,[r for r in output if digest(r) not in seen])
@@ -197,7 +199,14 @@ def settle(now, *, root=STATE, price_reader=_prices):
                 result.append(outcome)
     append(root/"fusion_outcomes.jsonl",result)
     # Separate historical recovery; no change to the original outcome ledger.
-    recover_history(now,root,price_reader)
+    try:
+        status=recover_history(now,root,price_reader)
+    except Exception as exc:
+        status={"status":"ERROR","reason":f"{type(exc).__name__}: {exc}"[:250]}
+    health=root/"fusion_strategy_recovery_health.json"
+    health.parent.mkdir(parents=True,exist_ok=True)
+    temp=health.with_suffix(".tmp")
+    temp.write_text(json.dumps(status,sort_keys=True)+"\n");temp.replace(health)
     return len(result)
 
 
