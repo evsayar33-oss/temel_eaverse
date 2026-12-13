@@ -22,3 +22,24 @@ def test_stream_and_tail_preserve_exact_results(tmp_path):
     path.write_text(" \n\t")
     assert last_record(path) is None
     assert last_record(tmp_path/"absent") is None
+
+
+def test_immutable_compressed_observation_segments(tmp_path):
+    import pytest
+    from storage import append_observation,iter_observations,last_observation
+    legacy=tmp_path/"observations.jsonl"
+    first={"fingerprint":"old","metadata":{"observed_at":"old"}}
+    legacy.write_text(json.dumps(first)+"\n")
+    original=legacy.read_bytes()
+    second={"fingerprint":"positive","cells":[{"payload":"same evidence "*100}]*100}
+    third={"fingerprint":"negative","cells":[{"payload":"other evidence "*100}]*100}
+    a=append_observation(tmp_path,second)
+    b=append_observation(tmp_path,third)
+    assert a.suffix==".gz" and b.suffix==".gz"
+    assert a.stat().st_size<len(json.dumps(second).encode())*.75
+    assert list(iter_observations(tmp_path))==[first,second,third]
+    assert last_observation(tmp_path)==third
+    assert legacy.read_bytes()==original
+    assert a.name.startswith("000000000001-") and b.name.startswith("000000000002-")
+    a.write_bytes(b"corrupt")
+    with pytest.raises((ValueError,OSError,EOFError)):list(iter_observations(tmp_path))
