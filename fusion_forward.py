@@ -118,6 +118,63 @@ def settle_one(row,marks,cash,now):
             "cost_scenarios_bps":list(COSTS)}
 
 
+def recovery_receipt(row,old,marks,cash):
+    """Match the original frozen reference endpoints, never replace an outcome."""
+    key=digest({"schema":"CAPITAL_RECOVERY_V1","id":row["id"],"outcome":old})
+    base={"key":key,"id":row["id"],"original_outcome_sha256":digest(old),"asset":row["asset"],
+          "horizon":row["horizon"],"research_only":True,"untouched_oos":False}
+    if raw_returns(old) is None:return {**base,"status":"BLOCKED_ORIGINAL_OUTCOME"}
+    entry,exit_=old["entry_ts"],old["exit_ts"]
+    endpoints=(marks.get(entry),marks.get(exit_),cash.get(entry),cash.get(exit_))
+    fields=(old["entry_price"],old["exit_price"],old["cash_entry"],old["cash_exit"])
+    if not all(num(x) and x>0 for x in endpoints):return {**base,"status":"BLOCKED_ENDPOINT"}
+    if not all(math.isclose(a,b,rel_tol=1e-8,abs_tol=1e-9) for a,b in zip(endpoints,fields)):
+        return {**base,"status":"BLOCKED_REVISED_ENDPOINT"}
+    ts=sorted(t for t in marks.keys()|cash.keys() if entry<=t<=exit_)
+    if len(ts)<3 or not all(num(marks.get(t)) and marks[t]>0 and num(cash.get(t)) and cash[t]>0 for t in ts):
+        return {**base,"status":"BLOCKED_COMPLETE_PATH"}
+    if any(b-a>(3600 if row["horizon"]=="4S" else 5*86400) for a,b in zip(ts,ts[1:])):
+        return {**base,"status":"BLOCKED_GAP"}
+    # A LONG method owns the risky asset; other directions own cash and
+    # are not short positions. The original decision remains addressable.
+    active=sum(decision(row,rule)==LONG for rule in CATALOGUE)
+    if not active:return {**base,"status":"NO_RISK_ASSET_ENTRY"}
+    values=[marks[t]/marks[entry]-cash[t]/cash[entry] for t in ts]
+    policies=compare_exits(values[:-1],values,.002)
+    return {**base,"status":"MEASURED_REFERENCE_ONLY","active_long_methods":active,
+            "original_nonpositive":values[-1]-.002<=0,
+            "path_sha256":digest([(t,marks[t],cash[t]) for t in ts]),
+            "policies":policies,"not_execution":True}
+
+def recover_history(now,root=STATE,price_reader=_prices,limit=4):
+    history={r["id"]:r for r in read(root/"fusion_decisions.jsonl")}
+    old=read(root/"fusion_outcomes.jsonl")
+    path=root/"fusion_strategy_recovery.jsonl"
+    past=read(path);done={r["key"] for r in past if r["status"] in ("MEASURED_REFERENCE_ONLY","NO_RISK_ASSET_ENTRY")}
+    counts={}
+    for r in past:counts[r["key"]]=counts.get(r["key"],0)+1
+    pending=[]
+    for o in old:
+        row=history.get(o["id"])
+        if row is None or raw_returns(o) is None:continue
+        key=digest({"schema":"CAPITAL_RECOVERY_V1","id":row["id"],"outcome":o})
+        if key not in done:pending.append((counts.get(key,0),o["entry_ts"],key,row,o))
+    pending.sort(key=lambda t:t[:3])
+    output=[];epoch=int(now.timestamp())
+    for _,_,key,row,o in pending[:limit]:
+        interval="1h" if row["horizon"] in ("4S","1G") else "1d"
+        try:
+            a=dict(price_reader(row["asset"],o["entry_ts"]-86400,o["exit_ts"]+86400,interval))
+            c=dict(price_reader("SGOV",o["entry_ts"]-86400,o["exit_ts"]+86400,interval))
+            receipt=recovery_receipt(row,o,a,c)
+        except Exception as exc:
+            receipt={"key":key,"id":row["id"],"status":"BLOCKED_SOURCE","reason":type(exc).__name__,"research_only":True}
+        output.append(receipt)
+    # Retry state is append only; no repeated identical blocked receipt bytes.
+    seen={digest(r) for r in past}
+    append(path,[r for r in output if digest(r) not in seen])
+    return {"inventory":len(pending)+len(done),"processed":len(output),"measured":sum(r["status"]=="MEASURED_REFERENCE_ONLY" for r in output)}
+
 def settle(now, *, root=STATE, price_reader=_prices):
     history=read(root/"fusion_decisions.jsonl")
     old={x["id"] for x in read(root/"fusion_outcomes.jsonl")}
@@ -139,6 +196,8 @@ def settle(now, *, root=STATE, price_reader=_prices):
             if outcome:
                 result.append(outcome)
     append(root/"fusion_outcomes.jsonl",result)
+    # Separate historical recovery; no change to the original outcome ledger.
+    recover_history(now,root,price_reader)
     return len(result)
 
 
