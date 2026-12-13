@@ -1,15 +1,15 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-13T18:47:35.369858+00:00",
+  "observed_at": "2026-12-13T19:58:05.806791+00:00",
   "metrics": {
-    "repository_bytes": 5719040,
+    "repository_bytes": 4940800,
     "cache_bytes": 2942340902,
-    "artifact_bytes": 131349,
-    "artifact_count": 18,
+    "artifact_bytes": 143025,
+    "artifact_count": 19,
     "release_count": 1,
-    "release_asset_bytes": 3867,
-    "recovery_store_largest_tree_bytes": 1568,
-    "recovery_store_max_file_bytes": 890
+    "release_asset_bytes": 7917,
+    "recovery_store_largest_tree_bytes": 3136,
+    "recovery_store_max_file_bytes": 1778
   },
   "alerts": [],
   "errors": [],
@@ -46,6 +46,7 @@
   },
   "archive_candidates": 0,
   "archive_pending": 0,
+  "workflow_repair_receipts": [],
   "workflow_states": {
     ".github/workflows/ci.yml": "active",
     ".github/workflows/critical_incidents.yml": "active",
@@ -155,6 +156,16 @@
         },
         "sha256": "ba5cfb3621cad134fe680ee204eee752b1cc6915438a0ea85e08fb47f435267d"
       },
+      "e949b6f0c820d30b5876a3ea891b4e1cd1ba1a2d": {
+        "rows": [],
+        "recovery": {
+          "bytes": 1568,
+          "files": 2,
+          "max_file_bytes": 890,
+          "compressed_bytes": 678
+        },
+        "sha256": "f0b79d460fe7b895982613d9fc8307675b7d780a80352362f9343c03dd22c739"
+      },
       "f1e4681eb0ee11cb01e41e81b3adda573a2bc725": {
         "rows": [],
         "recovery": {
@@ -194,6 +205,26 @@
           "compressed_bytes": 0
         },
         "sha256": "d8284a15bb04486e44f57248679f3ed7fe0709cdd35f1b2b53c7e5fe5a426a7f"
+      },
+      "35ad8ab31e421a4c5b001104cd896edf34302529": {
+        "rows": [],
+        "recovery": {
+          "bytes": 1568,
+          "files": 2,
+          "max_file_bytes": 890,
+          "compressed_bytes": 678
+        },
+        "sha256": "a14cfe720a695438fa439f62bf86f3a95a501e15f756a40e1b22ef6eda01ae46"
+      },
+      "1383f491808c7e7f2bd1fed84be4931aaeed0c28": {
+        "rows": [],
+        "recovery": {
+          "bytes": 3136,
+          "files": 3,
+          "max_file_bytes": 1778,
+          "compressed_bytes": 1358
+        },
+        "sha256": "a960e7397a1dfc119ebea730c6cca9f4acf562b83ab6c9e68673f9783d244014"
       },
       "fdbe25e8792e7f3bea0e236525425e79c6c464c9": {
         "rows": [],
@@ -304,6 +335,16 @@
           "compressed_bytes": 0
         },
         "sha256": "517ec9e77b672d66825e9ed45c1712b8ccafe68e50522ccfa2d10a1212ba84a3"
+      },
+      "52031ebc669d9f42e181da458e9d9c7ca914ed44": {
+        "rows": [],
+        "recovery": {
+          "bytes": 3136,
+          "files": 3,
+          "max_file_bytes": 1778,
+          "compressed_bytes": 1358
+        },
+        "sha256": "f8dc3888967c9be51bd11da5c9a21753cfc60fad5ae6581d96f20323e0e2e64b"
       },
       "04195e63864a5f862734a82d330768b930cf25ad": {
         "rows": [],
@@ -445,15 +486,15 @@
         },
         "sha256": "f1991a633a0d73689f034c57ee67083e0fb69d519ba8f12b85fe01f37af62c20"
       },
-      "9cca9c7d2a007740b4b7c905478a117360b7e1e7": {
+      "42ebec04a6c20c490c6710bec0c9784ac4bb0324": {
         "rows": [],
         "recovery": {
-          "bytes": 1568,
-          "files": 2,
-          "max_file_bytes": 890,
-          "compressed_bytes": 678
+          "bytes": 3136,
+          "files": 3,
+          "max_file_bytes": 1778,
+          "compressed_bytes": 1358
         },
-        "sha256": "7e520754b2967561ce480e6193d80a3d45d31cfbdb8a9d082c12342e4704225e"
+        "sha256": "68f0673e508761617787181ffa133307244453d64632d6e3f642b3d2ef9ab402"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -485,7 +526,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "355deaac2020293aaf1f08a30a04d7d17c5ffc16": {
+      "f4de3934017ce4e5175510ff5f78fc01cf4831a2": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -493,7 +534,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "621a27e8c9f2f534652ecd4fdc8b5e72d08e4ec8ce4eab172e0ed04e3eb7525e"
+        "sha256": "bc8f7a2a48c145982703e43b6b62034673c5a78d7297d90e132c561adc5e5a7e"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -528,17 +569,38 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 3,
-    "reused": 42,
+    "fetched": 6,
+    "reused": 43,
     "incomplete": 0,
-    "cached_heads": 45
+    "cached_heads": 49
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
-    "max_branch_bytes": 1568,
-    "max_file_bytes": 890,
-    "branches_with_evidence": 9,
+    "max_branch_bytes": 3136,
+    "max_file_bytes": 1778,
+    "branches_with_evidence": 13,
     "largest_branches": [
+      {
+        "branch": "fix/guardian-archive-reconciliation-20261213",
+        "bytes": 3136,
+        "files": 3,
+        "max_file_bytes": 1778,
+        "compressed_bytes": 1358
+      },
+      {
+        "branch": "fix/guardian-verified-repair-20261213",
+        "bytes": 3136,
+        "files": 3,
+        "max_file_bytes": 1778,
+        "compressed_bytes": 1358
+      },
+      {
+        "branch": "main",
+        "bytes": 3136,
+        "files": 3,
+        "max_file_bytes": 1778,
+        "compressed_bytes": 1358
+      },
       {
         "branch": "dependabot/github_actions/actions/checkout-7",
         "bytes": 1568,
@@ -573,27 +635,6 @@
         "files": 2,
         "max_file_bytes": 890,
         "compressed_bytes": 678
-      },
-      {
-        "branch": "fix/guardian-complete-release-capacity-20261213",
-        "bytes": 1568,
-        "files": 2,
-        "max_file_bytes": 890,
-        "compressed_bytes": 678
-      },
-      {
-        "branch": "fix/guardian-restore-coverage-20261213",
-        "bytes": 1568,
-        "files": 2,
-        "max_file_bytes": 890,
-        "compressed_bytes": 678
-      },
-      {
-        "branch": "fix/guardian-self-heal-transport-20261213",
-        "bytes": 1568,
-        "files": 2,
-        "max_file_bytes": 890,
-        "compressed_bytes": 678
       }
     ],
     "basis": "largest current branch tree, not sum of copies or Git history"
@@ -620,14 +661,14 @@
         }
       },
       {
-        "observed_at": "2026-12-13T18:47:35.369858+00:00",
+        "observed_at": "2026-12-13T19:58:05.806791+00:00",
         "metrics": {
-          "repository_bytes": 5719040,
+          "repository_bytes": 4940800,
           "cache_bytes": 2942340902,
-          "artifact_bytes": 131349,
-          "release_asset_bytes": 3867,
-          "recovery_store_largest_tree_bytes": 1568,
-          "recovery_store_max_file_bytes": 890
+          "artifact_bytes": 143025,
+          "release_asset_bytes": 7917,
+          "recovery_store_largest_tree_bytes": 3136,
+          "recovery_store_max_file_bytes": 1778
         }
       }
     ],
@@ -635,7 +676,7 @@
       "artifact_bytes": {
         "samples": 3,
         "intervals": 2,
-        "current_bytes": 131349,
+        "current_bytes": 143025,
         "warning_budget_bytes": 419430400,
         "basis": "INSUFFICIENT_HISTORY"
       },
@@ -649,28 +690,28 @@
       "recovery_store_largest_tree_bytes": {
         "samples": 1,
         "intervals": 0,
-        "current_bytes": 1568,
+        "current_bytes": 3136,
         "warning_budget_bytes": 67108864,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "recovery_store_max_file_bytes": {
         "samples": 1,
         "intervals": 0,
-        "current_bytes": 890,
+        "current_bytes": 1778,
         "warning_budget_bytes": 16777216,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "release_asset_bytes": {
         "samples": 1,
         "intervals": 0,
-        "current_bytes": 3867,
+        "current_bytes": 7917,
         "warning_budget_bytes": null,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "repository_bytes": {
         "samples": 3,
         "intervals": 2,
-        "current_bytes": 5719040,
+        "current_bytes": 4940800,
         "warning_budget_bytes": 734003200,
         "basis": "INSUFFICIENT_HISTORY"
       }
