@@ -1,11 +1,11 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-12T22:45:46.440267+00:00",
+  "observed_at": "2026-12-13T12:46:37.099137+00:00",
   "metrics": {
-    "repository_bytes": 3778560,
-    "cache_bytes": 2889922566,
-    "artifact_bytes": 125749,
-    "artifact_count": 17,
+    "repository_bytes": 4639744,
+    "cache_bytes": 2618633727,
+    "artifact_bytes": 131349,
+    "artifact_count": 18,
     "release_count": 0,
     "release_asset_bytes": 0
   },
@@ -15,15 +15,15 @@
   "archives": [],
   "billing_quota": "unknown: account billing permission required",
   "cache_inventory": {
-    "listed_bytes": 2889922566,
-    "listed_count": 21,
-    "usage_bytes": 2889922566,
+    "listed_bytes": 2618633727,
+    "listed_count": 19,
+    "usage_bytes": 2618633727,
     "difference_bytes": 0,
     "status": "MATCHED",
     "families": {
       "setup-python": {
-        "bytes": 2889922566,
-        "count": 21
+        "bytes": 2618633727,
+        "count": 19
       }
     }
   },
@@ -48,6 +48,7 @@
     ".github/workflows/ci.yml": "active",
     ".github/workflows/critical_incidents.yml": "active",
     ".github/workflows/health.yml": "active",
+    ".github/workflows/native_exit_discovery_ci.yml": "active",
     ".github/workflows/native_research_scope_ci.yml": "active",
     ".github/workflows/native_strategy_research.yml": "active",
     ".github/workflows/observe.yml": "active",
@@ -85,34 +86,43 @@
           "artifact_bytes": 125749,
           "release_asset_bytes": 0
         }
+      },
+      {
+        "observed_at": "2026-12-13T12:46:37.099137+00:00",
+        "metrics": {
+          "repository_bytes": 4639744,
+          "cache_bytes": 2618633727,
+          "artifact_bytes": 131349,
+          "release_asset_bytes": 0
+        }
       }
     ],
     "forecasts": {
       "artifact_bytes": {
-        "samples": 2,
-        "intervals": 1,
-        "current_bytes": 125749,
+        "samples": 3,
+        "intervals": 2,
+        "current_bytes": 131349,
         "warning_budget_bytes": 419430400,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "cache_bytes": {
-        "samples": 2,
-        "intervals": 1,
-        "current_bytes": 2889922566,
+        "samples": 3,
+        "intervals": 2,
+        "current_bytes": 2618633727,
         "warning_budget_bytes": 8589934592,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "release_asset_bytes": {
-        "samples": 2,
-        "intervals": 1,
+        "samples": 3,
+        "intervals": 2,
         "current_bytes": 0,
         "warning_budget_bytes": null,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "repository_bytes": {
-        "samples": 2,
-        "intervals": 1,
-        "current_bytes": 3778560,
+        "samples": 3,
+        "intervals": 2,
+        "current_bytes": 4639744,
         "warning_budget_bytes": 734003200,
         "basis": "INSUFFICIENT_HISTORY"
       }
@@ -149,6 +159,10 @@
       "a9743655be19230d832d9540bcad07bc1a293954": {
         "rows": [],
         "sha256": "5b625a81404dac2a571e1ac26abf341e85efebfe1d586673b96f1a68e880e792"
+      },
+      "27c217cd8761efc298612f42107fed0ea78eda88": {
+        "rows": [],
+        "sha256": "41bb3202172c15fce1ed0c7ffe0a42c2e868fd13dc53628506ccbc4d1a24dd0f"
       },
       "f1e4681eb0ee11cb01e41e81b3adda573a2bc725": {
         "rows": [],
@@ -206,6 +220,10 @@
         "rows": [],
         "sha256": "1225850d88c5166ab539a187117639415d48d4eebccbf91124ceef8339ec0cff"
       },
+      "a2961d3b7064a70f46e25a5db3147fa729feb94f": {
+        "rows": [],
+        "sha256": "8b591d213cecc469e49abf75b9b39b168a352595f98db88e43a428096e0c6934"
+      },
       "ce9e30559deed0369d3cdf23cdc7c3d797ea3ff8": {
         "rows": [],
         "sha256": "a4300318344b2ba6b58a40ed15bb2e131123fe2357369bbc036eb7410f8beb99"
@@ -238,9 +256,9 @@
         "rows": [],
         "sha256": "377b88673926c0cb8fb3babf5affd98bb4cc50b281c92100f1cebdf6761f3b4c"
       },
-      "859f658b50043786a56cc95fb5600967098cc1f3": {
+      "70d232f49f39b469d809d82001933f894d7252ff": {
         "rows": [],
-        "sha256": "03aa61317017a57e056c262de325edb1b5f99836e65d779c178700cac6bde80e"
+        "sha256": "7cfe29016190b53dbc4cf56ea9cce6782e52125db8d52adb10c5f2ee0f99a629"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -254,9 +272,9 @@
         "rows": [],
         "sha256": "1ffd9b52841fd74222041a09f816df67cdd4289523a5ad3cf40439244e42e475"
       },
-      "bf2de3342fd8c76eaa0b4329a9af6cf91d202ec9": {
+      "c8bed5ce83ff8642eecc31c0305ae761de0db211": {
         "rows": [],
-        "sha256": "60e0ec052cc62a61b2aa694a7db3ce9f308fb74d42170516c3cc84ed22e91741"
+        "sha256": "875b0db3059868d301f850a852a997650922419599450a09c4d18dcf77d1b662"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -266,17 +284,17 @@
         "rows": [],
         "sha256": "207b0be86f41089fd93bd4795c56a32bfcc99d131b1b7d638e60b7b125014bdb"
       },
-      "42fa546492f17e24e61f08e5ea75c653a63cf37d": {
+      "9e956da590d741a4aab086ff605825bfb62db11d": {
         "rows": [],
-        "sha256": "d2686dd80f5dd756226ab6f8b7bbcc7d4c92ae66e1411164370381b611a40932"
+        "sha256": "ce6204c73d7870278efe9ea79fd468ebaccabe518ebf762891a4ea565039881d"
       }
     }
   },
   "branch_tree_scan": {
     "fetched": 5,
-    "reused": 32,
+    "reused": 34,
     "incomplete": 0,
-    "cached_heads": 37
+    "cached_heads": 39
   },
   "large_files": [],
   "default_branch_commit_age_days": 0,
