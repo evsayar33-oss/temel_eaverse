@@ -2,13 +2,13 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-13T07:47:26+00:00
+Son gözlem (UTC): 2026-12-13T08:42:00+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 47,716 |
-| Şu anda veri eksik | 105,356 |
+| Şu anda hesaplanabilir | 47,460 |
+| Şu anda veri eksik | 105,612 |
 | En az bir kez hesaplanabilir | 61,514 |
 | İleri fiyat bekliyor | 56,548 |
 | Gerçek fiyatla sonuçlanmış yöntem | 27,650 |
@@ -67,7 +67,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 2126 | 1082 | 1044 | 1088 | 0 | 2126 |
 | GLD/3A | 2126 | 1082 | 1044 | 1088 | 0 | 2126 |
 | GLD/1Y | 2126 | 1080 | 1046 | 1086 | 0 | 2126 |
-| SLV/4S | 2126 | 562 | 1564 | 562 | 568 | 1558 |
+| SLV/4S | 2126 | 306 | 1820 | 562 | 568 | 1558 |
 | SLV/1G | 2126 | 562 | 1564 | 568 | 568 | 1558 |
 | SLV/1H | 2126 | 1082 | 1044 | 1088 | 1088 | 1038 |
 | SLV/1A | 2126 | 1082 | 1044 | 1088 | 0 | 2126 |
