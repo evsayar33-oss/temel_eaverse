@@ -201,3 +201,14 @@ def test_frozen_recovery_checks_original_endpoints():
     assert rec["status"] in ("MEASURED_REFERENCE_ONLY","NO_RISK_ASSET_ENTRY")
     changed=dict(marks);changed[15401]=999
     assert fw.recovery_receipt(r,old,changed,cash)["status"]=="BLOCKED_REVISED_ENDPOINT"
+
+def test_positive_fusion_children_frozen_and_distinct():
+    from fusion_evaluate import evolution_variants
+    from fusion import CATALOGUE
+    parents=[x[0] for x in CATALOGUE if not x[0].startswith("baseline:")][:4]
+    children=evolution_variants(parents)
+    assert len(children)==6
+    assert len({x["id"] for x in children})==6
+    assert all(x["parent"]==parents[0] for x in children)
+    assert evolution_variants(parents)==children
+    assert evolution_variants(parents[:1])==[]
