@@ -1,6 +1,6 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-13T19:58:05.806791+00:00",
+  "observed_at": "2026-12-13T20:20:40.192493+00:00",
   "metrics": {
     "repository_bytes": 4940800,
     "cache_bytes": 2942340902,
@@ -316,6 +316,16 @@
         },
         "sha256": "81e0d12542a68c1e9c53cd57536be2b20cf846f3201c565bc19e360701708b2c"
       },
+      "05197ec7ee4f5c1339e1818172087ae557d73839": {
+        "rows": [],
+        "recovery": {
+          "bytes": 3136,
+          "files": 3,
+          "max_file_bytes": 1778,
+          "compressed_bytes": 1358
+        },
+        "sha256": "403e8d9ae4c7d522c5a571c0e4c1820809ac5c0afd3024bdefa78bedf0b980eb"
+      },
       "dac1ee28410dba2280ec830edfed2410997c4cd3": {
         "rows": [],
         "recovery": {
@@ -486,7 +496,7 @@
         },
         "sha256": "f1991a633a0d73689f034c57ee67083e0fb69d519ba8f12b85fe01f37af62c20"
       },
-      "42ebec04a6c20c490c6710bec0c9784ac4bb0324": {
+      "d1eb34f5d90467c29665c455215bab09a60a8f72": {
         "rows": [],
         "recovery": {
           "bytes": 3136,
@@ -494,7 +504,7 @@
           "max_file_bytes": 1778,
           "compressed_bytes": 1358
         },
-        "sha256": "68f0673e508761617787181ffa133307244453d64632d6e3f642b3d2ef9ab402"
+        "sha256": "fa5909d3553e6e5905ddbaf9d2c117c29232daedfed72df4542d1ca0baf5dd83"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -526,7 +536,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "f4de3934017ce4e5175510ff5f78fc01cf4831a2": {
+      "03fabed5b48f8cc9dafb963e9776e8625affbfb7": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -534,7 +544,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "bc8f7a2a48c145982703e43b6b62034673c5a78d7297d90e132c561adc5e5a7e"
+        "sha256": "89b80ffddc25607a101d71d1a37b55badb269f3c3c8bf702944acd6f9d8f1b0e"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -569,19 +579,26 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 6,
-    "reused": 43,
+    "fetched": 3,
+    "reused": 47,
     "incomplete": 0,
-    "cached_heads": 49
+    "cached_heads": 50
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
     "max_branch_bytes": 3136,
     "max_file_bytes": 1778,
-    "branches_with_evidence": 13,
+    "branches_with_evidence": 14,
     "largest_branches": [
       {
         "branch": "fix/guardian-archive-reconciliation-20261213",
+        "bytes": 3136,
+        "files": 3,
+        "max_file_bytes": 1778,
+        "compressed_bytes": 1358
+      },
+      {
+        "branch": "fix/guardian-restore-fairness-20261213",
         "bytes": 3136,
         "files": 3,
         "max_file_bytes": 1778,
@@ -628,13 +645,6 @@
         "files": 2,
         "max_file_bytes": 890,
         "compressed_bytes": 678
-      },
-      {
-        "branch": "dependabot/pip/streamlit-gte-1.67.0",
-        "bytes": 1568,
-        "files": 2,
-        "max_file_bytes": 890,
-        "compressed_bytes": 678
       }
     ],
     "basis": "largest current branch tree, not sum of copies or Git history"
@@ -661,7 +671,7 @@
         }
       },
       {
-        "observed_at": "2026-12-13T19:58:05.806791+00:00",
+        "observed_at": "2026-12-13T20:20:40.192493+00:00",
         "metrics": {
           "repository_bytes": 4940800,
           "cache_bytes": 2942340902,
