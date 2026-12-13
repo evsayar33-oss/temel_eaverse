@@ -612,7 +612,7 @@ def recovery_tree_stats(tree):
     stats = dict(bytes=0, files=0, max_file_bytes=0, compressed_bytes=0)
     for x in tree:
         p = x.get('path', '')
-        if x.get('type') != 'blob' or not (p.startswith(('recovery-evidence/', 'evidence/native_f1_policy/')) or re.search(r'(?:^|/)fusion_strategy_recovery\.(?:jsonl|jsonl\.gz)$', p)):
+        if x.get('type') != 'blob' or not (p.startswith(('recovery-evidence/', 'state/recovery-evidence/', 'evidence/native_f1_policy/')) or re.search(r'(?:^|/)fusion_strategy_recovery\.(?:jsonl|jsonl\.gz)$', p)):
             continue
         size = x.get('size')
         if type(size) is not int or size < 0:

@@ -147,35 +147,52 @@ def recovery_receipt(row,old,marks,cash):
             "policies":policies,"not_execution":True}
 
 def recover_history(now,root=STATE,price_reader=_prices,limit=4):
+    import recovery_storage as store
     history={r["id"]:r for r in read(root/"fusion_decisions.jsonl")}
     old=read(root/"fusion_outcomes.jsonl")
-    path=root/"fusion_strategy_recovery.jsonl"
-    past=read(path);done={r["key"] for r in past if r["status"] in ("MEASURED_REFERENCE_ONLY","NO_RISK_ASSET_ENTRY")}
-    counts={};last={}
-    for r in past:
-        counts[r["key"]]=counts.get(r["key"],0)+1
-        last[r["key"]]=max(last.get(r["key"],0),r.get("checked_ts",0))
-    pending=[]
+    state=root/"recovery-evidence"
+    capacity=store.inspect(state)
+    index=state/"progress.json"
+    if index.exists():
+        progress=json.loads(index.read_text())
+        if not isinstance(progress,dict):raise ValueError("RECOVERY_PROGRESS_SCHEMA")
+    else:
+        # Legacy append-only evidence remains exactly where it was recorded.
+        progress={}
+        for r in read(root/"fusion_strategy_recovery.jsonl"):
+            k=r["key"];prev=progress.get(k,{})
+            if prev.get("status") in ("MEASURED_REFERENCE_ONLY","NO_RISK_ASSET_ENTRY"):continue
+            progress[k]={"status":r["status"],"attempts":prev.get("attempts",0)+1,
+                         "checked_ts":r.get("checked_ts",0),"legacy":True}
+    done={k for k,v in progress.items() if v["status"] in ("MEASURED_REFERENCE_ONLY","NO_RISK_ASSET_ENTRY")}
+    pending=[];epoch=int(now.timestamp())
     for o in old:
         row=history.get(o["id"])
         if row is None or raw_returns(o) is None:continue
         key=digest({"schema":"CAPITAL_RECOVERY_V1","id":row["id"],"outcome":o})
-        if key not in done and int(now.timestamp())-last.get(key,0)>=86400:pending.append((counts.get(key,0),o["entry_ts"],key,row,o))
+        prev=progress.get(key,{})
+        if key not in done and epoch-prev.get("checked_ts",0)>=86400:
+            pending.append((prev.get("attempts",0),o["entry_ts"],key,row,o))
     pending.sort(key=lambda t:t[:3])
-    output=[];epoch=int(now.timestamp())
-    for _,_,key,row,o in pending[:limit]:
-        interval="1h" if row["horizon"] in ("4S","1G") else "1d"
-        try:
-            a=dict(price_reader(row["asset"],o["entry_ts"]-86400,o["exit_ts"]+86400,interval))
-            c=dict(price_reader("SGOV",o["entry_ts"]-86400,o["exit_ts"]+86400,interval))
-            receipt=recovery_receipt(row,o,a,c)
-        except Exception as exc:
-            receipt={"key":key,"id":row["id"],"status":"BLOCKED_SOURCE","reason":type(exc).__name__,"research_only":True}
-        output.append({**receipt,"checked_ts":epoch,"attempt":counts.get(key,0)+1})
-    # Retry state is append only; no repeated identical blocked receipt bytes.
-    seen={digest(r) for r in past}
-    append(path,[r for r in output if digest(r) not in seen])
-    return {"inventory":len(pending)+len(done),"processed":len(output),"measured":sum(r["status"]=="MEASURED_REFERENCE_ONLY" for r in output)}
+    output=[];added=raw=0
+    if capacity["status"]!="DEFERRED_STORAGE":
+        for _,_,key,row,o in pending[:min(limit,1) if capacity["status"]=="THROTTLED_STORAGE" else limit]:
+            interval="1h" if row["horizon"] in ("4S","1G") else "1d"
+            try:
+                a=dict(price_reader(row["asset"],o["entry_ts"]-86400,o["exit_ts"]+86400,interval))
+                c=dict(price_reader("SGOV",o["entry_ts"]-86400,o["exit_ts"]+86400,interval))
+                receipt=recovery_receipt(row,o,a,c)
+            except Exception as exc:
+                receipt={"key":key,"id":row["id"],"status":"BLOCKED_SOURCE","reason":type(exc).__name__,"research_only":True}
+            saved=store.preserve(state,key,receipt)
+            raw+=saved["raw_bytes"];added+=saved["added_bytes"]
+            progress[key]={"status":receipt["status"],"checked_ts":epoch,
+                           "attempts":progress.get(key,{}).get("attempts",0)+1,"receipt_sha":saved["receipt_sha"]}
+            output.append(receipt)
+        store.write_json(index,progress)
+    return {"inventory":len(pending)+len(done),"processed":len(output),
+            "measured":sum(r["status"]=="MEASURED_REFERENCE_ONLY" for r in output),
+            "storage":{**capacity,"raw_receipt_bytes":raw,"added_compressed_bytes":added}}
 
 def settle(now, *, root=STATE, price_reader=_prices):
     history=read(root/"fusion_decisions.jsonl")
