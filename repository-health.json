@@ -1,6 +1,6 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-13T18:20:37.811175+00:00",
+  "observed_at": "2026-12-13T18:47:35.369858+00:00",
   "metrics": {
     "repository_bytes": 5719040,
     "cache_bytes": 2942340902,
@@ -285,6 +285,16 @@
         },
         "sha256": "81e0d12542a68c1e9c53cd57536be2b20cf846f3201c565bc19e360701708b2c"
       },
+      "dac1ee28410dba2280ec830edfed2410997c4cd3": {
+        "rows": [],
+        "recovery": {
+          "bytes": 1568,
+          "files": 2,
+          "max_file_bytes": 890,
+          "compressed_bytes": 678
+        },
+        "sha256": "fe8421a533abb3fff96d33f7baf2089072d1361955e6c7b773ff7ed13a696562"
+      },
       "15d51c7aaac514abb5223326a7ea486b132dc2ab": {
         "rows": [],
         "recovery": {
@@ -435,7 +445,7 @@
         },
         "sha256": "f1991a633a0d73689f034c57ee67083e0fb69d519ba8f12b85fe01f37af62c20"
       },
-      "61dba3d7e4aae5f5d3f781536e3b38f597b36148": {
+      "9cca9c7d2a007740b4b7c905478a117360b7e1e7": {
         "rows": [],
         "recovery": {
           "bytes": 1568,
@@ -443,7 +453,7 @@
           "max_file_bytes": 890,
           "compressed_bytes": 678
         },
-        "sha256": "e0bb673bfed6f11ad4c319a03840e3b672880f96595b2cc1743cbe61d1b8637b"
+        "sha256": "7e520754b2967561ce480e6193d80a3d45d31cfbdb8a9d082c12342e4704225e"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -475,7 +485,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "13415f968592e62feacc1616bc73d8d64083a050": {
+      "355deaac2020293aaf1f08a30a04d7d17c5ffc16": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -483,7 +493,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "2685833626e63049d8f08f1f6bc2a958fbe9a7ddaee250d9be3a17da2f1baeef"
+        "sha256": "621a27e8c9f2f534652ecd4fdc8b5e72d08e4ec8ce4eab172e0ed04e3eb7525e"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -519,15 +529,15 @@
   },
   "branch_tree_scan": {
     "fetched": 3,
-    "reused": 41,
+    "reused": 42,
     "incomplete": 0,
-    "cached_heads": 44
+    "cached_heads": 45
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
     "max_branch_bytes": 1568,
     "max_file_bytes": 890,
-    "branches_with_evidence": 8,
+    "branches_with_evidence": 9,
     "largest_branches": [
       {
         "branch": "dependabot/github_actions/actions/checkout-7",
@@ -579,7 +589,7 @@
         "compressed_bytes": 678
       },
       {
-        "branch": "main",
+        "branch": "fix/guardian-self-heal-transport-20261213",
         "bytes": 1568,
         "files": 2,
         "max_file_bytes": 890,
@@ -610,7 +620,7 @@
         }
       },
       {
-        "observed_at": "2026-12-13T18:20:37.811175+00:00",
+        "observed_at": "2026-12-13T18:47:35.369858+00:00",
         "metrics": {
           "repository_bytes": 5719040,
           "cache_bytes": 2942340902,
