@@ -14,6 +14,7 @@ import os
 
 from fusion import VERSION, digest, stamp, num, COSTS, CATALOGUE, decision, LONG, MISSING
 from forward import _prices
+from exit_policy_research import compare as compare_exits
 
 STATE=Path("state")
 SCHEMA="CAPITAL_FUSION_FORWARD_V1"
@@ -101,7 +102,16 @@ def settle_one(row,marks,cash,now):
         if now<expiry:return None
         return {"id":row["id"],"schema":SCHEMA,"status":"UNPRICEABLE","observed_ts":start,
                 "asset":row["asset"],"horizon":h,"reason":"NO_MATCHED_OPEN_WINDOW"}
+    # New settlement receipt only: preserve the original endpoint and decision.
+    visible=sorted(t for t in marks.keys() | cash.keys() if entry<=t<=exit_)
+    exit_study={"status":"MISSING_OR_SHORT_PATH"}
+    if len(visible)>=3 and all(t in marks and t in cash and num(marks[t]) and marks[t]>0 and num(cash[t]) and cash[t]>0 for t in visible):
+        if all(b-a<=(3600 if h=="4S" else 5*86400) for a,b in zip(visible,visible[1:])):
+            values=[marks[t]/marks[entry]-cash[t]/cash[entry] for t in visible]
+            result=compare_exits(values[:-1],values,.002)
+            exit_study={"status":"MEASURED_REFERENCE_ONLY","roundtrip_cost_bps":20,"policies":result}
     return {"id":row["id"],"schema":SCHEMA,"status":"SETTLED_REFERENCE",
+            "exit_path_research":exit_study,
             "observed_ts":start,"asset":row["asset"],"horizon":h,
             "entry_ts":entry,"exit_ts":exit_,"entry_price":marks[entry],"exit_price":marks[exit_],
             "cash_entry":cash[entry],"cash_exit":cash[exit_],"price_source":"YAHOO_CHART_MATCHED_OPEN_REFERENCE",

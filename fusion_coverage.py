@@ -19,6 +19,7 @@ from config import ASSETS, HORIZONS
 from fusion import CATALOGUE, FAMILIES, VARIANTS, VERSION, COSTS, LONG, MISSING, decision, digest
 from fusion_forward import SCHEMA, add_horizon, settle_one, raw_returns
 from forward import _prices
+from exit_policy_research import add as add_exits, report as exit_report
 
 ROOT = Path("state/coverage_forward")
 METHODS = tuple(r[0] for r in CATALOGUE)
@@ -177,6 +178,9 @@ def apply(state, event,lane=DEFAULT):
                 raise ValueError("Nonterminal outcome")
             if outcome["status"]=="SETTLED_REFERENCE" and raw_returns(outcome) is None:
                 raise ValueError("Invalid price reference")
+            diagnostic=outcome.get("exit_path_research",{})
+            if mask(r["longs"]) and diagnostic.get("status")=="MEASURED_REFERENCE_ONLY":
+                add_exits(t.setdefault("exit_reference_totals",{}),"risk_asset_vs_cash",diagnostic["policies"])
             t["groups"] = update_groups(t["groups"], mask(r["rules"]), mask(r["longs"]), outcome)
             t["pending"].remove(r)
     else:
@@ -297,6 +301,7 @@ def summary(state):
                        "pending":pending.bit_count(),"tested":tested,"never_tested":method_count-tested,
                        "only_unpriceable":failed,"priced_method_windows":priced_samples,
                        "observations":t["observations"],
+                       "exit_reference_study":exit_report(t.get("exit_reference_totals",{})),
                        "missing_factors":[k for k,v in zip(FAMILIES+VARIANTS,t["code"]) if v=="?"]})
     return result
 
