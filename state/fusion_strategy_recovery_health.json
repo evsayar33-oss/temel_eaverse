@@ -1,0 +1,1 @@
+{"inventory": 462, "measured": 4, "processed": 4, "storage": {"added_compressed_bytes": 2445, "bytes": 0, "files": 0, "free_bytes": 92440645632, "hard_bytes": 134217728, "raw_receipt_bytes": 9838, "reserve_bytes": 15499367219, "soft_bytes": 67108864, "status": "READY", "write_room_bytes": 134217728}}
