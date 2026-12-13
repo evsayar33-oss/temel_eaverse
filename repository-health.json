@@ -1,6 +1,6 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-13T17:57:16.018870+00:00",
+  "observed_at": "2026-12-13T18:20:37.811175+00:00",
   "metrics": {
     "repository_bytes": 5719040,
     "cache_bytes": 2942340902,
@@ -275,6 +275,16 @@
         },
         "sha256": "ad9152ab629ea7d3c189fc1ae9b6596b142ef4ed27d7c313fae234a291019cde"
       },
+      "bfaf9c9822b2cdc026fd60e08a39f2c945e5639f": {
+        "rows": [],
+        "recovery": {
+          "bytes": 1568,
+          "files": 2,
+          "max_file_bytes": 890,
+          "compressed_bytes": 678
+        },
+        "sha256": "81e0d12542a68c1e9c53cd57536be2b20cf846f3201c565bc19e360701708b2c"
+      },
       "15d51c7aaac514abb5223326a7ea486b132dc2ab": {
         "rows": [],
         "recovery": {
@@ -425,7 +435,7 @@
         },
         "sha256": "f1991a633a0d73689f034c57ee67083e0fb69d519ba8f12b85fe01f37af62c20"
       },
-      "6ca601dab0d63e6d8cffdea38cdd5771d75c66c6": {
+      "61dba3d7e4aae5f5d3f781536e3b38f597b36148": {
         "rows": [],
         "recovery": {
           "bytes": 1568,
@@ -433,7 +443,7 @@
           "max_file_bytes": 890,
           "compressed_bytes": 678
         },
-        "sha256": "25c0109fc63459ca36b272690e3633d411081321239b856d894b5ef8db1b2133"
+        "sha256": "e0bb673bfed6f11ad4c319a03840e3b672880f96595b2cc1743cbe61d1b8637b"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -465,7 +475,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "b4f33fa6b9bf49ea4684289f33a52e5849332786": {
+      "13415f968592e62feacc1616bc73d8d64083a050": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -473,7 +483,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "8f15b4af2352c3758bb205dbe89d4afa36263a4e1e24e0cd141234bf09a55aa6"
+        "sha256": "2685833626e63049d8f08f1f6bc2a958fbe9a7ddaee250d9be3a17da2f1baeef"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -508,16 +518,16 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 8,
-    "reused": 35,
+    "fetched": 3,
+    "reused": 41,
     "incomplete": 0,
-    "cached_heads": 43
+    "cached_heads": 44
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
     "max_branch_bytes": 1568,
     "max_file_bytes": 890,
-    "branches_with_evidence": 7,
+    "branches_with_evidence": 8,
     "largest_branches": [
       {
         "branch": "dependabot/github_actions/actions/checkout-7",
@@ -562,6 +572,13 @@
         "compressed_bytes": 678
       },
       {
+        "branch": "fix/guardian-restore-coverage-20261213",
+        "bytes": 1568,
+        "files": 2,
+        "max_file_bytes": 890,
+        "compressed_bytes": 678
+      },
+      {
         "branch": "main",
         "bytes": 1568,
         "files": 2,
@@ -593,7 +610,7 @@
         }
       },
       {
-        "observed_at": "2026-12-13T17:57:16.018870+00:00",
+        "observed_at": "2026-12-13T18:20:37.811175+00:00",
         "metrics": {
           "repository_bytes": 5719040,
           "cache_bytes": 2942340902,
