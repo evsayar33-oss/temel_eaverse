@@ -190,3 +190,14 @@ def test_normal_cost_continues_using_one_existing_future_id_despite_stress_loss(
     invalid={**receipt,"superlab":{**receipt["superlab"],"cohort":["baseline:cash"]}}
     assert ev.normal_cost_followthrough(invalid,before,[later],{})["status"]=="INDEPENDENT_REVIEW_PENDING"
     assert ev.normal_cost_followthrough(receipt|{"stress":{"20":{"n":25,"mean_excess":0}}},before,[later],{}) is None
+
+
+def test_frozen_recovery_checks_original_endpoints():
+    import fusion_forward as fw
+    r=row(1,1);r["observed_ts"]=1000;r["horizon"]="4S"
+    marks={1001+i*3600:100+i for i in range(5)};cash={k:100 for k in marks}
+    old=fw.settle_one(r,marks,cash,16000)
+    rec=fw.recovery_receipt(r,old,marks,cash)
+    assert rec["status"] in ("MEASURED_REFERENCE_ONLY","NO_RISK_ASSET_ENTRY")
+    changed=dict(marks);changed[15401]=999
+    assert fw.recovery_receipt(r,old,changed,cash)["status"]=="BLOCKED_REVISED_ENDPOINT"
