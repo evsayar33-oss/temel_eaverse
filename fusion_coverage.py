@@ -321,6 +321,9 @@ def method_details(state, key,lane=DEFAULT):
         bit=1<<i
         details.append({"method":name,"available_now":bool(current&bit),"ever_available":bool(ever&bit),
                         "pending":bool(pending&bit),"priced_windows":n,"unpriceable_windows":bad,
+                        "risk_asset_reference_windows":long_n,
+                        "risk_asset_reference_fraction":long_n/n if n else None,
+                        "cash_reference_windows":n-long_n,
                         "missing_factors":[k for k in keys if k in missing],
                         "mean_excess_by_cost_bps":{str(c):(gross-long_n*c/10000)/n if n else None for c in COSTS}})
     return details
