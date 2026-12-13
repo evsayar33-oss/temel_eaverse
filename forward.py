@@ -141,22 +141,14 @@ def _settled(record: dict[str, Any], now: datetime, existing=None, cache=None) -
 
 
 def settle_forward() -> int:
-    observations = STATE_DIR / "observations.jsonl"
+    from storage import iter_records,iter_observations
     ledger = STATE_DIR / "forward_ledger.jsonl"
-    if not observations.exists():
-        return 0
-    existing = set()
-    if ledger.exists():
-        for line in ledger.read_text().splitlines():
-            if line.strip():
-                existing.add(json.loads(line).get("observation_id"))
+    existing = {row.get("observation_id") for row in iter_records(ledger)}
     added = 0
     now = datetime.now(timezone.utc)
     cache = {}
-    for line in observations.read_text().splitlines():
-        if not line.strip():
-            continue
-        for result in _settled(json.loads(line), now, existing, cache):
+    for record in iter_observations(STATE_DIR):
+        for result in _settled(record, now, existing, cache):
             if result["observation_id"] in existing:
                 continue
             with ledger.open("a") as handle:
