@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'fusion*.py'
+      - 'recovery_storage.py'
+      - 'recovery_cold.py'
       - 'archive_replay.py'
       - 'engine.py'
       - 'run.py'
@@ -77,11 +79,23 @@ jobs:
           cache-dependency-path: pyproject.toml
       - run: pip install -e .
       - run: python run.py --radar-dir .inputs/radar --exporter-dir .inputs/exporter --tier-dir .inputs/tier --superlab-dir .inputs/superlab --regime-audit-dir .inputs/regime-audit
+      - name: Seal new recovery payloads only after verified release readback
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if test -d state/recovery-evidence; then
+            python -m recovery_cold --state state/recovery-evidence --worktree .
+          fi
       - name: Persist new observation only when changed
         run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           git add state/latest.json STATUS.md COVERAGE.md
+          if test -d state/recovery-evidence; then git add state/recovery-evidence; fi
+          for file in state/fusion_strategy_recovery.jsonl state/fusion_strategy_recovery_health.json; do
+            if test -f "$file"; then git add "$file"; fi
+          done
           if test -d state/coverage_forward; then git add state/coverage_forward; fi
           if test -d state/coverage_cross_v1; then git add state/coverage_cross_v1 COVERAGE_CROSS.md; fi
           if test -d state/coverage_native_etf_v1; then git add state/coverage_native_etf_v1; fi
