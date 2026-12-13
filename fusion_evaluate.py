@@ -62,6 +62,36 @@ def aligned(rows,outcomes):
     return selected
 
 
+def evolution_variants(parent_ids):
+    """Preregister combinations of positive training parents, not holdout winners."""
+    variants=[]
+    parents=list(dict.fromkeys(parent_ids))
+    if not parents:return variants
+    anchor=parents[0]
+    for partner in parents[1:]:
+        for op in ("both_long","either_long"):
+            spec={"parent":anchor,"partner":partner,"operator":op,"version":"FUSION_EVOLUTION_V1"}
+            variants.append({**spec,"id":digest(spec)})
+    return variants
+
+
+def evolution_measure(spec,windows,cost):
+    values=[];active=0
+    for r,o in windows:
+        if not o:continue
+        raw=raw_returns(o)
+        if raw is None:continue
+        a,b=(decision(r,RULES[spec[k]]) for k in ("parent","partner"))
+        if MISSING in (a,b):continue
+        if spec["operator"]=="both_long":long=a==b==LONG
+        elif spec["operator"]=="either_long":long=LONG in (a,b)
+        else:raise ValueError("unregistered fusion evolution operator")
+        asset,cash=raw
+        values.append(asset-cost/10000-cash if long else 0.)
+        active+=int(long)
+    return {"n":len(values),"active":active,"mean_excess":mean(values) if values else None}
+
+
 def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
     now=now or datetime.now(timezone.utc)
     pairs=aligned(rows,outcomes)
@@ -105,6 +135,10 @@ def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
               "train_offset":offset,"train_scores":len(scores),"train_same_window_methods":matched,"train_computable_methods":measured,"train_mean_excess":scores[0][0],
               "locked_at":int(now.timestamp()),"trial_count":len(CATALOGUE),
               "cohort_ids":[x[1] for x in scores[:16]],"lock_sha":None}
+        # Separate experimental children, locked before any future holdout.
+        # Original rule, catalogue and independent statistical gate unchanged.
+        lock["evolution"]=[{**v,"development":evolution_measure(v,train,20)}
+                           for v in evolution_variants(lock["cohort_ids"])]
         lock["lock_sha"]=digest({k:v for k,v in lock.items() if k!="lock_sha"})
     elif lock.get("lock_sha")!=digest({k:v for k,v in lock.items() if k!="lock_sha"}):
         raise ValueError("Invalid training lock")
@@ -116,6 +150,13 @@ def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
     report["candidate"]=rule[0];report["training_lock"]=lock
     hold=[(r,o) for r,o in settled[offset+MIN_TRAIN:] if r["observed_ts"]>lock["locked_at"]][:MIN_TEST]
     report["holdout_windows"]=len(hold)
+    if "evolution" in lock:
+        children=lock["evolution"]
+        report["positive_evolution"]={"status":"FORWARD_PENDING" if len(hold)<MIN_TEST else "MEASURED_RESEARCH_ONLY",
+            "registered":len(children),"lock_sha":lock["lock_sha"],"research_only":True,
+            "trade_authorized":False,"shared_parent_holdout":True,
+            "results":{v["id"]:{"definition":v,"cost_stress":{str(c):evolution_measure(v,hold,c) for c in COSTS}}
+                       for v in children} if len(hold)>=MIN_TEST else {}}
     if len(hold)<MIN_TEST:return report,lock
     controls={};stress={}
     for cost in COSTS:
