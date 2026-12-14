@@ -2,15 +2,15 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-14T09:13:09+00:00
+Son gözlem (UTC): 2026-12-14T11:58:20+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 55,678 |
-| Şu anda veri eksik | 97,394 |
+| Şu anda hesaplanabilir | 56,214 |
+| Şu anda veri eksik | 96,858 |
 | En az bir kez hesaplanabilir | 61,514 |
-| İleri fiyat bekliyor | 57,318 |
+| İleri fiyat bekliyor | 57,854 |
 | Gerçek fiyatla sonuçlanmış yöntem | 27,650 |
 | Henüz fiyatlı sonucu olmayan | 125,422 |
 | Yalnız fiyatlanamayan pencere | 0 |
@@ -79,8 +79,8 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | CPER/1A | 2126 | 168 | 1958 | 302 | 0 | 2126 |
 | CPER/3A | 2126 | 168 | 1958 | 302 | 0 | 2126 |
 | CPER/1Y | 2126 | 166 | 1960 | 300 | 0 | 2126 |
-| USO/4S | 2126 | 294 | 1832 | 294 | 568 | 1558 |
-| USO/1G | 2126 | 294 | 1832 | 300 | 568 | 1558 |
+| USO/4S | 2126 | 562 | 1564 | 562 | 568 | 1558 |
+| USO/1G | 2126 | 562 | 1564 | 568 | 568 | 1558 |
 | USO/1H | 2126 | 2096 | 30 | 2102 | 2098 | 28 |
 | USO/1A | 2126 | 296 | 1830 | 302 | 0 | 2126 |
 | USO/3A | 2126 | 296 | 1830 | 302 | 0 | 2126 |

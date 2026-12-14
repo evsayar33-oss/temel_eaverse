@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-14T09:13:09.764113+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-14T11:58:20.430748+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -13,8 +13,8 @@
 |---|---:|
 | Varlık × vade hücresi | 72 |
 | Kayıtlı sonlu araştırma yöntemi | 2.126 |
-| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 55.678 / 153.072 (%36,4) |
-| Bu gözlemde hesaplanamayan eşleşme | 97.394 |
+| Bu gözlemde hesaplanabilir yöntem-hücre eşleşmesi | 56.214 / 153.072 (%36,7) |
+| Bu gözlemde hesaplanamayan eşleşme | 96.858 |
 | Geçmiş arşiv kararları | 737 |
 | Fiyatla eşleşen geçmiş pencere (örtüşme dahil) | 627 |
 | Örtüşmeyen fiyatlı geçmiş pencere | 231 |
@@ -30,8 +30,8 @@
 
 | Vade | Hesaplanabilir / kayıtlı eşleşme | Geçmiş fiyatlı pencere (örtüşmeyen) | Geçmiş yöntem sonucu | İleri çalışma | İleri fiyatlı pencere |
 |---|---:|---:|---:|---:|---:|
-| 4 saat | 3.780 / 25.512 | 143 | 5.984 | 11 | 99 |
-| 1 gün | 4.036 / 25.512 | 77 | 5.206 | 11 | 44 |
+| 4 saat | 4.048 / 25.512 | 143 | 5.984 | 11 | 99 |
+| 1 gün | 4.304 / 25.512 | 77 | 5.206 | 11 | 44 |
 | 1 hafta | 14.614 / 25.512 | 11 | 1.210 | 11 | 11 |
 | 1 ay | 12.040 / 25.512 | 0 | 0 | 11 | 0 |
 | 3 ay | 11.906 / 25.512 | 0 | 0 | 11 | 0 |
@@ -54,7 +54,7 @@
 | Analiz ailesi | Faktör bulunan hücre | Faktör bulunmayan hücre |
 |---|---:|---:|
 | Sermaye akışı | 63 | 9 |
-| İstatistik | 56 | 16 |
+| İstatistik | 58 | 14 |
 | Likidite | 72 | 0 |
 | Makro | 72 | 0 |
 | Pozisyon | 53 | 19 |
@@ -68,9 +68,9 @@
 | Kaynak | Alınan kaydın zamanı |
 |---|---|
 | adaptive | 2026-12-13T19:19:24.655490+00:00 |
-| macro | 2026-12-13T22:42:31.685737+00:00 |
+| macro | 2026-12-14T11:15:52.306474+00:00 |
 | native | 2026-12-13T19:19:24.655490+00:00 |
-| rotation | 2026-12-13T22:42:43.769172+00:00 |
+| rotation | 2026-12-14T11:16:04.534164+00:00 |
 
 ## 4. İleri test ve aday durumu
 
