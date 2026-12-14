@@ -65,6 +65,26 @@ def current_signal(method_id: str, flow_percentile: Any, pressure: Any, tier_hit
     raise KeyError(method_id)
 
 
+def nonoverlapping_validation_sample(rows):
+    """Outcome-blind interval scheduling across ALL assets and horizons.
+
+    One price path cannot count as many independent trials merely because
+    it is represented by multiple instruments or horizon labels. Preserve
+    the raw per-track outcomes in diagnostics; use maximum nonoverlapping
+    chronological windows for the statistical gate. Temporal separation
+    is necessary but does not prove independence.
+    """
+    result = []
+    last = -1
+    for row in sorted(rows, key=lambda r: (r["exit_ts"], r["entry_ts"],
+                    str(r["asset"]), str(r["horizon"]), str(r["observation_id"]))):
+        if row["entry_ts"] <= last:
+            continue
+        result.append(row)
+        last = row["exit_ts"]
+    return result
+
+
 def compare_methods(records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
     """Rank only methods with a locked, sufficient forward sample.
 
@@ -82,9 +102,8 @@ def compare_methods(records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
         counts[mid]+=1
         if (r.get("qualification_version") == QUALIFICATION_VERSION
             and r.get("signal") == "LONG_CANDIDATE"
-            and isinstance(r.get("net_excess_return"), (int, float))
-            and math.isfinite(r["net_excess_return"])
-            and isinstance(r.get("entry_ts"), int) and isinstance(r.get("exit_ts"), int)
+            and _num(r.get("net_excess_return")) is not None
+            and type(r.get("entry_ts")) is int and type(r.get("exit_ts")) is int
             and r["entry_ts"] < r["exit_ts"] and r.get("asset") and r.get("horizon")):
             groups[mid].append(r)
     results = []
@@ -99,11 +118,13 @@ def compare_methods(records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
             valid.append(r)
             seen.add(oid)
             last_exit[track] = r["exit_ts"]
-        coverage = min((float(r.get("coverage", 0)) for r in valid), default=0.0)
-        metrics = validation_metrics(valid, len(METHODS))
-        gate, failures = validation_gate(metrics, len(valid), coverage)
+        coverage = min((_num(r.get("coverage")) if _num(r.get("coverage")) is not None
+                        and 0 <= r["coverage"] <= 1 else 0.0 for r in valid), default=0.0)
+        statistical = nonoverlapping_validation_sample(valid)
+        metrics = validation_metrics(statistical, len(METHODS))
+        gate, failures = validation_gate(metrics, len(statistical), coverage)
         mean_bps = metrics.get("mean_excess_bps")
-        if not valid or len(valid) < MIN_OBSERVATIONS:
+        if not statistical or len(statistical) < MIN_OBSERVATIONS or mean_bps is None:
             status = "PENDING · ileri örnek yetersiz"
         elif mean_bps <= 0:
             status = "ELENEN · maliyet sonrası avantaj yok"
@@ -113,6 +134,10 @@ def compare_methods(records: Iterable[dict[str, Any]]) -> list[dict[str, Any]]:
             status = "PENDING · " + "; ".join(failures)
         results.append({
             **asdict(spec), "observations": len(valid), "coverage": coverage,
+            "nonoverlapping_validation_observations": len(statistical),
+            "concurrent_windows_excluded_from_statistics": len(valid)-len(statistical),
+            "selection_scope": "EXPLORATORY_FORWARD_RANKING_NOT_UNTOUCHED_CONFIRMATION",
+            "trade_authorized": False,
             "archived_or_overlapping_records": counts[spec.method_id] - len(valid),
             "mean_excess_bps": round(mean_bps, 4) if mean_bps is not None else None,
             "status": status, "selected": False, "validation": metrics,
