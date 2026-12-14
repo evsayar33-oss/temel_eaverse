@@ -1,6 +1,6 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-14T11:33:32.396729+00:00",
+  "observed_at": "2026-12-14T11:58:04.619908+00:00",
   "metrics": {
     "repository_bytes": 5920768,
     "cache_bytes": 2942340902,
@@ -463,6 +463,26 @@
         },
         "sha256": "689ffabbe599ab11545c076651ed841f961a59da64b31b8ea46578f0fda90b79"
       },
+      "dc68d3658a441307f983614ae81d59dfde9e7348": {
+        "rows": [],
+        "recovery": {
+          "bytes": 7826,
+          "files": 6,
+          "max_file_bytes": 4443,
+          "compressed_bytes": 3383
+        },
+        "sha256": "978ffb46c4b09079171e6394fae09fc606f600170b6498dddf9a088c760610eb"
+      },
+      "398628787c13adf12b2a10d54b291f1b424e8568": {
+        "rows": [],
+        "recovery": {
+          "bytes": 7826,
+          "files": 6,
+          "max_file_bytes": 4443,
+          "compressed_bytes": 3383
+        },
+        "sha256": "0e409ba7bed325dc844022b83cacd3ae2ad84d150cecd035443f88e36c289a95"
+      },
       "3ce743341bf4dd16b57822455a90663b17d0a23a": {
         "rows": [],
         "recovery": {
@@ -553,7 +573,7 @@
         },
         "sha256": "f1991a633a0d73689f034c57ee67083e0fb69d519ba8f12b85fe01f37af62c20"
       },
-      "a48a0d27f8b98234a198bde63a0f79a885e9bfd0": {
+      "25221dc33224cb3caf12146fd6723710cf42fe1e": {
         "rows": [],
         "recovery": {
           "bytes": 7826,
@@ -561,7 +581,7 @@
           "max_file_bytes": 4443,
           "compressed_bytes": 3383
         },
-        "sha256": "f7b78a05bc784fdaebb3e4d492bb988521d38ca8ec58e8d987155337b303c09c"
+        "sha256": "cf1086b8a8991e1444afbe3f3370bce982f884d78dc8974c36141149d8e1cf92"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -593,7 +613,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "ab21036de2c514efd8c739ddaa420a70c4e5e0e0": {
+      "6a432171ff07ca1385e4ffafe302cf3ce82a5155": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -601,7 +621,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "f81ebf0b1005b2b5c1f6fb1a3fbbc5e7ef8321dc581c3aac940c654c5e2acce9"
+        "sha256": "a2b5574eafdc95ed6cd425f23a8c9708d1871cee254429daa7653543c17c5fbf"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -636,19 +656,33 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 3,
-    "reused": 52,
+    "fetched": 4,
+    "reused": 53,
     "incomplete": 0,
-    "cached_heads": 55
+    "cached_heads": 57
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
     "max_branch_bytes": 7826,
     "max_file_bytes": 4443,
-    "branches_with_evidence": 19,
+    "branches_with_evidence": 21,
     "largest_branches": [
       {
         "branch": "fix/guardian-byte-deadlines-20261214",
+        "bytes": 7826,
+        "files": 6,
+        "max_file_bytes": 4443,
+        "compressed_bytes": 3383
+      },
+      {
+        "branch": "fix/peer-agreement-fusion-20261214",
+        "bytes": 7826,
+        "files": 6,
+        "max_file_bytes": 4443,
+        "compressed_bytes": 3383
+      },
+      {
+        "branch": "fix/peer-publisher-agreement-20261214",
         "bytes": 7826,
         "files": 6,
         "max_file_bytes": 4443,
@@ -688,20 +722,6 @@
         "files": 3,
         "max_file_bytes": 1778,
         "compressed_bytes": 1358
-      },
-      {
-        "branch": "fix/guardian-restore-fairness-20261213",
-        "bytes": 3136,
-        "files": 3,
-        "max_file_bytes": 1778,
-        "compressed_bytes": 1358
-      },
-      {
-        "branch": "fix/guardian-verified-repair-20261213",
-        "bytes": 3136,
-        "files": 3,
-        "max_file_bytes": 1778,
-        "compressed_bytes": 1358
       }
     ],
     "basis": "largest current branch tree, not sum of copies or Git history"
@@ -714,7 +734,7 @@
     "source_path": "state/latest.json",
     "receipt_pin": "b63352c07fdf5eba69acb098792a758be4b4d722",
     "observed_at": "2026-12-14T09:13:09.764113+00:00",
-    "age_hours": 2.34,
+    "age_hours": 2.75,
     "freshness_budget_hours": 12,
     "source_counts": {
       "metadata.observable_cells": 72,
@@ -728,13 +748,13 @@
     "source_failure": false,
     "research_effectiveness_verified": false,
     "trade_authorized": false,
-    "publication_progress": "NEW_RECEIPT",
+    "publication_progress": "UNCHANGED_RECEIPT",
     "counter_deltas": {
       "metadata.observable_cells": 0,
       "metadata.proven_cells": 0,
-      "metadata.fusion_registered": -11,
+      "metadata.fusion_registered": 0,
       "metadata.fusion_settled": 0,
-      "fusion_research.decision_count": 11,
+      "fusion_research.decision_count": 0,
       "fusion_research.outcome_count": 0
     },
     "unverified_streak": 0,
@@ -784,7 +804,7 @@
         }
       },
       {
-        "observed_at": "2026-12-14T11:33:32.396729+00:00",
+        "observed_at": "2026-12-14T11:58:04.619908+00:00",
         "metrics": {
           "repository_bytes": 5920768,
           "cache_bytes": 2942340902,
