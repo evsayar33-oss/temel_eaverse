@@ -97,7 +97,23 @@ def cohort_digest(pairs):
     return digest([[row, outcome] for row,outcome in pairs])
 
 
-def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
+def planned_trial_count(completed):
+    """Count all completed catalogue searches, including nonpositive prior blocks.
+    Counts are a conservative local track budget, not distinct independent trials.
+    """
+    count=0
+    for receipt in completed:
+        lock=receipt.get("training_lock") or {}
+        offset=lock.get("train_offset")
+        if type(offset) is not int or offset<0 or offset%MIN_TRAIN:
+            raise ValueError("Completed training trial count unavailable")
+        count+=len(CATALOGUE)*(offset//MIN_TRAIN+1)
+    return count
+
+
+def evaluate_track(rows,outcomes,lock=None,qs=None,now=None,*,prior_trial_count=0):
+    if type(prior_trial_count) is not int or prior_trial_count<0:
+        raise ValueError("Invalid prior trial count")
     now=now or datetime.now(timezone.utc)
     pairs=aligned(rows,outcomes)
     # Only the matured chronological prefix is eligible. A still-open
@@ -138,7 +154,8 @@ def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
         scores.sort(key=lambda x:(-x[0],x[1]))
         lock={"version":VERSION,"rule":scores[0][1],"train_ids":[r["id"] for r,_ in train],
               "train_offset":offset,"train_evidence_sha256":cohort_digest(train),"train_scores":len(scores),"train_same_window_methods":matched,"train_computable_methods":measured,"train_mean_excess":scores[0][0],
-              "locked_at":int(now.timestamp()),"trial_count":len(CATALOGUE),
+              "locked_at":int(now.timestamp()),"trial_count":prior_trial_count+len(CATALOGUE)*(offset//MIN_TRAIN+1),
+              "trial_count_scope":"LOCAL_TRACK_ALL_CATALOGUE_SEARCH_BLOCKS_V1","prior_trial_count":prior_trial_count,
               "cohort_ids":[x[1] for x in scores[:16]],"lock_sha":None}
         # Separate experimental children, locked before any future holdout.
         # Original rule, catalogue and independent statistical gate unchanged.
@@ -155,6 +172,10 @@ def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
     if frozen is not None and frozen!=cohort_digest(train):
         raise ValueError("Frozen training evidence changed")
     report["training_evidence_integrity"]="MATCHED_FROZEN_CONTENT" if frozen is not None else "LEGACY_IDS_ONLY_NOT_CONTENT_ATTESTED"
+    effective_trials=max(lock["trial_count"],prior_trial_count+len(CATALOGUE)*(offset//MIN_TRAIN+1))
+    report["selection_trial_budget"]={"planned":effective_trials,"prior_completed_blocks":prior_trial_count,
+        "scope":"LOCAL_TRACK_ALL_CATALOGUE_SEARCH_BLOCKS","cross_track_multiplicity_complete":False,
+        "legacy_reconstructed_budget":lock.get("trial_count_scope")!="LOCAL_TRACK_ALL_CATALOGUE_SEARCH_BLOCKS_V1"}
     rule=RULES[lock["rule"]]
     report["candidate"]=rule[0];report["training_lock"]=lock
     hold=[(r,o) for r,o in settled[offset+MIN_TRAIN:] if r["observed_ts"]>lock["locked_at"]][:MIN_TEST]
@@ -215,10 +236,10 @@ def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
         if train_count>=math.ceil(.8*MIN_TRAIN) and len(panel)-train_count>=20:
             blocks=6 if len(panel)>=48 else 4
             pbo_result=qs["pbo"](panel,blocks=blocks)
-            dsr=qs["dsr"](panel,ix,train_count,trial_count=len(CATALOGUE))
+            dsr=qs["dsr"](panel,ix,train_count,trial_count=effective_trials)
             robustness=qs["review"](actual_panel[train_count:],ix,digest(valid_ids),draws=128)
             receipt={"status":"REPRODUCED_RESEARCH_DIAGNOSTIC","source_sha":qs["sha"],"cohort":columns,
-                     "trial_count":len(CATALOGUE),"panel_sha":digest(panel),"pbo":pbo_result,"dsr":dsr,
+                     "trial_count":effective_trials,"trial_count_scope":"LOCAL_TRACK_ALL_CATALOGUE_SEARCH_BLOCKS","panel_sha":digest(panel),"pbo":pbo_result,"dsr":dsr,
                      "blocks":blocks,"window_unit":rows[0]["horizon"],"aligned_training":train_count,"aligned_holdout":len(panel)-train_count,
                      "path_diagnostic":robustness,"official_accept":False}
     checks["independent_statistical_review"]=bool(receipt.get("dsr") is not None and receipt["dsr"]>=.95
@@ -296,7 +317,8 @@ def evaluate(root=Path("state"),qs=None,now=None):
     for track,rows in sorted(tracks.items()):
         state=locks.get(track,{"current":None,"start_after":-1,"completed":[]})
         active=[r for r in rows if r["observed_ts"]>state["start_after"]]
-        report,lock=evaluate_track(active,outcomes,state["current"],qs,now)
+        report,lock=evaluate_track(active,outcomes,state["current"],qs,now,
+                                   prior_trial_count=planned_trial_count(state["completed"]))
         if lock:state["current"]=lock
         report["completed_trials"]=len(state["completed"])
         if report["status"] in ("HOLDOUT_NOT_VALIDATED","REVIEW_REQUIRED"):
