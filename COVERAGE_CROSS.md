@@ -4,13 +4,13 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-13T22:48:06+00:00
+Son gözlem (UTC): 2026-12-14T03:51:12+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 7,900 |
-| Şu anda veri eksik | 23,204 |
+| Şu anda hesaplanabilir | 7,748 |
+| Şu anda veri eksik | 23,356 |
 | En az bir kez hesaplanabilir | 10,136 |
 | İleri fiyat bekliyor | 8,672 |
 | Gerçek fiyatla sonuçlanmış yöntem | 4,000 |
@@ -69,7 +69,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 432 | 172 | 260 | 184 | 0 | 432 |
 | GLD/3A | 432 | 172 | 260 | 184 | 0 | 432 |
 | GLD/1Y | 432 | 168 | 264 | 180 | 0 | 432 |
-| SLV/4S | 432 | 152 | 280 | 152 | 164 | 268 |
+| SLV/4S | 432 | 0 | 432 | 152 | 164 | 268 |
 | SLV/1G | 432 | 152 | 280 | 164 | 164 | 268 |
 | SLV/1H | 432 | 172 | 260 | 184 | 184 | 248 |
 | SLV/1A | 432 | 172 | 260 | 184 | 0 | 432 |
