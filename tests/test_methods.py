@@ -41,3 +41,22 @@ def test_wait_legacy_and_overlaps_not_false_eliminations():
     item = compare_methods([dict(base, observation_id="first"),
                             dict(base, observation_id="overlap", entry_ts=20, exit_ts=40)])[0]
     assert item["observations"] == 1
+
+
+def test_simultaneous_assets_and_horizons_do_not_multiply_independent_observations():
+    rows = [{"method_id": "flow_percentile", "net_excess_return": .01,
+             "coverage": 1.0, "qualification_version": QUALIFICATION_VERSION,
+             "signal": "LONG_CANDIDATE", "asset": f"ASSET{i}", "horizon": "4S" if i%2 else "1G",
+             "entry_ts": 100, "exit_ts": 200, "observation_id": str(i),
+             "regime": str(i%3)} for i in range(60)]
+    item = compare_methods(rows)[0]
+    assert item["observations"] == 60
+    assert item["nonoverlapping_validation_observations"] == 1
+    assert item["concurrent_windows_excluded_from_statistics"] == 59
+    assert not item["selected"] and not item["trade_authorized"]
+    assert item["status"].startswith("PENDING")
+    # Selection is independent of observed return magnitude and input order.
+    from methods import nonoverlapping_validation_sample
+    before = nonoverlapping_validation_sample(rows)[0]["observation_id"]
+    rows = [dict(r, net_excess_return=-r["net_excess_return"]*int(r["observation_id"])) for r in reversed(rows)]
+    assert nonoverlapping_validation_sample(rows)[0]["observation_id"] == before

@@ -12,3 +12,17 @@ def test_positive_short_sample_is_not_validated():
 
 def test_bootstrap_is_reproducible():
     assert bootstrap_ci([0.01, 0.02, -0.01], seed=1) == bootstrap_ci([0.01, 0.02, -0.01], seed=1)
+
+
+def test_invalid_return_trial_count_and_inconsistent_sample_fail_closed():
+    import math
+    assert validation_metrics([{"net_excess_return": float("nan")}], 6)["status"] == "PENDING"
+    assert validation_metrics([{"net_excess_return": True}], 6)["status"] == "PENDING"
+    assert validation_metrics([{"net_excess_return": .01}], 0)["status"] == "PENDING"
+    fake = {"status": "MEASURED", "observations": 1, "ci95_low": .01,
+            "sign_test_p_bonferroni": .001, "regime_count": 3}
+    assert validation_gate(fake, 30, 1.0)[0] == "PENDING"
+    fake["observations"] = 30
+    assert validation_gate(fake, 30, math.nan)[0] == "PENDING"
+    fake["ci95_low"] = math.nan
+    assert validation_gate(fake, 30, 1.0)[0] == "PENDING"
