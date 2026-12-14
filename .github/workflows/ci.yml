@@ -82,3 +82,37 @@ jobs:
           cd "$RUNNER_TEMP/temel-integration"
           python "$project/run.py" --radar-dir "$project/.inputs/radar" --tier-dir "$project/.inputs/tier" --superlab-dir "$project/.inputs/superlab" --offline --as-of 2026-12-01T04:30:00+00:00
           python "$project/tests/verify_integration.py"
+
+  peer-agreement-live-input:
+    if: startsWith(github.ref, 'refs/heads/fix/peer-agreement-') || startsWith(github.head_ref, 'fix/peer-agreement-')
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: evsayar33-oss/global_capital_radar
+          ref: main
+          path: .inputs/peer
+          persist-credentials: false
+          sparse-checkout: history/rotation/latest.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -e .
+      - name: Verify genuine peer feature inputs without registering historical outcomes
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime,timezone
+          from publisher_agreement_research import factors
+          from fusion import stamp
+          p=json.load(open('.inputs/peer/history/rotation/latest.json'))
+          now=datetime.now(timezone.utc)
+          results={s:factors(p,s,p['seen_at'],now) for s in p['continuity']['assets']}
+          valid={s:x for s,x in results.items() if x}
+          print("REAL_PEER_AGREEMENT",json.dumps({s:x["votes"] for s,x in valid.items()},sort_keys=True))
+          assert len(valid)>=3,"insufficient actual aligned source pairs"
+          assert all(x["independent_upstream_proven"] is False for x in valid.values())
+          PY
