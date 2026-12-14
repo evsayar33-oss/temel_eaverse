@@ -7,7 +7,7 @@
     "observable_cells": 72,
     "proven_cells": 0,
     "source_as_of": "2026-12-13T22:42:43.769172+00:00",
-    "observed_at": "2026-12-14T03:51:12.809517+00:00",
+    "observed_at": "2026-12-14T09:13:09.764113+00:00",
     "market_regime": {
       "regime": "DOWN",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
@@ -16,10 +16,10 @@
       "return_pct": -7.175480673646395
     },
     "fusion_version": "CAPITAL_FUSION_V1",
-    "fusion_registered": 22,
+    "fusion_registered": 11,
     "fusion_settled": 0,
-    "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-    "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4",
+    "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+    "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd",
     "source_manifest": {
       "rotation": {
         "observed_at": "2026-12-13T22:42:43.769172+00:00",
@@ -290,8 +290,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -619,8 +619,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1004,8 +1004,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1389,8 +1389,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1774,8 +1774,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2159,8 +2159,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2487,8 +2487,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2815,8 +2815,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3199,8 +3199,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3568,8 +3568,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3889,8 +3889,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4210,8 +4210,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4539,8 +4539,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4868,8 +4868,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -5253,8 +5253,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -5638,8 +5638,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6023,8 +6023,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6408,8 +6408,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6737,8 +6737,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7066,8 +7066,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7451,8 +7451,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7836,8 +7836,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8221,8 +8221,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8606,8 +8606,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8950,8 +8950,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9294,8 +9294,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9694,8 +9694,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10094,8 +10094,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10494,8 +10494,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10894,8 +10894,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11222,8 +11222,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11550,8 +11550,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11934,8 +11934,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12318,8 +12318,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12702,8 +12702,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13086,8 +13086,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13412,8 +13412,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13738,8 +13738,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14121,8 +14121,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14504,8 +14504,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14887,8 +14887,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15270,8 +15270,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15597,8 +15597,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15944,8 +15944,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16327,8 +16327,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16710,8 +16710,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17093,8 +17093,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17476,8 +17476,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17806,8 +17806,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18136,8 +18136,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18458,8 +18458,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18780,8 +18780,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19102,8 +19102,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19424,8 +19424,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19773,8 +19773,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20122,8 +20122,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20529,8 +20529,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20873,8 +20873,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21217,8 +21217,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21561,8 +21561,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21906,8 +21906,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -22251,8 +22251,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -22652,8 +22652,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23053,8 +23053,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23454,8 +23454,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23855,8 +23855,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24200,8 +24200,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24545,8 +24545,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24946,8 +24946,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25347,8 +25347,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25748,8 +25748,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -26149,8 +26149,8 @@
               }
             }
           },
-          "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
-          "tier_sha": "9e05b469e4d018287a2b1f76ac02930bd5b9f3d4"
+          "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
+          "tier_sha": "3fd018b250cc1674d2017f8fd367f444f80d78bd"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -26243,7 +26243,7 @@
         "radar: vade bazlı güncel veri eksik: QQQ/3A, QQQ/1Y, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1A, USO/3A, USO/1Y",
         "tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, SPY/1G, QQQ/4S, QQQ/1G, GLD/4S, GLD/1G, SLV/4S, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G"
       ],
-      "checked_at": "2026-12-14T03:51:12.809517+00:00",
+      "checked_at": "2026-12-14T09:13:09.764113+00:00",
       "primary_current": 0,
       "primary_expected": 12,
       "flow_horizons_available": 51,
@@ -26280,7 +26280,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-12-14T03:51:22.744531+00:00",
+      "checked_at": "2026-12-14T09:13:13.780215+00:00",
       "sources": {
         "radar_primary": {
           "role": "flow_and_macro",
@@ -26393,7 +26393,7 @@
       },
       {
         "track": "CPER/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26471,7 +26471,7 @@
       },
       {
         "track": "DIA/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26549,7 +26549,7 @@
       },
       {
         "track": "ETHA/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26627,7 +26627,7 @@
       },
       {
         "track": "GLD/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26705,7 +26705,7 @@
       },
       {
         "track": "IBIT/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26783,7 +26783,7 @@
       },
       {
         "track": "IWM/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26861,7 +26861,7 @@
       },
       {
         "track": "QQQ/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -26939,7 +26939,7 @@
       },
       {
         "track": "SHY/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -27017,7 +27017,7 @@
       },
       {
         "track": "SLV/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -27095,7 +27095,7 @@
       },
       {
         "track": "SPY/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -27173,7 +27173,7 @@
       },
       {
         "track": "USO/4S",
-        "scheduled": 42,
+        "scheduled": 43,
         "overlapping_windows_excluded": 22,
         "settled_nonoverlap": 9,
         "priced": 9,
@@ -27185,7 +27185,7 @@
         "completed_trials": 0
       }
     ],
-    "decision_count": 671,
+    "decision_count": 682,
     "outcome_count": 462,
     "paper_approved": false,
     "live_allowed": false
@@ -27203,7 +27203,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3418,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -27239,7 +27239,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2250,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -27275,7 +27275,7 @@
         "never_tested": 1042,
         "only_unpriceable": 0,
         "priced_method_windows": 1084,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27303,7 +27303,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27331,7 +27331,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27359,7 +27359,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27388,7 +27388,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2602,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "statistics",
@@ -27427,7 +27427,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1646,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "statistics",
@@ -27466,7 +27466,7 @@
         "never_tested": 1052,
         "only_unpriceable": 0,
         "priced_method_windows": 1074,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27499,7 +27499,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "statistics",
@@ -27539,7 +27539,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -27582,7 +27582,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -27626,7 +27626,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2458,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -27662,7 +27662,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1354,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -27698,7 +27698,7 @@
         "never_tested": 1042,
         "only_unpriceable": 0,
         "priced_method_windows": 1084,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27726,7 +27726,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27754,7 +27754,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27782,7 +27782,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27811,7 +27811,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2800,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -27847,7 +27847,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1556,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -27883,7 +27883,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27911,7 +27911,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27939,7 +27939,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -27967,7 +27967,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -27998,7 +27998,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 1666,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -28035,7 +28035,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 926,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -28072,7 +28072,7 @@
         "never_tested": 1550,
         "only_unpriceable": 0,
         "priced_method_windows": 576,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -28102,7 +28102,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -28132,7 +28132,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -28162,7 +28162,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -28195,7 +28195,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2800,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -28231,7 +28231,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 1556,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -28267,7 +28267,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28295,7 +28295,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28323,7 +28323,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28351,7 +28351,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28380,7 +28380,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3568,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -28416,7 +28416,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2068,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -28452,7 +28452,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28480,7 +28480,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28508,7 +28508,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28536,7 +28536,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28565,7 +28565,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 4848,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -28601,7 +28601,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2836,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -28635,7 +28635,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 1088,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28663,7 +28663,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28691,7 +28691,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28719,7 +28719,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28748,7 +28748,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 1682,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "statistics",
@@ -28792,7 +28792,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 864,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "statistics",
@@ -28836,7 +28836,7 @@
         "never_tested": 1824,
         "only_unpriceable": 0,
         "priced_method_windows": 302,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -28879,7 +28879,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -28922,7 +28922,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -28965,7 +28965,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -29009,7 +29009,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3658,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "statistics",
@@ -29051,7 +29051,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 1916,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "statistics",
@@ -29093,7 +29093,7 @@
         "never_tested": 28,
         "only_unpriceable": 0,
         "priced_method_windows": 2098,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow_percentile",
@@ -29124,7 +29124,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -29165,7 +29165,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -29206,7 +29206,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -29248,7 +29248,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5890,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -29281,7 +29281,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 3614,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -29314,7 +29314,7 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
@@ -29339,7 +29339,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
@@ -29364,7 +29364,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
@@ -29389,7 +29389,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -29422,7 +29422,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5890,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -29455,7 +29455,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 3614,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "rotation",
@@ -29488,7 +29488,7 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 2114,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
@@ -29513,7 +29513,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
@@ -29538,7 +29538,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "robust_z",
@@ -29565,7 +29565,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 52,
+        "observations": 53,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -29612,7 +29612,7 @@
     "schema": "CAPITAL_NATIVE_ETF_OPEN_MOMENTUM_V1",
     "session_relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_COMPLETED_SESSION_SGOV_V1",
-      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/308e6d480caca6e514f1d786c8512c0ebeba22f4ccde1cdf6957678de74541a6.json",
+      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/f0c5eac2da648c445098c6f517e493bae87fc1984740fb1a27c70b6fdb48e6d7.json",
       "daily_flow_v1": {
         "schema": "CAPITAL_COMPLETED_SESSION_ETFIQ_DAILY_V1",
         "available_inputs": 20,
@@ -29624,7 +29624,7 @@
           "tested": 476,
           "priced_method_windows": 1404
         },
-        "receipt": "state/coverage_daily_session_flow_v1/receipts/c49d34214e681a9ac0c084cb10ed0ad57dea68a6dbf86ea2d71e379399251f39.json",
+        "receipt": "state/coverage_daily_session_flow_v1/receipts/d5f340a4c7c2284f8cb44c5e23fcd606480c80c9804a3928134855fcc0f5603a.json",
         "research_only": true,
         "paper_approved": false,
         "live_allowed": false
@@ -29645,7 +29645,7 @@
     },
     "relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_SGOV_EXCESS_V1",
-      "receipt": "state/coverage_native_etf_relative_v1/receipts/4617df525a9ec1c3676feb01ee1702fa219a528428f2d3a4c4bb2008a87cb053.json",
+      "receipt": "state/coverage_native_etf_relative_v1/receipts/66060ebeacccfce10495a037a740be4c79194834c5fcb3bd39dd7b16e955057c.json",
       "available": 0,
       "method_cells": {
         "registered": 4752,
@@ -29658,8 +29658,8 @@
       "research_only": true
     },
     "status": "NO_FRESH_NATIVE_REFERENCE",
-    "receipt": "state/coverage_native_etf_v1/receipts/5b1e55d47d2be063eb29e7bacc3f7e931e4059940538acc32b78cf886f748b04.json",
-    "observed_at": "2026-12-14T03:51:23.154322+00:00",
+    "receipt": "state/coverage_native_etf_v1/receipts/2eaeeeebafcc3655b17390da983d0b41102f84db96f82ab265b7840894297469.json",
+    "observed_at": "2026-12-14T09:13:14.394970+00:00",
     "native_available": 0,
     "native_expected": 24,
     "catalogue_per_cell": 216,
@@ -29780,7 +29780,7 @@
       "research_only": true,
       "trade_authorized": false,
       "paper_approved": false,
-      "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
+      "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
       "status": "OBSERVED",
       "direction_authorized": false,
       "source_observed_at": "2026-12-13T10:09:37.206857+00:00",
@@ -29878,7 +29878,7 @@
       "trade_authorized": false,
       "paper_approved": false,
       "direction_authorized": false,
-      "source_sha": "39f58681987cf46937ade62c0293271def0ea0b5",
+      "source_sha": "3e600acf2eedead949e6e5958161a7d1a99ed5db",
       "status": "WAITING_MATCHED_INDEPENDENT_AUDIT"
     }
   },
