@@ -148,7 +148,7 @@ def scoped_report(tracks, lane=LANE, root=ROOT):
     return totals,"\n".join(lines)+"\n"
 
 
-def observe(cells, cutoff, source_sha, tier_sha, engine_sha, price_reader, *, daily_context=None):
+def observe(cells, cutoff, source_sha, tier_sha, engine_sha, price_reader, *, daily_context=None, rotation_context=None):
     shared_rows={}
     adjusted,seen,receipts=collect(cells,cutoff,price_reader,shared_rows=shared_rows)
     ROOT.mkdir(parents=True,exist_ok=True)
@@ -176,7 +176,7 @@ def observe(cells, cutoff, source_sha, tier_sha, engine_sha, price_reader, *, da
     rel_totals,rel_report=scoped_report(relative_tracks,RELATIVE_LANE,RELATIVE_ROOT)
     atomic(RELATIVE_REPORT,rel_report)
     # A separate known-prior-session feature is valid even outside market hours.
-    session=observe_session(cells,seen,cutoff,source_sha,tier_sha,engine_sha,price_reader,shared_rows,daily_context=daily_context)
+    session=observe_session(cells,seen,cutoff,source_sha,tier_sha,engine_sha,price_reader,shared_rows,daily_context=daily_context,rotation_context=rotation_context)
     return {"schema":LANE.schema,"session_relative_v1":session,"relative_v1":{"schema":RELATIVE_LANE.schema,"receipt":relative_path.as_posix(),
             "available":sum(v is not None for v in relative.values()),"method_cells":rel_totals,
             "research_only":True},"status":"OBSERVED" if any(v is not None for v in receipts.values()) else "NO_FRESH_NATIVE_REFERENCE",
@@ -309,7 +309,7 @@ def session_replay(rows,now):
             "tracks":tracks}
 
 
-def observe_session(cells,seen,cutoff,source_sha,tier_sha,engine_sha,price_reader,rows, *, daily_context=None):
+def observe_session(cells,seen,cutoff,source_sha,tier_sha,engine_sha,price_reader,rows, *, daily_context=None, rotation_context=None):
     adjusted,receipts=session_inputs(cells,rows,int(cutoff.timestamp()))
     folder=SESSION_ROOT/"receipts"
     folder.mkdir(parents=True,exist_ok=True)
@@ -332,7 +332,15 @@ def observe_session(cells,seen,cutoff,source_sha,tier_sha,engine_sha,price_reade
             daily=observe_daily(adjusted,data,source_seen,seen,source_sha,tier_sha,engine_sha,price_reader)
         except Exception as exc:
             daily={"status":"UNAVAILABLE","error":type(exc).__name__,"research_only":True}
-    return {"schema":SESSION_LANE.schema,"receipt":p.as_posix(),"daily_flow_v1":daily,
+    agreement={}
+    if rotation_context is not None:
+        from publisher_agreement_research import observe as observe_agreement
+        try:
+            rotation,source_seen=rotation_context
+            agreement=observe_agreement(adjusted,rotation,source_seen,seen,source_sha,tier_sha,engine_sha,price_reader)
+        except Exception as exc:
+            agreement={"status":"UNVERIFIED","error":type(exc).__name__,"research_only":True}
+    return {"schema":SESSION_LANE.schema,"receipt":p.as_posix(),"daily_flow_v1":daily,"publisher_agreement_v1":agreement,
             "available":sum(v is not None for v in receipts.values()),"method_cells":totals,
             "historical_tested_method_cells":replay["tested_method_cells"],"research_only":True,
             "paper_approved":False,"live_allowed":False}
