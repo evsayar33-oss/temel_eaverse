@@ -135,6 +135,12 @@ def test_inadequate_first_block_does_not_permanently_stop_discovery():
     report,lock=ev.evaluate_track(rows,outs,now=datetime.fromtimestamp(2000000,timezone.utc))
     assert lock and lock["train_offset"]==30
     assert report["training_blocks_without_candidate"]==1
+    assert lock["trial_count"]==2*len(ev.CATALOGUE)
+    assert report["selection_trial_budget"]["planned"]==2*len(ev.CATALOGUE)
+    assert not report["selection_trial_budget"]["cross_track_multiplicity_complete"]
+    _,later=ev.evaluate_track(rows,outs,now=datetime.fromtimestamp(2000000,timezone.utc),
+                              prior_trial_count=ev.planned_trial_count([{"training_lock":lock}]))
+    assert later["trial_count"]==4*len(ev.CATALOGUE)
 
 def test_actual_risk_not_excess_and_neutral():
     assert ev.risk_path([-.4,2.0])["ruin_observed"] is False
