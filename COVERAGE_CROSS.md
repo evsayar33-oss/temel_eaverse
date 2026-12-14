@@ -4,19 +4,19 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-14T13:42:21+00:00
+Son gözlem (UTC): 2026-12-14T15:29:51+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 7,748 |
-| Şu anda veri eksik | 23,356 |
+| Şu anda hesaplanabilir | 7,716 |
+| Şu anda veri eksik | 23,388 |
 | En az bir kez hesaplanabilir | 10,136 |
-| İleri fiyat bekliyor | 8,672 |
-| Gerçek fiyatla sonuçlanmış yöntem | 4,000 |
-| Henüz fiyatlı sonucu olmayan | 27,104 |
+| İleri fiyat bekliyor | 8,508 |
+| Gerçek fiyatla sonuçlanmış yöntem | 4,064 |
+| Henüz fiyatlı sonucu olmayan | 27,040 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 7,240 |
+| Toplam fiyatlı yöntem-pencere | 7,620 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -29,7 +29,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 |---|---:|---:|---:|---:|---:|---:|
 | SPY/4S | 432 | 0 | 432 | 0 | 164 | 268 |
 | SPY/1G | 432 | 0 | 432 | 0 | 164 | 268 |
-| SPY/1H | 432 | 168 | 264 | 184 | 156 | 276 |
+| SPY/1H | 432 | 168 | 264 | 184 | 184 | 248 |
 | SPY/1A | 432 | 168 | 264 | 184 | 0 | 432 |
 | SPY/3A | 432 | 168 | 264 | 184 | 0 | 432 |
 | SPY/1Y | 432 | 164 | 268 | 180 | 0 | 432 |
@@ -41,7 +41,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | QQQ/1Y | 432 | 108 | 324 | 120 | 0 | 432 |
 | DIA/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | DIA/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| DIA/1H | 432 | 168 | 264 | 184 | 156 | 276 |
+| DIA/1H | 432 | 168 | 264 | 184 | 184 | 248 |
 | DIA/1A | 432 | 168 | 264 | 184 | 0 | 432 |
 | DIA/3A | 432 | 168 | 264 | 184 | 0 | 432 |
 | DIA/1Y | 432 | 164 | 268 | 180 | 0 | 432 |
@@ -64,26 +64,26 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SHY/3A | 432 | 172 | 260 | 184 | 0 | 432 |
 | SHY/1Y | 432 | 168 | 264 | 180 | 0 | 432 |
 | GLD/4S | 432 | 0 | 432 | 0 | 152 | 280 |
-| GLD/1G | 432 | 0 | 432 | 152 | 164 | 268 |
+| GLD/1G | 432 | 0 | 432 | 0 | 164 | 268 |
 | GLD/1H | 432 | 172 | 260 | 184 | 184 | 248 |
 | GLD/1A | 432 | 172 | 260 | 184 | 0 | 432 |
 | GLD/3A | 432 | 172 | 260 | 184 | 0 | 432 |
 | GLD/1Y | 432 | 168 | 264 | 180 | 0 | 432 |
 | SLV/4S | 432 | 0 | 432 | 152 | 164 | 268 |
-| SLV/1G | 432 | 152 | 280 | 164 | 164 | 268 |
+| SLV/1G | 432 | 152 | 280 | 152 | 164 | 268 |
 | SLV/1H | 432 | 172 | 260 | 184 | 184 | 248 |
 | SLV/1A | 432 | 172 | 260 | 184 | 0 | 432 |
 | SLV/3A | 432 | 172 | 260 | 184 | 0 | 432 |
 | SLV/1Y | 432 | 168 | 264 | 180 | 0 | 432 |
 | CPER/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | CPER/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| CPER/1H | 432 | 120 | 312 | 132 | 132 | 300 |
-| CPER/1A | 432 | 120 | 312 | 132 | 0 | 432 |
-| CPER/3A | 432 | 120 | 312 | 132 | 0 | 432 |
-| CPER/1Y | 432 | 116 | 316 | 128 | 0 | 432 |
+| CPER/1H | 432 | 112 | 320 | 132 | 132 | 300 |
+| CPER/1A | 432 | 112 | 320 | 132 | 0 | 432 |
+| CPER/3A | 432 | 112 | 320 | 132 | 0 | 432 |
+| CPER/1Y | 432 | 108 | 324 | 128 | 0 | 432 |
 | USO/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | USO/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| USO/1H | 432 | 160 | 272 | 172 | 164 | 268 |
+| USO/1H | 432 | 160 | 272 | 172 | 172 | 260 |
 | USO/1A | 432 | 120 | 312 | 132 | 0 | 432 |
 | USO/3A | 432 | 120 | 312 | 132 | 0 | 432 |
 | USO/1Y | 432 | 116 | 316 | 128 | 0 | 432 |
