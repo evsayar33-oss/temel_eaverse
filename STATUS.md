@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-14T15:29:51.799662+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-14T21:03:44.077386+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -19,9 +19,9 @@
 | Fiyatla eşleşen geçmiş pencere (örtüşme dahil) | 627 |
 | Örtüşmeyen fiyatlı geçmiş pencere | 231 |
 | Ölçülen geçmiş yöntem-varlık-vade sonucu | 12.400 |
-| Kayıtlı ileri karar | 693 |
-| Sonuç kaydı oluşan ileri pencere (fiyatlanamayan dahil) | 473 |
-| Raporlanan son araştırma kohortlarında fiyatlı ileri pencere | 165 |
+| Kayıtlı ileri karar | 704 |
+| Sonuç kaydı oluşan ileri pencere (fiyatlanamayan dahil) | 616 |
+| Raporlanan son araştırma kohortlarında fiyatlı ileri pencere | 176 |
 | Bağımsız inceleme bekleyen aktif çalışma | 0 |
 
 **Hesaplanabilir eşleşme bir backtest sonucu değildir.** Hesaplanamayan eşleşmelerde bir veya daha fazla faktör yoktur, eskidir ya da varlığa/vadeye uygulanamaz. Bu bir yazılım hatası anlamına gelmez. Geçmiş arşiv keşfi de ileri test değildir. Yıllık vade dahil olmak üzere gelecek dönemler henüz sonuçlanmamış olabilir.
@@ -30,7 +30,7 @@
 
 | Vade | Hesaplanabilir / kayıtlı eşleşme | Geçmiş fiyatlı pencere (örtüşmeyen) | Geçmiş yöntem sonucu | İleri çalışma | İleri fiyatlı pencere |
 |---|---:|---:|---:|---:|---:|
-| 4 saat | 4.048 / 25.512 | 143 | 5.984 | 11 | 99 |
+| 4 saat | 4.048 / 25.512 | 143 | 5.984 | 11 | 110 |
 | 1 gün | 4.304 / 25.512 | 77 | 5.206 | 11 | 55 |
 | 1 hafta | 14.610 / 25.512 | 11 | 1.210 | 11 | 11 |
 | 1 ay | 12.036 / 25.512 | 0 | 0 | 11 | 0 |
@@ -68,9 +68,9 @@
 | Kaynak | Alınan kaydın zamanı |
 |---|---|
 | adaptive | 2026-12-14T13:44:19.903429+00:00 |
-| macro | 2026-12-14T13:44:05.071420+00:00 |
+| macro | 2026-12-14T15:54:22.197388+00:00 |
 | native | 2026-12-14T13:44:19.903429+00:00 |
-| rotation | 2026-12-14T13:44:16.250450+00:00 |
+| rotation | 2026-12-14T15:54:33.667313+00:00 |
 
 ## 4. İleri test ve aday durumu
 
@@ -83,67 +83,67 @@
 | CPER/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | CPER/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | CPER/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| CPER/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| CPER/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | DIA/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | DIA/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | DIA/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | DIA/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | DIA/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| DIA/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| DIA/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | ETHA/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | ETHA/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | ETHA/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | ETHA/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | ETHA/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| ETHA/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| ETHA/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | GLD/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | GLD/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | GLD/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | GLD/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | GLD/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| GLD/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| GLD/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | IBIT/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | IBIT/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | IBIT/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | IBIT/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | IBIT/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| IBIT/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| IBIT/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | IWM/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | IWM/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | IWM/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | IWM/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | IWM/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| IWM/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| IWM/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | QQQ/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | QQQ/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | QQQ/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | QQQ/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | QQQ/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| QQQ/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| QQQ/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | SHY/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SHY/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | SHY/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | SHY/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SHY/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| SHY/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| SHY/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | SLV/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SLV/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | SLV/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | SLV/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SLV/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| SLV/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| SLV/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | SPY/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SPY/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | SPY/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | SPY/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | SPY/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| SPY/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| SPY/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 | USO/1A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | USO/1G | İleri sonuç bekliyor | 14 | 5 | — | 0 |
 | USO/1H | İleri sonuç bekliyor | 2 | 1 | — | 0 |
 | USO/1Y | İleri sonuç bekliyor | 1 | 0 | — | 0 |
 | USO/3A | İleri sonuç bekliyor | 1 | 0 | — | 0 |
-| USO/4S | İleri sonuç bekliyor | 44 | 9 | — | 0 |
+| USO/4S | İleri sonuç bekliyor | 45 | 10 | — | 0 |
 
 ## 5. Ayrıntılı sonuç dosyaları
 

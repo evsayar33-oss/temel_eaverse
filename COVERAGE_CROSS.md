@@ -4,7 +4,7 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-14T15:29:51+00:00
+Son gözlem (UTC): 2026-12-14T21:03:44+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
@@ -12,11 +12,11 @@ Son gözlem (UTC): 2026-12-14T15:29:51+00:00
 | Şu anda hesaplanabilir | 7,716 |
 | Şu anda veri eksik | 23,388 |
 | En az bir kez hesaplanabilir | 10,136 |
-| İleri fiyat bekliyor | 8,508 |
+| İleri fiyat bekliyor | 8,356 |
 | Gerçek fiyatla sonuçlanmış yöntem | 4,064 |
 | Henüz fiyatlı sonucu olmayan | 27,040 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 7,620 |
+| Toplam fiyatlı yöntem-pencere | 7,772 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -69,7 +69,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | GLD/1A | 432 | 172 | 260 | 184 | 0 | 432 |
 | GLD/3A | 432 | 172 | 260 | 184 | 0 | 432 |
 | GLD/1Y | 432 | 168 | 264 | 180 | 0 | 432 |
-| SLV/4S | 432 | 0 | 432 | 152 | 164 | 268 |
+| SLV/4S | 432 | 0 | 432 | 0 | 164 | 268 |
 | SLV/1G | 432 | 152 | 280 | 152 | 164 | 268 |
 | SLV/1H | 432 | 172 | 260 | 184 | 184 | 248 |
 | SLV/1A | 432 | 172 | 260 | 184 | 0 | 432 |
