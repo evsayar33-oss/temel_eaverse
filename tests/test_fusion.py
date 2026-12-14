@@ -106,6 +106,14 @@ def test_holdout_only_after_lock_and_comparable_wait_returns():
     outs={r["id"]:outcome(r,.03 if r["families"]["flow"]==1 else -.02) for r in training}
     lock_time=datetime.fromtimestamp(30*20000+5000,timezone.utc)
     report,lock=ev.evaluate_track(training,outs,now=lock_time)
+    assert lock["train_evidence_sha256"]
+    import copy
+    import pytest
+    revised=copy.deepcopy(training)
+    revised[0]["audit_revision_test"]=True
+    with pytest.raises(ValueError,match="Frozen training evidence changed"):
+        ev.evaluate_track(revised,outs,lock,now=lock_time)
+    assert report["training_evidence_integrity"]=="MATCHED_FROZEN_CONTENT"
     assert lock and report["holdout_windows"]==0
     early=row(30)
     hold=[row(i,1 if i%2==0 else -1) for i in range(31,56)]

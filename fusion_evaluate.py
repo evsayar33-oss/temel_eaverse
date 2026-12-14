@@ -92,6 +92,11 @@ def evolution_measure(spec,windows,cost):
     return {"n":len(values),"active":active,"mean_excess":mean(values) if values else None}
 
 
+def cohort_digest(pairs):
+    """Bind the exact first-seen observations AND settled marks, including missing marks."""
+    return digest([[row, outcome] for row,outcome in pairs])
+
+
 def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
     now=now or datetime.now(timezone.utc)
     pairs=aligned(rows,outcomes)
@@ -132,7 +137,7 @@ def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
             report["status"]="TRAINING_DATA_OR_EDGE_INSUFFICIENT";return report,None
         scores.sort(key=lambda x:(-x[0],x[1]))
         lock={"version":VERSION,"rule":scores[0][1],"train_ids":[r["id"] for r,_ in train],
-              "train_offset":offset,"train_scores":len(scores),"train_same_window_methods":matched,"train_computable_methods":measured,"train_mean_excess":scores[0][0],
+              "train_offset":offset,"train_evidence_sha256":cohort_digest(train),"train_scores":len(scores),"train_same_window_methods":matched,"train_computable_methods":measured,"train_mean_excess":scores[0][0],
               "locked_at":int(now.timestamp()),"trial_count":len(CATALOGUE),
               "cohort_ids":[x[1] for x in scores[:16]],"lock_sha":None}
         # Separate experimental children, locked before any future holdout.
@@ -146,10 +151,16 @@ def evaluate_track(rows,outcomes,lock=None,qs=None,now=None):
     train=settled[offset:offset+MIN_TRAIN]
     if lock["version"]!=VERSION or lock["train_ids"]!=[r["id"] for r,_ in train]:
         raise ValueError("Training cohort changed")
+    frozen=lock.get("train_evidence_sha256")
+    if frozen is not None and frozen!=cohort_digest(train):
+        raise ValueError("Frozen training evidence changed")
+    report["training_evidence_integrity"]="MATCHED_FROZEN_CONTENT" if frozen is not None else "LEGACY_IDS_ONLY_NOT_CONTENT_ATTESTED"
     rule=RULES[lock["rule"]]
     report["candidate"]=rule[0];report["training_lock"]=lock
     hold=[(r,o) for r,o in settled[offset+MIN_TRAIN:] if r["observed_ts"]>lock["locked_at"]][:MIN_TEST]
     report["holdout_windows"]=len(hold)
+    report["holdout_evidence_sha256"]=cohort_digest(hold) if len(hold)==MIN_TEST else None
+    report["independent_registration_time_attested"]=False
     if "evolution" in lock:
         children=lock["evolution"]
         report["positive_evolution"]={"status":"FORWARD_PENDING" if len(hold)<MIN_TEST else "MEASURED_RESEARCH_ONLY",
@@ -297,7 +308,8 @@ def evaluate(root=Path("state"),qs=None,now=None):
             if not any(x.get("lock_sha")==lock["lock_sha"] for x in read(trialpath)):
                 append(trialpath,[{"track":track,"lock_sha":lock["lock_sha"],"version":VERSION,
                                    "status":report["status"],"shadow_methods":report["shadow_methods"],
-                                   "train_ids":lock["train_ids"],"last_holdout_observed_ts":report["last_holdout_observed_ts"]}])
+                                   "train_ids":lock["train_ids"],"train_evidence_sha256":lock.get("train_evidence_sha256"),
+                                   "holdout_evidence_sha256":report["holdout_evidence_sha256"],"last_holdout_observed_ts":report["last_holdout_observed_ts"]}])
             state["start_after"]=max(report["last_holdout_observed_ts"],int((now or datetime.now(timezone.utc)).timestamp()))
             state["current"]=None
         if state["current"] or state["completed"]:locks[track]=state
