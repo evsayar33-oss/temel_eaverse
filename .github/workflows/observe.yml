@@ -79,7 +79,7 @@ jobs:
           cache: pip
           cache-dependency-path: pyproject.toml
       - run: pip install -e .
-      - run: python run.py --radar-dir .inputs/radar --exporter-dir .inputs/exporter --tier-dir .inputs/tier --superlab-dir .inputs/superlab --regime-audit-dir .inputs/regime-audit
+      - run: PEER_EXIT_LEARNING=1 python run.py --radar-dir .inputs/radar --exporter-dir .inputs/exporter --tier-dir .inputs/tier --superlab-dir .inputs/superlab --regime-audit-dir .inputs/regime-audit
       - name: Seal new recovery payloads only after verified release readback
         continue-on-error: true
         env:
