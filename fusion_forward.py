@@ -14,7 +14,7 @@ import os
 
 from fusion import VERSION, digest, stamp, num, COSTS, CATALOGUE, decision, LONG, MISSING
 from forward import _prices
-from exit_policy_research import compare as compare_exits
+from exit_policy_research import compare as compare_exits, compare_peer
 
 STATE=Path("state")
 SCHEMA="CAPITAL_FUSION_FORWARD_V1"
@@ -140,7 +140,7 @@ def recovery_receipt(row,old,marks,cash):
     active=sum(decision(row,rule)==LONG for rule in CATALOGUE)
     if not active:return {**base,"status":"NO_RISK_ASSET_ENTRY"}
     values=[marks[t]/marks[entry]-cash[t]/cash[entry] for t in ts]
-    policies=compare_exits(values[:-1],values,.002)
+    policies=compare_peer(values[:-1],values,.002)
     return {**base,"status":"MEASURED_REFERENCE_ONLY","active_long_methods":active,
             "original_nonpositive":values[-1]-.002<=0,
             "path_sha256":digest([(t,marks[t],cash[t]) for t in ts]),
