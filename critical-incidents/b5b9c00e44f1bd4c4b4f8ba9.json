@@ -1,0 +1,17 @@
+{
+  "incident": {
+    "schema": "ops-critical.v1",
+    "repository": "evsayar33-oss/temel_eaverse",
+    "incident_id": "b5b9c00e44f1bd4c4b4f8ba9",
+    "state": "OPEN",
+    "reason": "GUARDIAN_FAILED",
+    "component": "repository_guardian",
+    "observed_at_utc": "2026-12-15T02:46:58.897096+00:00",
+    "evidence_url": "https://github.com/evsayar33-oss/temel_eaverse/actions/runs/49449588938",
+    "repair_attempts": 2
+  },
+  "delivery": "REPOSITORY_ONLY",
+  "message_id": null,
+  "recorded_at_utc": "2026-12-15T02:46:58.897096+00:00",
+  "chatgpt_fallback": true
+}
