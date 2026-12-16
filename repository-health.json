@@ -1,15 +1,15 @@
 {
   "repository": "evsayar33-oss/temel_eaverse",
-  "observed_at": "2026-12-15T08:23:42.005321+00:00",
+  "observed_at": "2026-12-16T02:40:01.022500+00:00",
   "metrics": {
-    "repository_bytes": 6188032,
+    "repository_bytes": 7433216,
     "cache_bytes": 3104436225,
-    "artifact_bytes": 165965,
-    "artifact_count": 22,
+    "artifact_bytes": 177689,
+    "artifact_count": 23,
     "release_count": 1,
-    "release_asset_bytes": 52437,
-    "recovery_store_largest_tree_bytes": 15664,
-    "recovery_store_max_file_bytes": 8886
+    "release_asset_bytes": 76964,
+    "recovery_store_largest_tree_bytes": 20364,
+    "recovery_store_max_file_bytes": 11551
   },
   "alerts": [],
   "errors": [],
@@ -57,6 +57,7 @@
   "workflow_states": {
     ".github/workflows/ci.yml": "active",
     ".github/workflows/critical_incidents.yml": "active",
+    ".github/workflows/guardian_premerge.yml": "active",
     ".github/workflows/health.yml": "active",
     ".github/workflows/native_exit_discovery_ci.yml": "active",
     ".github/workflows/native_research_scope_ci.yml": "active",
@@ -313,6 +314,16 @@
           "compressed_bytes": 0
         },
         "sha256": "9e4301a29219fd44925de7eb8d7afda30cddf5a31d813f09a76db6db394cccbf"
+      },
+      "d99337ecb2eff2b1fb952e6a8b18109fb440e3f0": {
+        "rows": [],
+        "recovery": {
+          "bytes": 17233,
+          "files": 12,
+          "max_file_bytes": 9775,
+          "compressed_bytes": 7458
+        },
+        "sha256": "4e7dc50ff03f2ab470b03d02efb0df501401e15ecb9171138e3ffdff8aedacd8"
       },
       "0e99640906f00df60b717e56d667cd958fc79ec7": {
         "rows": [],
@@ -664,15 +675,15 @@
         },
         "sha256": "f1991a633a0d73689f034c57ee67083e0fb69d519ba8f12b85fe01f37af62c20"
       },
-      "ed72787dc286f3a04f43f2e87a9e39946bd8d472": {
+      "6c6ab2b37fd9bc95b341ac0a6c71c0599bc77ecc": {
         "rows": [],
         "recovery": {
-          "bytes": 15664,
-          "files": 11,
-          "max_file_bytes": 8886,
-          "compressed_bytes": 6778
+          "bytes": 20364,
+          "files": 14,
+          "max_file_bytes": 11551,
+          "compressed_bytes": 8813
         },
-        "sha256": "629fc4ee309fc27a05e75bf0f567d31d66f2afd00652fe8fa272c3877dedf463"
+        "sha256": "dbfbcdfad8892f732a58779dfd34229cda85f08fabd54aec691467da77a53e5e"
       },
       "7897adeabbad26d066b097f7cf71a72c77684177": {
         "rows": [],
@@ -704,7 +715,7 @@
         },
         "sha256": "978563f55ea0de6754d99d031918edd1d4e392920fd2d649ae1bbbb3d99595e7"
       },
-      "be093e1b9468746c5f1d2365ecc8d5a4fd5e066b": {
+      "c2fb6cfc5cef633ad9c011d9702d3ee81104ab53": {
         "rows": [],
         "recovery": {
           "bytes": 0,
@@ -712,7 +723,7 @@
           "max_file_bytes": 0,
           "compressed_bytes": 0
         },
-        "sha256": "3c0436a800babfe7ba29e14b76b362a27ed07ee3372f3da0725b44700e0a521a"
+        "sha256": "23ed9f0e395c2b1f93d4bc735fc27bd26043424309d38c5d3a8a7b8bfbf1e27e"
       },
       "600567dfc4da8ee89d23c39512278143ec3ad707": {
         "rows": [],
@@ -747,26 +758,33 @@
     }
   },
   "branch_tree_scan": {
-    "fetched": 8,
-    "reused": 58,
+    "fetched": 3,
+    "reused": 64,
     "incomplete": 0,
-    "cached_heads": 66
+    "cached_heads": 67
   },
   "recovery_tree_capacity": {
     "status": "MEASURED",
-    "max_branch_bytes": 15664,
-    "max_file_bytes": 8886,
-    "branches_with_evidence": 30,
+    "max_branch_bytes": 20364,
+    "max_file_bytes": 11551,
+    "branches_with_evidence": 31,
     "largest_branches": [
       {
-        "branch": "fix/guardian-telemetry-contract-20261215",
-        "bytes": 15664,
-        "files": 11,
-        "max_file_bytes": 8886,
-        "compressed_bytes": 6778
+        "branch": "main",
+        "bytes": 20364,
+        "files": 14,
+        "max_file_bytes": 11551,
+        "compressed_bytes": 8813
       },
       {
-        "branch": "main",
+        "branch": "fix/guardian-merge-gate-20261215",
+        "bytes": 17233,
+        "files": 12,
+        "max_file_bytes": 9775,
+        "compressed_bytes": 7458
+      },
+      {
+        "branch": "fix/guardian-telemetry-contract-20261215",
         "bytes": 15664,
         "files": 11,
         "max_file_bytes": 8886,
@@ -806,13 +824,6 @@
         "files": 8,
         "max_file_bytes": 6221,
         "compressed_bytes": 4743
-      },
-      {
-        "branch": "fix/native-exit-discovery-peer-integrity-20261214",
-        "bytes": 10964,
-        "files": 8,
-        "max_file_bytes": 6221,
-        "compressed_bytes": 4743
       }
     ],
     "basis": "largest current branch tree, not sum of copies or Git history"
@@ -823,23 +834,23 @@
     "status": "FRESH_RECEIPT",
     "source_ref": "main",
     "source_path": "state/latest.json",
-    "receipt_pin": "2e2ea85c078439a4983f2449e8d862516b726110",
-    "observed_at": "2026-12-14T21:03:44.077386+00:00",
-    "age_hours": 11.33,
+    "receipt_pin": "0704c1408509018140eb1a04755564ea0ab89ef3",
+    "observed_at": "2026-12-15T19:38:28.988515+00:00",
+    "age_hours": 7.03,
     "freshness_budget_hours": 12,
     "source_counts": {
       "metadata.observable_cells": 72,
       "metadata.proven_cells": 0,
       "metadata.fusion_registered": 11,
-      "metadata.fusion_settled": 143,
-      "fusion_research.decision_count": 704,
-      "fusion_research.outcome_count": 616
+      "metadata.fusion_settled": 77,
+      "fusion_research.decision_count": 759,
+      "fusion_research.outcome_count": 693
     },
     "source_labels": {},
     "source_failure": false,
     "research_effectiveness_verified": false,
     "trade_authorized": false,
-    "receipt_identity": "25d0a67b135643f32a8a6dcc4ced66cf557cd256a2a7181585183ce00d428755",
+    "receipt_identity": "fe542f578a0e24465a7d810155a0a0cabc6779224ff485d0028800715bf24f2f",
     "new_independent_evidence_proven": false,
     "cross_repo_trial_count_verified": false,
     "receipt_scope": [
@@ -852,31 +863,33 @@
       "metadata.observable_cells": 0,
       "metadata.proven_cells": 0,
       "metadata.fusion_registered": 0,
-      "metadata.fusion_settled": 143,
-      "fusion_research.decision_count": 11,
-      "fusion_research.outcome_count": 154
+      "metadata.fusion_settled": -66,
+      "fusion_research.decision_count": 55,
+      "fusion_research.outcome_count": 77
     },
     "unverified_streak": 0,
     "last_verified": {
-      "receipt_pin": "2e2ea85c078439a4983f2449e8d862516b726110",
-      "observed_at": "2026-12-14T21:03:44.077386+00:00",
+      "receipt_pin": "0704c1408509018140eb1a04755564ea0ab89ef3",
+      "observed_at": "2026-12-15T19:38:28.988515+00:00",
       "status": "FRESH_RECEIPT",
       "source_counts": {
         "metadata.observable_cells": 72,
         "metadata.proven_cells": 0,
         "metadata.fusion_registered": 11,
-        "metadata.fusion_settled": 143,
-        "fusion_research.decision_count": 704,
-        "fusion_research.outcome_count": 616
+        "metadata.fusion_settled": 77,
+        "fusion_research.decision_count": 759,
+        "fusion_research.outcome_count": 693
       },
-      "receipt_identity": "25d0a67b135643f32a8a6dcc4ced66cf557cd256a2a7181585183ce00d428755",
+      "receipt_identity": "fe542f578a0e24465a7d810155a0a0cabc6779224ff485d0028800715bf24f2f",
       "source_scope": [
         "evsayar33-oss/temel_eaverse",
         "main",
         "state/latest.json"
       ]
     },
-    "decreased_counters": [],
+    "decreased_counters": [
+      "metadata.fusion_settled"
+    ],
     "counter_deltas_are_independent_trials": false
   },
   "capacity_history": {
@@ -931,140 +944,151 @@
           "recovery_store_largest_tree_bytes": 15664,
           "recovery_store_max_file_bytes": 8886
         }
+      },
+      {
+        "observed_at": "2026-12-16T02:40:01.022500+00:00",
+        "metrics": {
+          "repository_bytes": 7433216,
+          "cache_bytes": 3104436225,
+          "artifact_bytes": 177689,
+          "release_asset_bytes": 76964,
+          "recovery_store_largest_tree_bytes": 20364,
+          "recovery_store_max_file_bytes": 11551
+        }
       }
     ],
     "forecasts": {
       "artifact_bytes": {
-        "samples": 5,
-        "intervals": 4,
-        "current_bytes": 165965,
+        "samples": 6,
+        "intervals": 5,
+        "current_bytes": 177689,
         "warning_budget_bytes": 419430400,
         "basis": "MEASURED_DAILY_SCENARIOS",
-        "median_growth_bytes_per_day": 17936,
+        "median_growth_bytes_per_day": 17600,
         "stress_growth_bytes_per_day": 21479,
         "projected_bytes": {
           "7": {
-            "baseline": 291518,
-            "stress": 316318
+            "baseline": 300887,
+            "stress": 328042
           },
           "30": {
-            "baseline": 704047,
-            "stress": 810334
+            "baseline": 705678,
+            "stress": 822058
           },
           "90": {
-            "baseline": 1780212,
-            "stress": 2099073
+            "baseline": 1761657,
+            "stress": 2110797
           },
           "365": {
-            "baseline": 6712634,
-            "stress": 8005794
+            "baseline": 6601560,
+            "stress": 8017518
           },
           "1095": {
-            "baseline": 19805973,
-            "stress": 23685451
+            "baseline": 19449301,
+            "stress": 23697175
           },
           "1825": {
-            "baseline": 32899312,
-            "stress": 39365108
+            "baseline": 32297042,
+            "stress": 39376832
           }
         },
-        "days_to_warning_budget": 23375.48,
-        "stress_days_to_warning_budget": 19519.75
+        "days_to_warning_budget": 23821.66,
+        "stress_days_to_warning_budget": 19519.21
       },
       "cache_bytes": {
-        "samples": 5,
-        "intervals": 4,
+        "samples": 6,
+        "intervals": 5,
         "current_bytes": 3104436225,
         "warning_budget_bytes": 8589934592,
         "basis": "MEASURED_DAILY_SCENARIOS",
-        "median_growth_bytes_per_day": 26700166,
+        "median_growth_bytes_per_day": 0,
         "stress_growth_bytes_per_day": 264416059,
         "projected_bytes": {
           "7": {
-            "baseline": 3291337388,
+            "baseline": 3104436225,
             "stress": 4955348636
           },
           "30": {
-            "baseline": 3905441210,
+            "baseline": 3104436225,
             "stress": 11036917986
           },
           "90": {
-            "baseline": 5507451179,
+            "baseline": 3104436225,
             "stress": 26901881509
           },
           "365": {
-            "baseline": 12849996872,
+            "baseline": 3104436225,
             "stress": 99616297654
           },
           "1095": {
-            "baseline": 32341118167,
+            "baseline": 3104436225,
             "stress": 292640020513
           },
           "1825": {
-            "baseline": 51832239462,
+            "baseline": 3104436225,
             "stress": 485663743371
           }
         },
-        "days_to_warning_budget": 205.45,
+        "days_to_warning_budget": null,
         "stress_days_to_warning_budget": 20.75
       },
       "recovery_store_largest_tree_bytes": {
-        "samples": 3,
-        "intervals": 2,
-        "current_bytes": 15664,
+        "samples": 4,
+        "intervals": 3,
+        "current_bytes": 20364,
         "warning_budget_bytes": 67108864,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "recovery_store_max_file_bytes": {
-        "samples": 3,
-        "intervals": 2,
-        "current_bytes": 8886,
+        "samples": 4,
+        "intervals": 3,
+        "current_bytes": 11551,
         "warning_budget_bytes": 16777216,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "release_asset_bytes": {
-        "samples": 3,
-        "intervals": 2,
-        "current_bytes": 52437,
+        "samples": 4,
+        "intervals": 3,
+        "current_bytes": 76964,
         "warning_budget_bytes": null,
         "basis": "INSUFFICIENT_HISTORY"
       },
       "repository_bytes": {
-        "samples": 5,
-        "intervals": 4,
-        "current_bytes": 6188032,
+        "samples": 6,
+        "intervals": 5,
+        "current_bytes": 7433216,
         "warning_budget_bytes": 734003200,
         "basis": "MEASURED_DAILY_SCENARIOS",
-        "median_growth_bytes_per_day": 325063,
+        "median_growth_bytes_per_day": 1327973,
         "stress_growth_bytes_per_day": 2696006,
         "projected_bytes": {
           "7": {
-            "baseline": 8463472,
-            "stress": 25060073
+            "baseline": 16729024,
+            "stress": 26305257
           },
           "30": {
-            "baseline": 15939918,
-            "stress": 87068208
+            "baseline": 47272392,
+            "stress": 88313392
           },
           "90": {
-            "baseline": 35443690,
-            "stress": 248828559
+            "baseline": 126950743,
+            "stress": 250073743
           },
           "365": {
-            "baseline": 124835980,
-            "stress": 990230168
+            "baseline": 492143187,
+            "stress": 991475352
           },
           "1095": {
-            "baseline": 362131877,
-            "stress": 2958314439
+            "baseline": 1461563130,
+            "stress": 2959559623
           },
           "1825": {
-            "baseline": 599427774,
-            "stress": 4926398710
+            "baseline": 2430983073,
+            "stress": 4927643894
           }
         },
-        "days_to_warning_budget": 2239.0,
-        "stress_days_to_warning_budget": 269.96
+        "days_to_warning_budget": 547.13,
+        "stress_days_to_warning_budget": 269.5
       }
     }
   },
