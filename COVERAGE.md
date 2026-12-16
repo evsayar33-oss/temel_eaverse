@@ -2,7 +2,7 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-16T17:38:28+00:00
+Son gözlem (UTC): 2026-12-16T21:11:38+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
@@ -10,11 +10,11 @@ Son gözlem (UTC): 2026-12-16T17:38:28+00:00
 | Şu anda hesaplanabilir | 53,648 |
 | Şu anda veri eksik | 99,424 |
 | En az bir kez hesaplanabilir | 61,514 |
-| İleri fiyat bekliyor | 55,854 |
+| İleri fiyat bekliyor | 55,578 |
 | Gerçek fiyatla sonuçlanmış yöntem | 27,662 |
 | Henüz fiyatlı sonucu olmayan | 125,410 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 110,364 |
+| Toplam fiyatlı yöntem-pencere | 117,924 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -31,8 +31,8 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SPY/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/1Y | 2126 | 1086 | 1040 | 1086 | 0 | 2126 |
-| QQQ/4S | 2126 | 172 | 1954 | 182 | 568 | 1558 |
-| QQQ/1G | 2126 | 172 | 1954 | 182 | 568 | 1558 |
+| QQQ/4S | 2126 | 172 | 1954 | 172 | 568 | 1558 |
+| QQQ/1G | 2126 | 172 | 1954 | 172 | 568 | 1558 |
 | QQQ/1H | 2126 | 1074 | 1052 | 1078 | 1074 | 1052 |
 | QQQ/1A | 2126 | 304 | 1822 | 304 | 0 | 2126 |
 | QQQ/3A | 2126 | 174 | 1952 | 174 | 0 | 2126 |
@@ -79,8 +79,8 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | CPER/1A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
 | CPER/3A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
 | CPER/1Y | 2126 | 172 | 1954 | 300 | 0 | 2126 |
-| USO/4S | 2126 | 172 | 1954 | 300 | 568 | 1558 |
-| USO/1G | 2126 | 172 | 1954 | 300 | 568 | 1558 |
+| USO/4S | 2126 | 172 | 1954 | 172 | 568 | 1558 |
+| USO/1G | 2126 | 172 | 1954 | 172 | 568 | 1558 |
 | USO/1H | 2126 | 560 | 1566 | 1590 | 2102 | 24 |
 | USO/1A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
 | USO/3A | 2126 | 174 | 1952 | 302 | 0 | 2126 |
