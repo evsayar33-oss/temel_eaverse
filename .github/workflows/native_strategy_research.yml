@@ -92,7 +92,7 @@ jobs:
           fi
       - name: Upload independent study diagnostics (not trading signals)
         if: always() && github.event_name != 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: native-mesh-${{ github.run_id }}
           path: out/native_mesh/
