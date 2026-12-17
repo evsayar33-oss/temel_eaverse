@@ -2,13 +2,13 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-17T00:38:25+00:00
+Son gözlem (UTC): 2026-12-17T06:02:18+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 153,072 |
-| Şu anda hesaplanabilir | 49,924 |
-| Şu anda veri eksik | 103,148 |
+| Şu anda hesaplanabilir | 50,628 |
+| Şu anda veri eksik | 102,444 |
 | En az bir kez hesaplanabilir | 61,514 |
 | İleri fiyat bekliyor | 55,578 |
 | Gerçek fiyatla sonuçlanmış yöntem | 27,662 |
@@ -31,10 +31,10 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SPY/1A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/3A | 2126 | 1088 | 1038 | 1088 | 0 | 2126 |
 | SPY/1Y | 2126 | 1086 | 1040 | 1086 | 0 | 2126 |
-| QQQ/4S | 2126 | 80 | 2046 | 172 | 568 | 1558 |
-| QQQ/1G | 2126 | 80 | 2046 | 172 | 568 | 1558 |
-| QQQ/1H | 2126 | 560 | 1566 | 1078 | 1074 | 1052 |
-| QQQ/1A | 2126 | 174 | 1952 | 304 | 0 | 2126 |
+| QQQ/4S | 2126 | 110 | 2016 | 172 | 568 | 1558 |
+| QQQ/1G | 2126 | 110 | 2016 | 172 | 568 | 1558 |
+| QQQ/1H | 2126 | 1074 | 1052 | 1078 | 1074 | 1052 |
+| QQQ/1A | 2126 | 304 | 1822 | 304 | 0 | 2126 |
 | QQQ/3A | 2126 | 174 | 1952 | 174 | 0 | 2126 |
 | QQQ/1Y | 2126 | 172 | 1954 | 172 | 0 | 2126 |
 | DIA/4S | 2126 | 186 | 1940 | 312 | 312 | 1814 |
