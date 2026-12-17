@@ -2,7 +2,7 @@
 
 Kaynak: her birleşik gözlem · katalog: 2126 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-17T20:37:36+00:00
+Son gözlem (UTC): 2026-12-17T22:30:54+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
