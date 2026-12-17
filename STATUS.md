@@ -1,6 +1,6 @@
 # Capital Fusion — Durum merkezi
 
-**Son kayıtlı gözlem (UTC):** 2026-12-17T13:49:35.820340+00:00  
+**Son kayıtlı gözlem (UTC):** 2026-12-17T15:10:47.130054+00:00  
 **Sürüm:** CAPITAL_FUSION_V1 · **Tür:** İlk görülen gerçek kaynaklarla araştırma
 
 > Bu rapor her başarılı gözlemde otomatik yenilenir. Eski tarih görünüyorsa [gözlem iş akışına](https://github.com/evsayar33-oss/temel_eaverse/actions/workflows/observe.yml) bak. Paper/LIVE işlem onayı değildir.
@@ -20,7 +20,7 @@
 | Örtüşmeyen fiyatlı geçmiş pencere | 264 |
 | Ölçülen geçmiş yöntem-varlık-vade sonucu | 24.714 |
 | Kayıtlı ileri karar | 858 |
-| Sonuç kaydı oluşan ileri pencere (fiyatlanamayan dahil) | 737 |
+| Sonuç kaydı oluşan ileri pencere (fiyatlanamayan dahil) | 748 |
 | Raporlanan son araştırma kohortlarında fiyatlı ileri pencere | 209 |
 | Bağımsız inceleme bekleyen aktif çalışma | 0 |
 
