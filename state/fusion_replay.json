@@ -1,12 +1,12 @@
 {
   "schema": "CAPITAL_ARCHIVE_EXPLORATORY_V1",
-  "as_of": "2026-12-16T02:41:18.087638+00:00",
-  "source_sha": "38f236e92c3a7ad65f00f04cbf9a5e115c0c31b2",
+  "as_of": "2026-12-17T00:38:25.753872+00:00",
+  "source_sha": "3e6b3768797aa032f68467e552433d2ac7bfa21b",
   "archive_counts": {
     "rotation": 96,
-    "macro": 24,
-    "adaptive": 33,
-    "native": 33
+    "macro": 25,
+    "adaptive": 35,
+    "native": 35
   },
   "decision_count": 759,
   "priced_count": 726,
@@ -65049,7 +65049,7 @@
         [
           "flow:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics:all",
@@ -65059,12 +65059,12 @@
         [
           "statistics:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity:all",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "liquidity:all:reverse",
@@ -65079,7 +65079,7 @@
         [
           "macro:all:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "position:all",
@@ -65089,12 +65089,12 @@
         [
           "position:all:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "rotation:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "rotation:all:reverse",
@@ -65104,7 +65104,7 @@
         [
           "technical:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "technical:all:reverse",
@@ -65114,12 +65114,12 @@
         [
           "regime:all",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "regime:all:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "flow+statistics:all",
@@ -65129,7 +65129,7 @@
         [
           "flow+statistics:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics:majority",
@@ -65139,7 +65139,7 @@
         [
           "flow+statistics:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity:all",
@@ -65169,7 +65169,7 @@
         [
           "flow+macro:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro:majority",
@@ -65179,7 +65179,7 @@
         [
           "flow+macro:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+position:all",
@@ -65189,7 +65189,7 @@
         [
           "flow+position:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+position:majority",
@@ -65199,7 +65199,7 @@
         [
           "flow+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+rotation:all",
@@ -65289,7 +65289,7 @@
         [
           "statistics+macro:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro:majority",
@@ -65299,7 +65299,7 @@
         [
           "statistics+macro:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+position:all",
@@ -65309,7 +65309,7 @@
         [
           "statistics+position:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+position:majority",
@@ -65319,7 +65319,7 @@
         [
           "statistics+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+rotation:all",
@@ -65424,7 +65424,7 @@
         [
           "liquidity+rotation:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+rotation:all:reverse",
@@ -65434,7 +65434,7 @@
         [
           "liquidity+rotation:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+rotation:majority:reverse",
@@ -65444,7 +65444,7 @@
         [
           "liquidity+technical:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+technical:all:reverse",
@@ -65454,7 +65454,7 @@
         [
           "liquidity+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+technical:majority:reverse",
@@ -65464,7 +65464,7 @@
         [
           "liquidity+regime:all",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "liquidity+regime:all:reverse",
@@ -65474,7 +65474,7 @@
         [
           "liquidity+regime:majority",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "liquidity+regime:majority:reverse",
@@ -65489,7 +65489,7 @@
         [
           "macro+position:all:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "macro+position:majority",
@@ -65499,7 +65499,7 @@
         [
           "macro+position:majority:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "macro+rotation:all",
@@ -65549,7 +65549,7 @@
         [
           "macro+regime:all:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "macro+regime:majority",
@@ -65559,7 +65559,7 @@
         [
           "macro+regime:majority:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "position+rotation:all",
@@ -65609,7 +65609,7 @@
         [
           "position+regime:all:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "position+regime:majority",
@@ -65619,12 +65619,12 @@
         [
           "position+regime:majority:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "rotation+technical:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "rotation+technical:all:reverse",
@@ -65634,7 +65634,7 @@
         [
           "rotation+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "rotation+technical:majority:reverse",
@@ -65644,7 +65644,7 @@
         [
           "rotation+regime:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "rotation+regime:all:reverse",
@@ -65654,7 +65654,7 @@
         [
           "rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "rotation+regime:majority:reverse",
@@ -65664,7 +65664,7 @@
         [
           "technical+regime:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "technical+regime:all:reverse",
@@ -65674,7 +65674,7 @@
         [
           "technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "technical+regime:majority:reverse",
@@ -65709,7 +65709,7 @@
         [
           "flow+statistics+macro:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro:majority",
@@ -65719,7 +65719,7 @@
         [
           "flow+statistics+macro:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+position:all",
@@ -65729,7 +65729,7 @@
         [
           "flow+statistics+position:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+position:majority",
@@ -65739,7 +65739,7 @@
         [
           "flow+statistics+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+rotation:all",
@@ -65819,7 +65819,7 @@
         [
           "flow+liquidity+macro:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+position:all",
@@ -65839,7 +65839,7 @@
         [
           "flow+liquidity+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+rotation:all",
@@ -65854,7 +65854,7 @@
         [
           "flow+liquidity+rotation:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+rotation:majority:reverse",
@@ -65874,7 +65874,7 @@
         [
           "flow+liquidity+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+technical:majority:reverse",
@@ -65894,7 +65894,7 @@
         [
           "flow+liquidity+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+regime:majority:reverse",
@@ -65909,7 +65909,7 @@
         [
           "flow+macro+position:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+position:majority",
@@ -65919,7 +65919,7 @@
         [
           "flow+macro+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+rotation:all",
@@ -65939,7 +65939,7 @@
         [
           "flow+macro+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+technical:all",
@@ -65959,7 +65959,7 @@
         [
           "flow+macro+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+regime:all",
@@ -65979,7 +65979,7 @@
         [
           "flow+macro+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+position+rotation:all",
@@ -65999,7 +65999,7 @@
         [
           "flow+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+position+technical:all",
@@ -66019,7 +66019,7 @@
         [
           "flow+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+position+regime:all",
@@ -66039,7 +66039,7 @@
         [
           "flow+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+rotation+technical:all",
@@ -66074,7 +66074,7 @@
         [
           "flow+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+rotation+regime:majority:reverse",
@@ -66094,7 +66094,7 @@
         [
           "flow+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+technical+regime:majority:reverse",
@@ -66119,7 +66119,7 @@
         [
           "statistics+liquidity+macro:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+position:all",
@@ -66139,7 +66139,7 @@
         [
           "statistics+liquidity+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+rotation:all",
@@ -66154,7 +66154,7 @@
         [
           "statistics+liquidity+rotation:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+rotation:majority:reverse",
@@ -66174,7 +66174,7 @@
         [
           "statistics+liquidity+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+technical:majority:reverse",
@@ -66194,7 +66194,7 @@
         [
           "statistics+liquidity+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+regime:majority:reverse",
@@ -66209,7 +66209,7 @@
         [
           "statistics+macro+position:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+position:majority",
@@ -66219,7 +66219,7 @@
         [
           "statistics+macro+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+rotation:all",
@@ -66239,7 +66239,7 @@
         [
           "statistics+macro+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+technical:all",
@@ -66259,7 +66259,7 @@
         [
           "statistics+macro+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+regime:all",
@@ -66279,7 +66279,7 @@
         [
           "statistics+macro+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+position+rotation:all",
@@ -66299,7 +66299,7 @@
         [
           "statistics+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+position+technical:all",
@@ -66319,7 +66319,7 @@
         [
           "statistics+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+position+regime:all",
@@ -66339,7 +66339,7 @@
         [
           "statistics+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+rotation+technical:all",
@@ -66374,7 +66374,7 @@
         [
           "statistics+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+rotation+regime:majority:reverse",
@@ -66394,7 +66394,7 @@
         [
           "statistics+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+technical+regime:majority:reverse",
@@ -66419,7 +66419,7 @@
         [
           "liquidity+macro+position:majority:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "liquidity+macro+rotation:all",
@@ -66434,7 +66434,7 @@
         [
           "liquidity+macro+rotation:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+rotation:majority:reverse",
@@ -66454,7 +66454,7 @@
         [
           "liquidity+macro+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+technical:majority:reverse",
@@ -66474,12 +66474,12 @@
         [
           "liquidity+macro+regime:majority",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "liquidity+macro+regime:majority:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "liquidity+position+rotation:all",
@@ -66494,7 +66494,7 @@
         [
           "liquidity+position+rotation:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+position+rotation:majority:reverse",
@@ -66514,7 +66514,7 @@
         [
           "liquidity+position+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+position+technical:majority:reverse",
@@ -66534,17 +66534,17 @@
         [
           "liquidity+position+regime:majority",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "liquidity+position+regime:majority:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "liquidity+rotation+technical:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+rotation+technical:all:reverse",
@@ -66554,7 +66554,7 @@
         [
           "liquidity+rotation+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+rotation+technical:majority:reverse",
@@ -66564,7 +66564,7 @@
         [
           "liquidity+rotation+regime:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+rotation+regime:all:reverse",
@@ -66574,7 +66574,7 @@
         [
           "liquidity+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+rotation+regime:majority:reverse",
@@ -66584,7 +66584,7 @@
         [
           "liquidity+technical+regime:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+technical+regime:all:reverse",
@@ -66594,7 +66594,7 @@
         [
           "liquidity+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+technical+regime:majority:reverse",
@@ -66619,7 +66619,7 @@
         [
           "macro+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "macro+position+technical:all",
@@ -66639,7 +66639,7 @@
         [
           "macro+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "macro+position+regime:all",
@@ -66649,7 +66649,7 @@
         [
           "macro+position+regime:all:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "macro+position+regime:majority",
@@ -66659,7 +66659,7 @@
         [
           "macro+position+regime:majority:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "macro+rotation+technical:all",
@@ -66694,7 +66694,7 @@
         [
           "macro+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "macro+rotation+regime:majority:reverse",
@@ -66714,7 +66714,7 @@
         [
           "macro+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "macro+technical+regime:majority:reverse",
@@ -66754,7 +66754,7 @@
         [
           "position+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "position+rotation+regime:majority:reverse",
@@ -66774,7 +66774,7 @@
         [
           "position+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "position+technical+regime:majority:reverse",
@@ -66784,7 +66784,7 @@
         [
           "rotation+technical+regime:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "rotation+technical+regime:all:reverse",
@@ -66794,7 +66794,7 @@
         [
           "rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "rotation+technical+regime:majority:reverse",
@@ -66819,7 +66819,7 @@
         [
           "flow+statistics+liquidity+macro:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+position:all",
@@ -66839,7 +66839,7 @@
         [
           "flow+statistics+liquidity+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+rotation:all",
@@ -66854,7 +66854,7 @@
         [
           "flow+statistics+liquidity+rotation:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+rotation:majority:reverse",
@@ -66874,7 +66874,7 @@
         [
           "flow+statistics+liquidity+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+technical:majority:reverse",
@@ -66894,7 +66894,7 @@
         [
           "flow+statistics+liquidity+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+regime:majority:reverse",
@@ -66909,7 +66909,7 @@
         [
           "flow+statistics+macro+position:all:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+position:majority",
@@ -66919,7 +66919,7 @@
         [
           "flow+statistics+macro+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+rotation:all",
@@ -66939,7 +66939,7 @@
         [
           "flow+statistics+macro+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+technical:all",
@@ -66959,7 +66959,7 @@
         [
           "flow+statistics+macro+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+regime:all",
@@ -66979,7 +66979,7 @@
         [
           "flow+statistics+macro+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+position+rotation:all",
@@ -66999,7 +66999,7 @@
         [
           "flow+statistics+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+position+technical:all",
@@ -67019,7 +67019,7 @@
         [
           "flow+statistics+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+position+regime:all",
@@ -67039,7 +67039,7 @@
         [
           "flow+statistics+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+rotation+technical:all",
@@ -67074,7 +67074,7 @@
         [
           "flow+statistics+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+rotation+regime:majority:reverse",
@@ -67094,7 +67094,7 @@
         [
           "flow+statistics+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+technical+regime:majority:reverse",
@@ -67119,7 +67119,7 @@
         [
           "flow+liquidity+macro+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+rotation:all",
@@ -67254,7 +67254,7 @@
         [
           "flow+liquidity+rotation+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+rotation+technical:majority:reverse",
@@ -67274,7 +67274,7 @@
         [
           "flow+liquidity+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+rotation+regime:majority:reverse",
@@ -67294,7 +67294,7 @@
         [
           "flow+liquidity+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+technical+regime:majority:reverse",
@@ -67319,7 +67319,7 @@
         [
           "flow+macro+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+position+technical:all",
@@ -67339,7 +67339,7 @@
         [
           "flow+macro+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+position+regime:all",
@@ -67359,7 +67359,7 @@
         [
           "flow+macro+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+rotation+technical:all",
@@ -67379,7 +67379,7 @@
         [
           "flow+macro+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+rotation+regime:all",
@@ -67439,7 +67439,7 @@
         [
           "flow+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+position+rotation+regime:all",
@@ -67494,7 +67494,7 @@
         [
           "flow+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+rotation+technical+regime:majority:reverse",
@@ -67519,7 +67519,7 @@
         [
           "statistics+liquidity+macro+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+rotation:all",
@@ -67654,7 +67654,7 @@
         [
           "statistics+liquidity+rotation+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+rotation+technical:majority:reverse",
@@ -67674,7 +67674,7 @@
         [
           "statistics+liquidity+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+rotation+regime:majority:reverse",
@@ -67694,7 +67694,7 @@
         [
           "statistics+liquidity+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+technical+regime:majority:reverse",
@@ -67719,7 +67719,7 @@
         [
           "statistics+macro+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+position+technical:all",
@@ -67739,7 +67739,7 @@
         [
           "statistics+macro+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+position+regime:all",
@@ -67759,7 +67759,7 @@
         [
           "statistics+macro+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+rotation+technical:all",
@@ -67779,7 +67779,7 @@
         [
           "statistics+macro+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+rotation+regime:all",
@@ -67839,7 +67839,7 @@
         [
           "statistics+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+position+rotation+regime:all",
@@ -67894,7 +67894,7 @@
         [
           "statistics+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+rotation+technical+regime:majority:reverse",
@@ -67959,7 +67959,7 @@
         [
           "liquidity+macro+position+regime:majority:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "liquidity+macro+rotation+technical:all",
@@ -67974,7 +67974,7 @@
         [
           "liquidity+macro+rotation+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+rotation+technical:majority:reverse",
@@ -67994,7 +67994,7 @@
         [
           "liquidity+macro+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+rotation+regime:majority:reverse",
@@ -68014,7 +68014,7 @@
         [
           "liquidity+macro+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+technical+regime:majority:reverse",
@@ -68034,7 +68034,7 @@
         [
           "liquidity+position+rotation+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+position+rotation+technical:majority:reverse",
@@ -68054,7 +68054,7 @@
         [
           "liquidity+position+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+position+rotation+regime:majority:reverse",
@@ -68074,7 +68074,7 @@
         [
           "liquidity+position+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+position+technical+regime:majority:reverse",
@@ -68084,7 +68084,7 @@
         [
           "liquidity+rotation+technical+regime:all",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+rotation+technical+regime:all:reverse",
@@ -68094,7 +68094,7 @@
         [
           "liquidity+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+rotation+technical+regime:majority:reverse",
@@ -68119,7 +68119,7 @@
         [
           "macro+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "macro+position+rotation+regime:all",
@@ -68174,7 +68174,7 @@
         [
           "macro+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "macro+rotation+technical+regime:majority:reverse",
@@ -68194,7 +68194,7 @@
         [
           "position+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "position+rotation+technical+regime:majority:reverse",
@@ -68219,7 +68219,7 @@
         [
           "flow+statistics+liquidity+macro+position:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+macro+rotation:all",
@@ -68354,7 +68354,7 @@
         [
           "flow+statistics+liquidity+rotation+technical:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+rotation+technical:majority:reverse",
@@ -68374,7 +68374,7 @@
         [
           "flow+statistics+liquidity+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+rotation+regime:majority:reverse",
@@ -68394,7 +68394,7 @@
         [
           "flow+statistics+liquidity+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+technical+regime:majority:reverse",
@@ -68419,7 +68419,7 @@
         [
           "flow+statistics+macro+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+position+technical:all",
@@ -68439,7 +68439,7 @@
         [
           "flow+statistics+macro+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+position+regime:all",
@@ -68459,7 +68459,7 @@
         [
           "flow+statistics+macro+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+rotation+technical:all",
@@ -68479,7 +68479,7 @@
         [
           "flow+statistics+macro+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+rotation+regime:all",
@@ -68539,7 +68539,7 @@
         [
           "flow+statistics+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+position+rotation+regime:all",
@@ -68594,7 +68594,7 @@
         [
           "flow+statistics+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+rotation+technical+regime:majority:reverse",
@@ -68619,7 +68619,7 @@
         [
           "flow+liquidity+macro+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+position+technical:all",
@@ -68639,7 +68639,7 @@
         [
           "flow+liquidity+macro+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+position+regime:all",
@@ -68659,7 +68659,7 @@
         [
           "flow+liquidity+macro+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+rotation+technical:all",
@@ -68694,7 +68694,7 @@
         [
           "flow+liquidity+macro+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+rotation+regime:majority:reverse",
@@ -68714,7 +68714,7 @@
         [
           "flow+liquidity+macro+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+technical+regime:majority:reverse",
@@ -68754,7 +68754,7 @@
         [
           "flow+liquidity+position+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+position+rotation+regime:majority:reverse",
@@ -68774,7 +68774,7 @@
         [
           "flow+liquidity+position+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+position+technical+regime:majority:reverse",
@@ -68794,7 +68794,7 @@
         [
           "flow+liquidity+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+rotation+technical+regime:majority:reverse",
@@ -68819,7 +68819,7 @@
         [
           "flow+macro+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+position+rotation+regime:all",
@@ -68839,7 +68839,7 @@
         [
           "flow+macro+position+rotation+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+position+technical+regime:all",
@@ -68859,7 +68859,7 @@
         [
           "flow+macro+position+technical+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+macro+rotation+technical+regime:all",
@@ -68919,7 +68919,7 @@
         [
           "statistics+liquidity+macro+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+position+technical:all",
@@ -68939,7 +68939,7 @@
         [
           "statistics+liquidity+macro+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+position+regime:all",
@@ -68959,7 +68959,7 @@
         [
           "statistics+liquidity+macro+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+rotation+technical:all",
@@ -68994,7 +68994,7 @@
         [
           "statistics+liquidity+macro+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+rotation+regime:majority:reverse",
@@ -69014,7 +69014,7 @@
         [
           "statistics+liquidity+macro+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+technical+regime:majority:reverse",
@@ -69054,7 +69054,7 @@
         [
           "statistics+liquidity+position+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+position+rotation+regime:majority:reverse",
@@ -69074,7 +69074,7 @@
         [
           "statistics+liquidity+position+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+position+technical+regime:majority:reverse",
@@ -69094,7 +69094,7 @@
         [
           "statistics+liquidity+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+rotation+technical+regime:majority:reverse",
@@ -69119,7 +69119,7 @@
         [
           "statistics+macro+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+position+rotation+regime:all",
@@ -69139,7 +69139,7 @@
         [
           "statistics+macro+position+rotation+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+position+technical+regime:all",
@@ -69159,7 +69159,7 @@
         [
           "statistics+macro+position+technical+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+macro+rotation+technical+regime:all",
@@ -69234,7 +69234,7 @@
         [
           "liquidity+macro+position+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+position+rotation+regime:majority:reverse",
@@ -69254,7 +69254,7 @@
         [
           "liquidity+macro+position+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+position+technical+regime:majority:reverse",
@@ -69274,7 +69274,7 @@
         [
           "liquidity+macro+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+rotation+technical+regime:majority:reverse",
@@ -69294,7 +69294,7 @@
         [
           "liquidity+position+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+position+rotation+technical+regime:majority:reverse",
@@ -69339,7 +69339,7 @@
         [
           "flow+statistics+liquidity+macro+position+rotation:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+macro+position+technical:all",
@@ -69359,7 +69359,7 @@
         [
           "flow+statistics+liquidity+macro+position+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+macro+position+regime:all",
@@ -69379,7 +69379,7 @@
         [
           "flow+statistics+liquidity+macro+position+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+macro+rotation+technical:all",
@@ -69414,7 +69414,7 @@
         [
           "flow+statistics+liquidity+macro+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+macro+rotation+regime:majority:reverse",
@@ -69434,7 +69434,7 @@
         [
           "flow+statistics+liquidity+macro+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+macro+technical+regime:majority:reverse",
@@ -69474,7 +69474,7 @@
         [
           "flow+statistics+liquidity+position+rotation+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+position+rotation+regime:majority:reverse",
@@ -69494,7 +69494,7 @@
         [
           "flow+statistics+liquidity+position+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+position+technical+regime:majority:reverse",
@@ -69514,7 +69514,7 @@
         [
           "flow+statistics+liquidity+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+rotation+technical+regime:majority:reverse",
@@ -69539,7 +69539,7 @@
         [
           "flow+statistics+macro+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+position+rotation+regime:all",
@@ -69559,7 +69559,7 @@
         [
           "flow+statistics+macro+position+rotation+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+position+technical+regime:all",
@@ -69579,7 +69579,7 @@
         [
           "flow+statistics+macro+position+technical+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+macro+rotation+technical+regime:all",
@@ -69639,7 +69639,7 @@
         [
           "flow+liquidity+macro+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+position+rotation+regime:all",
@@ -69694,7 +69694,7 @@
         [
           "flow+liquidity+macro+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+rotation+technical+regime:majority:reverse",
@@ -69714,7 +69714,7 @@
         [
           "flow+liquidity+position+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+position+rotation+technical+regime:majority:reverse",
@@ -69739,7 +69739,7 @@
         [
           "flow+macro+position+rotation+technical+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+position+rotation+technical:all",
@@ -69759,7 +69759,7 @@
         [
           "statistics+liquidity+macro+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+position+rotation+regime:all",
@@ -69814,7 +69814,7 @@
         [
           "statistics+liquidity+macro+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+macro+rotation+technical+regime:majority:reverse",
@@ -69834,7 +69834,7 @@
         [
           "statistics+liquidity+position+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "statistics+liquidity+position+rotation+technical+regime:majority:reverse",
@@ -69859,7 +69859,7 @@
         [
           "statistics+macro+position+rotation+technical+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+position+rotation+technical+regime:all",
@@ -69874,7 +69874,7 @@
         [
           "liquidity+macro+position+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "liquidity+macro+position+rotation+technical+regime:majority:reverse",
@@ -69899,7 +69899,7 @@
         [
           "flow+statistics+liquidity+macro+position+rotation+technical:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+macro+position+rotation+regime:all",
@@ -69954,7 +69954,7 @@
         [
           "flow+statistics+liquidity+macro+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+macro+rotation+technical+regime:majority:reverse",
@@ -69974,7 +69974,7 @@
         [
           "flow+statistics+liquidity+position+rotation+technical+regime:majority",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+statistics+liquidity+position+rotation+technical+regime:majority:reverse",
@@ -69999,7 +69999,7 @@
         [
           "flow+statistics+macro+position+rotation+technical+regime:majority:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "flow+liquidity+macro+position+rotation+technical+regime:all",
@@ -70069,7 +70069,7 @@
         [
           "variant:flow_percentile:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "variant:directional_pressure",
@@ -70079,7 +70079,7 @@
         [
           "variant:directional_pressure:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "variant:flow_aum",
@@ -70089,7 +70089,7 @@
         [
           "variant:flow_aum:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "variant:robust_z",
@@ -70109,7 +70109,7 @@
         [
           "variant:persistence:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "variant:cot_anomaly",
@@ -70134,7 +70134,7 @@
         [
           "variant:price_momentum",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "variant:price_momentum:reverse",
@@ -70144,7 +70144,7 @@
         [
           "variant:macro_FORTREASNET69995",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_FORTREASNET69995:reverse",
@@ -70159,7 +70159,7 @@
         [
           "variant:macro_FORLTEQTYNET69995:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_FORLTCORPNET69995",
@@ -70169,12 +70169,12 @@
         [
           "variant:macro_FORLTCORPNET69995:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_DTWEXBGS",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_DTWEXBGS:reverse",
@@ -70189,7 +70189,7 @@
         [
           "variant:macro_DEXJPUS:reverse",
           1,
-          0.02996876
+          0.02996869
         ],
         [
           "variant:macro_DEXUSEU",
@@ -70199,12 +70199,12 @@
         [
           "variant:macro_DEXUSEU:reverse",
           1,
-          0.02996876
+          0.02996869
         ],
         [
           "variant:macro_M2SL",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_M2SL:reverse",
@@ -70214,7 +70214,7 @@
         [
           "variant:macro_TOTLL",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_TOTLL:reverse",
@@ -70224,7 +70224,7 @@
         [
           "variant:macro_DRTSCILM",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_DRTSCILM:reverse",
@@ -70234,37 +70234,37 @@
         [
           "variant:macro_BAMLH0A0HYM2",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "variant:macro_BAMLH0A0HYM2:reverse",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "variant:macro_VIXCLS",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "variant:macro_VIXCLS:reverse",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "variant:macro_NFCI",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "variant:macro_NFCI:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "variant:macro_DCOILBRENTEU",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_DCOILBRENTEU:reverse",
@@ -70274,17 +70274,17 @@
         [
           "variant:macro_DHHNGSP",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "variant:macro_DHHNGSP:reverse",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "variant:macro_IR",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_IR:reverse",
@@ -70294,7 +70294,7 @@
         [
           "variant:macro_CPIAUCSL",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_CPIAUCSL:reverse",
@@ -70304,7 +70304,7 @@
         [
           "variant:macro_CPILFESL",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_CPILFESL:reverse",
@@ -70314,7 +70314,7 @@
         [
           "variant:macro_PCEPILFE",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_PCEPILFE:reverse",
@@ -70324,7 +70324,7 @@
         [
           "variant:macro_PCEPI",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_PCEPI:reverse",
@@ -70339,12 +70339,12 @@
         [
           "variant:macro_PPIACO:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_CES0500000003",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_CES0500000003:reverse",
@@ -70359,22 +70359,22 @@
         [
           "variant:macro_T5YIE:reverse",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_DGS2",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "variant:macro_DGS2:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "variant:macro_DFII10",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_DFII10:reverse",
@@ -70384,7 +70384,7 @@
         [
           "variant:macro_DFF",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "variant:macro_DFF:reverse",
@@ -70394,7 +70394,7 @@
         [
           "variant:macro_BOPGIMP",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_BOPGIMP:reverse",
@@ -70404,7 +70404,7 @@
         [
           "variant:macro_BOPGEXP",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "variant:macro_BOPGEXP:reverse",
@@ -70419,7 +70419,7 @@
         [
           "variant:pct60:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "variant:pct90",
@@ -70439,7 +70439,7 @@
         [
           "variant:pressure40:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "variant:aum025",
@@ -70449,7 +70449,7 @@
         [
           "variant:aum025:reverse",
           1,
-          -0.03854121
+          -0.03854115
         ],
         [
           "variant:robust_z15",
@@ -70464,17 +70464,17 @@
         [
           "variant:fed_futures_change",
           2,
-          -0.0192706
+          -0.01927058
         ],
         [
           "variant:fed_futures_change:reverse",
           2,
-          0.01498438
+          0.01498435
         ],
         [
           "baseline:always_asset",
           2,
-          -0.00428622
+          -0.00428623
         ],
         [
           "baseline:cash",

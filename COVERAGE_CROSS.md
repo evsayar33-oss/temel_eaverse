@@ -4,13 +4,13 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-16T21:11:38+00:00
+Son gözlem (UTC): 2026-12-17T00:38:25+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 8,112 |
-| Şu anda veri eksik | 22,992 |
+| Şu anda hesaplanabilir | 8,088 |
+| Şu anda veri eksik | 23,016 |
 | En az bir kez hesaplanabilir | 10,136 |
 | İleri fiyat bekliyor | 8,204 |
 | Gerçek fiyatla sonuçlanmış yöntem | 4,064 |
@@ -35,8 +35,8 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SPY/1Y | 432 | 180 | 252 | 180 | 0 | 432 |
 | QQQ/4S | 432 | 0 | 432 | 0 | 140 | 292 |
 | QQQ/1G | 432 | 0 | 432 | 0 | 140 | 292 |
-| QQQ/1H | 432 | 156 | 276 | 164 | 156 | 276 |
-| QQQ/1A | 432 | 136 | 296 | 136 | 0 | 432 |
+| QQQ/1H | 432 | 144 | 288 | 164 | 156 | 276 |
+| QQQ/1A | 432 | 124 | 308 | 136 | 0 | 432 |
 | QQQ/3A | 432 | 124 | 308 | 124 | 0 | 432 |
 | QQQ/1Y | 432 | 120 | 312 | 120 | 0 | 432 |
 | DIA/4S | 432 | 0 | 432 | 0 | 0 | 432 |
