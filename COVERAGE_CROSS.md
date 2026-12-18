@@ -4,13 +4,13 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-18T20:36:16+00:00
+Son gözlem (UTC): 2026-12-18T22:28:20+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
 | Kayıtlı | 31,104 |
-| Şu anda hesaplanabilir | 8,176 |
-| Şu anda veri eksik | 22,928 |
+| Şu anda hesaplanabilir | 8,132 |
+| Şu anda veri eksik | 22,972 |
 | En az bir kez hesaplanabilir | 10,184 |
 | İleri fiyat bekliyor | 8,244 |
 | Gerçek fiyatla sonuçlanmış yöntem | 4,064 |
@@ -35,8 +35,8 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | SPY/1Y | 432 | 184 | 248 | 184 | 0 | 432 |
 | QQQ/4S | 432 | 0 | 432 | 0 | 140 | 292 |
 | QQQ/1G | 432 | 0 | 432 | 0 | 140 | 292 |
-| QQQ/1H | 432 | 152 | 280 | 164 | 156 | 276 |
-| QQQ/1A | 432 | 136 | 296 | 136 | 0 | 432 |
+| QQQ/1H | 432 | 140 | 292 | 164 | 156 | 276 |
+| QQQ/1A | 432 | 124 | 308 | 136 | 0 | 432 |
 | QQQ/3A | 432 | 124 | 308 | 124 | 0 | 432 |
 | QQQ/1Y | 432 | 124 | 308 | 124 | 0 | 432 |
 | DIA/4S | 432 | 0 | 432 | 0 | 0 | 432 |
@@ -83,7 +83,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | CPER/1Y | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | USO/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| USO/1H | 432 | 164 | 268 | 164 | 172 | 260 |
+| USO/1H | 432 | 144 | 288 | 164 | 172 | 260 |
 | USO/1A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/3A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/1Y | 432 | 124 | 308 | 132 | 0 | 432 |
