@@ -7,7 +7,7 @@
     "observable_cells": 72,
     "proven_cells": 0,
     "source_as_of": "2026-12-18T05:28:58.604208+00:00",
-    "observed_at": "2026-12-18T05:33:00.533664+00:00",
+    "observed_at": "2026-12-18T13:25:49.919012+00:00",
     "market_regime": {
       "regime": "DOWN",
       "source": "GCR_SPY_1A_PUBLISHED_PRICE_RETURN",
@@ -16,10 +16,10 @@
       "return_pct": -5.919317125534951
     },
     "fusion_version": "CAPITAL_FUSION_V1",
-    "fusion_registered": 22,
+    "fusion_registered": 11,
     "fusion_settled": 0,
     "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-    "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a",
+    "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b",
     "source_manifest": {
       "rotation": {
         "observed_at": "2026-12-18T05:28:58.604208+00:00",
@@ -291,7 +291,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -620,7 +620,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1013,7 +1013,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1406,7 +1406,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -1799,7 +1799,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2192,7 +2192,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2518,7 +2518,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -2844,7 +2844,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3234,7 +3234,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3611,7 +3611,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -3932,7 +3932,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4253,7 +4253,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4582,7 +4582,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -4911,7 +4911,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -5304,7 +5304,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -5697,7 +5697,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6090,7 +6090,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6483,7 +6483,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -6812,7 +6812,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7141,7 +7141,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7534,7 +7534,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -7927,7 +7927,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8320,7 +8320,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -8713,7 +8713,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9057,7 +9057,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9401,7 +9401,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -9809,7 +9809,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10217,7 +10217,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -10625,7 +10625,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11033,7 +11033,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11361,7 +11361,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -11689,7 +11689,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12081,7 +12081,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12473,7 +12473,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -12865,7 +12865,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13257,7 +13257,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13583,7 +13583,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -13909,7 +13909,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14300,7 +14300,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -14691,7 +14691,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15082,7 +15082,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15473,7 +15473,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -15800,7 +15800,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16127,7 +16127,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16518,7 +16518,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -16909,7 +16909,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17300,7 +17300,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -17691,7 +17691,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18021,7 +18021,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18351,7 +18351,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18673,7 +18673,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -18995,7 +18995,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19317,7 +19317,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19639,7 +19639,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -19968,7 +19968,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20297,7 +20297,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20634,7 +20634,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -20958,7 +20958,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21282,7 +21282,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21606,7 +21606,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -21951,7 +21951,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -22296,7 +22296,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -22705,7 +22705,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23114,7 +23114,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23523,7 +23523,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -23932,7 +23932,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24277,7 +24277,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -24622,7 +24622,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25031,7 +25031,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25440,7 +25440,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -25849,7 +25849,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -26258,7 +26258,7 @@
             }
           },
           "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-          "tier_sha": "65c40188bb5a7f982cb9935ca916e65cb9005d5a"
+          "tier_sha": "c89b310bd10dce6e0c6b72eef0256a0ce86a852b"
         },
         "fusion_coverage": {
           "registered": 2126,
@@ -26351,7 +26351,7 @@
         "radar: vade bazlı güncel veri eksik: QQQ/3A, QQQ/1Y, CPER/1H, CPER/1A, CPER/3A, CPER/1Y, USO/1H, USO/1A, USO/3A, USO/1Y",
         "tier1: güncel varlık/vade yön kaydı eksik: SPY/4S, SPY/1G, QQQ/4S, QQQ/1G, GLD/4S, GLD/1G, SLV/4S, SLV/1G, IBIT/4S, IBIT/1G, ETHA/4S, ETHA/1G"
       ],
-      "checked_at": "2026-12-18T05:33:00.533664+00:00",
+      "checked_at": "2026-12-18T13:25:49.919012+00:00",
       "primary_current": 0,
       "primary_expected": 12,
       "flow_horizons_available": 50,
@@ -26390,7 +26390,7 @@
       ],
       "secondary_observations": 11,
       "same_date_comparisons": 0,
-      "checked_at": "2026-12-18T05:33:09.854208+00:00",
+      "checked_at": "2026-12-18T13:25:56.207204+00:00",
       "sources": {
         "radar_primary": {
           "role": "flow_and_macro",
@@ -26503,7 +26503,7 @@
       },
       {
         "track": "CPER/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -26581,7 +26581,7 @@
       },
       {
         "track": "DIA/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -26659,7 +26659,7 @@
       },
       {
         "track": "ETHA/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -26737,7 +26737,7 @@
       },
       {
         "track": "GLD/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -26815,7 +26815,7 @@
       },
       {
         "track": "IBIT/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -26893,7 +26893,7 @@
       },
       {
         "track": "IWM/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -26971,7 +26971,7 @@
       },
       {
         "track": "QQQ/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -27049,7 +27049,7 @@
       },
       {
         "track": "SHY/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -27127,7 +27127,7 @@
       },
       {
         "track": "SLV/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -27205,7 +27205,7 @@
       },
       {
         "track": "SPY/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -27283,7 +27283,7 @@
       },
       {
         "track": "USO/4S",
-        "scheduled": 57,
+        "scheduled": 58,
         "overlapping_windows_excluded": 42,
         "settled_nonoverlap": 13,
         "priced": 13,
@@ -27295,7 +27295,7 @@
         "completed_trials": 0
       }
     ],
-    "decision_count": 891,
+    "decision_count": 902,
     "outcome_count": 803,
     "paper_approved": false,
     "live_allowed": false
@@ -27313,7 +27313,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 4648,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -27582,7 +27582,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3180,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -27851,7 +27851,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 2170,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -28111,7 +28111,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28136,7 +28136,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28161,7 +28161,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -28186,7 +28186,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3302,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -28463,7 +28463,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 2176,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -28740,7 +28740,7 @@
         "never_tested": 1052,
         "only_unpriceable": 0,
         "priced_method_windows": 1378,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -29007,7 +29007,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "statistics",
@@ -29044,7 +29044,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -29084,7 +29084,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -29124,7 +29124,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 3688,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -29393,7 +29393,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2284,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -29662,7 +29662,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 2170,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -29922,7 +29922,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -29947,7 +29947,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -29972,7 +29972,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -29997,7 +29997,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 4030,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -30266,7 +30266,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2486,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -30535,7 +30535,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 2176,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -30795,7 +30795,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -30820,7 +30820,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -30845,7 +30845,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -30872,7 +30872,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 2392,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -31141,7 +31141,7 @@
         "never_tested": 1940,
         "only_unpriceable": 0,
         "priced_method_windows": 1478,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -31410,7 +31410,7 @@
         "never_tested": 1550,
         "only_unpriceable": 0,
         "priced_method_windows": 1152,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -31672,7 +31672,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -31699,7 +31699,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -31726,7 +31726,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -31755,7 +31755,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 4030,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -32024,7 +32024,7 @@
         "never_tested": 1814,
         "only_unpriceable": 0,
         "priced_method_windows": 2486,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -32293,7 +32293,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 2176,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -32553,7 +32553,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -32578,7 +32578,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -32603,7 +32603,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -32628,7 +32628,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 4798,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -32897,7 +32897,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3254,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -33166,7 +33166,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 2176,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -33426,7 +33426,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -33451,7 +33451,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -33476,7 +33476,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -33501,7 +33501,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 6334,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -33770,7 +33770,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 4278,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -34039,7 +34039,7 @@
         "never_tested": 1038,
         "only_unpriceable": 0,
         "priced_method_windows": 2176,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -34299,7 +34299,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -34324,7 +34324,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -34349,7 +34349,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "native",
@@ -34374,7 +34374,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 2480,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -34651,7 +34651,7 @@
         "never_tested": 1826,
         "only_unpriceable": 0,
         "priced_method_windows": 1440,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -34928,7 +34928,7 @@
         "never_tested": 1824,
         "only_unpriceable": 0,
         "priced_method_windows": 476,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -35203,7 +35203,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -35243,7 +35243,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -35283,7 +35283,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -35323,7 +35323,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 5248,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -35600,7 +35600,7 @@
         "never_tested": 1558,
         "only_unpriceable": 0,
         "priced_method_windows": 3078,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -35877,7 +35877,7 @@
         "never_tested": 24,
         "only_unpriceable": 0,
         "priced_method_windows": 3174,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -36147,7 +36147,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -36187,7 +36187,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -36227,7 +36227,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "flow",
@@ -36267,7 +36267,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 8152,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -36533,7 +36533,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5318,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -36799,7 +36799,7 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 4228,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -37056,7 +37056,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
@@ -37078,7 +37078,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
@@ -37100,7 +37100,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -37129,7 +37129,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 8152,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -37395,7 +37395,7 @@
         "never_tested": 1044,
         "only_unpriceable": 0,
         "priced_method_windows": 5318,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -37661,7 +37661,7 @@
         "never_tested": 12,
         "only_unpriceable": 0,
         "priced_method_windows": 4228,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {
           "risk_asset_vs_cash": {
             "fixed": {
@@ -37918,7 +37918,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "signed_z",
@@ -37940,7 +37940,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "robust_z",
@@ -37964,7 +37964,7 @@
         "never_tested": 2126,
         "only_unpriceable": 0,
         "priced_method_windows": 0,
-        "observations": 73,
+        "observations": 74,
         "exit_reference_study": {},
         "missing_factors": [
           "position",
@@ -38007,7 +38007,7 @@
     "schema": "CAPITAL_NATIVE_ETF_OPEN_MOMENTUM_V1",
     "session_relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_COMPLETED_SESSION_SGOV_V1",
-      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/2efc2e444b45feb4efbbc7032ea98b262066b7ee9bcebc2da7e2b58c0d4fbe4a.json",
+      "receipt": "state/coverage_native_etf_session_relative_v1/receipts/367c763c2f6998fd651c52994164d5f367140852363f7d5988ff9810b1fdd260.json",
       "daily_flow_v1": {
         "schema": "CAPITAL_COMPLETED_SESSION_ETFIQ_DAILY_V1",
         "available_inputs": 20,
@@ -38019,7 +38019,7 @@
           "tested": 512,
           "priced_method_windows": 3184
         },
-        "receipt": "state/coverage_daily_session_flow_v1/receipts/af99ea5e232a8060e99361988a8cf0d203fe293df26067b0cad913c2ceb1d6e9.json",
+        "receipt": "state/coverage_daily_session_flow_v1/receipts/93c90b76a4e5ffa4e98b7e0898169a4e0517218abd7e44f3c0c98536207b57f1.json",
         "research_only": true,
         "paper_approved": false,
         "live_allowed": false
@@ -38035,7 +38035,7 @@
           "tested": 248,
           "priced_method_windows": 248
         },
-        "receipt": "state/coverage_publisher_agreement_v1/receipts/b2b497f1091283fbaaf859f305dcd20f3f7416f918d29ec759d79f81c6a185fb.json",
+        "receipt": "state/coverage_publisher_agreement_v1/receipts/2ce8d6e7819a35d09999624e9fe0cbb84ffd5c89ae48877cd8416faec94e8d38.json",
         "research_only": true,
         "paper_approved": false,
         "live_allowed": false,
@@ -38057,7 +38057,7 @@
     },
     "relative_v1": {
       "schema": "CAPITAL_NATIVE_ETF_SGOV_EXCESS_V1",
-      "receipt": "state/coverage_native_etf_relative_v1/receipts/22d14bbb796e52efcf4c4cb740db44189093a971a51531a90e991b9917156a5d.json",
+      "receipt": "state/coverage_native_etf_relative_v1/receipts/6a0055ef8f4e273d341cabae37fe4d6e6cff5e666b069d22cb50ad5ad4b4cfa9.json",
       "available": 0,
       "method_cells": {
         "registered": 4752,
@@ -38070,8 +38070,8 @@
       "research_only": true
     },
     "status": "NO_FRESH_NATIVE_REFERENCE",
-    "receipt": "state/coverage_native_etf_v1/receipts/4fcd3740b29812516b2b2c23624737d393b9ac6d38b4434e3e3692ff83209a82.json",
-    "observed_at": "2026-12-18T05:33:10.364380+00:00",
+    "receipt": "state/coverage_native_etf_v1/receipts/85bb738ef63396c5425d13ed9a83fe5f05e50f782747b1af6941277f85f3833e.json",
+    "observed_at": "2026-12-18T13:25:57.209188+00:00",
     "native_available": 0,
     "native_expected": 24,
     "catalogue_per_cell": 216,
@@ -38289,7 +38289,717 @@
       "paper_approved": false,
       "direction_authorized": false,
       "source_sha": "bdd61a556733a6a1ccfe57570d6c92d5d2cc6777",
-      "status": "WAITING_MATCHED_INDEPENDENT_AUDIT"
+      "status": "VERIFIED_RESEARCH_ONLY",
+      "source_status": "PARTIAL",
+      "source_event_sha256": "9cb00bd1ffa99337da1fd7384d810caf3108a0d6cd803cadaed355225eb0f2fb",
+      "source_summary_sha256": "2a5791ad56c49613399ebba3cae50c897e583806d74bce22677d25a14b919a0c",
+      "audit_sha256": "58a9cc740996ae198e8a61d7d1a883e56be7ae8f4977083429f5c98e74e89bb8",
+      "observed_at": "2026-12-18T02:35:39.675642+00:00",
+      "audit_checked_at": "2026-12-18T11:35:34.807525+00:00",
+      "regimes": {
+        "USD_DOMESTIC_REAL_VALUE": {
+          "available": {
+            "cpi_yoy_pct": 3.7325072370586687,
+            "usd_purchasing_power_yoy_pct": -3.59820401191
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_EXTERNAL_FX": {
+          "available": {
+            "fx_eur_7d_pct": -0.4704363066137862,
+            "fx_jpy_7d_pct": 0.4858299595141613,
+            "nominal_usd_7d_pct": 0.4583061774214858,
+            "real_usd_12m_pct": 1.6563215116596197,
+            "real_usd_3m_pct": 3.2419095153051414
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_FUNDING_STRESS": {
+          "available": {
+            "bgcr_policy_bp": 1.0000000000000675,
+            "funding_stress_z": 0.630392964243868,
+            "repo_policy_bp": 4.0000000000000036,
+            "sofr_volume_z": 1.3649960654832005,
+            "swap_lines_usd_m": 114.0,
+            "tgcr_policy_bp": 1.0000000000000675
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_OFFICIAL_RESERVE_DEMAND": {
+          "available": {
+            "cofer_usd_share_change_pp": -0.4799999999999969,
+            "foreign_official_tic_usd": -6000000000.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "USD_PRIVATE_GLOBAL_DEMAND": {
+          "available": {
+            "foreign_private_tic_usd": 267000000000.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": [
+            "dollarization_divergence_z"
+          ]
+        },
+        "USD_STABLECOIN_DEMAND": {
+          "available": {
+            "circle_direct_treasury_usd": 1758000000.0,
+            "redemption_proxy_7d_pct": 0.28376650979823337,
+            "stablecoin_supply_change_7d_pct": -0.28376650979823337,
+            "tether_bill_est_usd": 122839738995.00002,
+            "tether_repo_est_usd": 16696244243.000002,
+            "token_hhi": 0.4310272545291196,
+            "usdc_depeg_bp": -1.5711829999998095,
+            "usdt_depeg_bp": -14.999999999999458
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": [
+            "circle_lookthrough_ust_usd",
+            "circle_lookthrough_repo_usd",
+            "issuer_direct_ust_delta_usd"
+          ]
+        },
+        "UST_DURATION_RISK": {
+          "available": {
+            "inflation_expectation_pct": 2.13,
+            "marketable_refi_365d_pct": 34.48232298880294,
+            "real_yield_pct": 2.81,
+            "term_curve_bp": 51.00000000000007,
+            "term_premium_pct": 0.8474
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        },
+        "UST_SHORT_END_DEMAND": {
+          "available": {
+            "auction_bid_to_cover": 2.8758171871283933,
+            "auction_direct_share_pct": 5.103833985976201,
+            "auction_indirect_share_pct": 63.86966473250987,
+            "net_bill_stock_change_usd": 226904144800.0
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": [
+            "bill_absorption_pct"
+          ]
+        },
+        "US_FISCAL_SUSTAINABILITY": {
+          "available": {
+            "effective_interest_pct": 4.334902189985501,
+            "interest_receipts_pct": 25.168813845313174,
+            "nominal_gdp_yoy_pct": 6.015652157905271,
+            "primary_balance_gdp_pct": -1.8137400000000001,
+            "public_debt_gdp_pct": 98.15427285402413,
+            "r_minus_g_pp": -1.6807499679197706
+          },
+          "classification": "MULTI_AXIS_ASSOCIATION_ONLY",
+          "missing": []
+        }
+      },
+      "missing_features": [
+        "bill_absorption_pct",
+        "circle_lookthrough_repo_usd",
+        "circle_lookthrough_ust_usd",
+        "dollarization_divergence_z",
+        "issuer_direct_ust_delta_usd"
+      ],
+      "unresolved": {
+        "acm_specific_model": null,
+        "auction_tail": null,
+        "bill_absorption_same_period": null,
+        "cofer_quarterly_divergence": null,
+        "cross_currency_basis": null,
+        "issuer_actual_redemptions": null,
+        "issuer_grouped_hhi": null,
+        "msp_actual_refi_yield": null,
+        "regulatory_effective_date_verified": null,
+        "treasury_only_official_private_tic": null
+      },
+      "registered_tracks": 6336,
+      "pending_tracks": 5682,
+      "formula_checks": 7935,
+      "scenario_not_forecast": [
+        {
+          "debt_gdp_pct": {
+            "1": 102.15427285402413,
+            "10": 138.15427285402413,
+            "3": 110.15427285402413,
+            "5": 118.15427285402413
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.15427285402413,
+            "10": 118.15427285402413,
+            "3": 104.15427285402413,
+            "5": 108.15427285402413
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.15427285402413,
+            "10": 98.15427285402413,
+            "3": 98.15427285402413,
+            "5": 98.15427285402413
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 96.15427285402413,
+            "10": 78.15427285402413,
+            "3": 92.15427285402413,
+            "5": 88.15427285402413
+          },
+          "g_pct": 2.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.26669068375443,
+            "10": 117.54106034018716,
+            "3": 104.3704373034191,
+            "5": 108.31786517240866
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.26669068375443,
+            "10": 99.18599136347984,
+            "3": 98.48508227383331,
+            "5": 98.69515495349128
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 96.26669068375443,
+            "10": 80.83092238677251,
+            "3": 92.5997272442475,
+            "5": 89.07244473457386
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 94.26669068375443,
+            "10": 62.4758534100652,
+            "3": 86.71437221466171,
+            "5": 79.44973451565647
+          },
+          "g_pct": 4.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.45033802934397,
+            "10": 100.6595695266501,
+            "3": 99.00937316280658,
+            "5": 99.52701302828763
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 96.45033802934397,
+            "10": 83.73561573897861,
+            "3": 93.23294026853814,
+            "5": 90.2537834241608
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 94.45033802934397,
+            "10": 66.81166195130717,
+            "3": 87.45650737426972,
+            "5": 80.98055382003402
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 92.45033802934397,
+            "10": 49.88770816363572,
+            "3": 81.6800744800013,
+            "5": 71.70732421590722
+          },
+          "g_pct": 6.0,
+          "i_pct": 2.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 104.07886643939715,
+            "10": 162.91073250175393,
+            "3": 116.27883692892344,
+            "5": 128.96192812603186
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 102.07886643939715,
+            "10": 141.05051248342073,
+            "3": 110.16042093507491,
+            "5": 118.56200623161958
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.07886643939715,
+            "10": 119.19029246508755,
+            "3": 104.0420049412264,
+            "5": 108.16208433720728
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.07886643939715,
+            "10": 97.33007244675436,
+            "3": 97.92358894737787,
+            "5": 97.76216244279497
+          },
+          "g_pct": 2.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 102.15427285402413,
+            "10": 138.15427285402413,
+            "3": 110.15427285402413,
+            "5": 118.15427285402413
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.15427285402413,
+            "10": 118.15427285402413,
+            "3": 104.15427285402413,
+            "5": 108.15427285402413
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.15427285402413,
+            "10": 98.15427285402413,
+            "3": 98.15427285402413,
+            "5": 98.15427285402413
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 96.15427285402413,
+            "10": 78.15427285402413,
+            "3": 92.15427285402413,
+            "5": 88.15427285402413
+          },
+          "g_pct": 4.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.30230544168406,
+            "10": 117.89959866742282,
+            "3": 104.47754856330143,
+            "5": 108.49672172131258
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.30230544168406,
+            "10": 99.51503045664968,
+            "3": 98.59004411331922,
+            "5": 98.86702715643118
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 96.30230544168406,
+            "10": 81.13046224587653,
+            "3": 92.70253966333702,
+            "5": 89.23733259154976
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 94.30230544168406,
+            "10": 62.74589403510342,
+            "3": 86.81503521335482,
+            "5": 79.60763802666837
+          },
+          "g_pct": 6.0,
+          "i_pct": 4.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 106.00346002477018,
+            "10": 192.0504177987794,
+            "3": 122.63733918092252,
+            "5": 140.60141705467566
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 104.00346002477018,
+            "10": 168.12535577587172,
+            "3": 116.3989693231755,
+            "5": 129.78573811180317
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 102.00346002477018,
+            "10": 144.20029375296403,
+            "3": 110.16059946542848,
+            "5": 118.97005916893066
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.00346002477018,
+            "10": 120.27523173005636,
+            "3": 103.92222960768146,
+            "5": 108.15438022605817
+          },
+          "g_pct": 2.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 104.04185502429381,
+            "10": 162.3954002143817,
+            "3": 116.1588649272342,
+            "5": 128.74639481531096
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 102.04185502429381,
+            "10": 140.57281651109048,
+            "3": 110.04274066687917,
+            "5": 118.35431158774539
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.04185502429381,
+            "10": 118.75023280779929,
+            "3": 103.92661640652415,
+            "5": 107.96222836017985
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.04185502429381,
+            "10": 96.92764910450809,
+            "3": 97.81049214616911,
+            "5": 97.57014513261427
+          },
+          "g_pct": 4.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 102.15427285402413,
+            "10": 138.15427285402413,
+            "3": 110.15427285402413,
+            "5": 118.15427285402413
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.15427285402413,
+            "10": 118.15427285402413,
+            "3": 104.15427285402413,
+            "5": 108.15427285402413
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.15427285402413,
+            "10": 98.15427285402413,
+            "3": 98.15427285402413,
+            "5": 98.15427285402413
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 96.15427285402413,
+            "10": 78.15427285402413,
+            "3": 92.15427285402413,
+            "5": 88.15427285402413
+          },
+          "g_pct": 6.0,
+          "i_pct": 6.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 107.9280536101432,
+            "10": 226.2709229709015,
+            "3": 129.23421927227128,
+            "5": 153.12071641597197
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 105.9280536101432,
+            "10": 200.05452763449748,
+            "3": 122.87435768057576,
+            "5": 141.87298231317143
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.9280536101432,
+            "10": 173.83813229809357,
+            "3": 116.51449608888026,
+            "5": 130.62524821037096
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.9280536101432,
+            "10": 147.62173696168958,
+            "3": 110.15463449718476,
+            "5": 119.37751410757046
+          },
+          "g_pct": 2.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 105.92943719456353,
+            "10": 190.84046479134486,
+            "3": 122.3884019450249,
+            "5": 140.13778848805202
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 103.92943719456353,
+            "10": 166.99886148167366,
+            "3": 116.154674134374,
+            "5": 129.33839858573765
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 101.92943719456353,
+            "10": 143.15725817200249,
+            "3": 109.92094632372311,
+            "5": 118.53900868342332
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 99.92943719456353,
+            "10": 119.31565486233131,
+            "3": 103.68721851307222,
+            "5": 107.73961878110897
+          },
+          "g_pct": 4.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 104.0062402663642,
+            "10": 161.90103802135033,
+            "3": 116.04350182154433,
+            "5": 128.53928490979825
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -4.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 102.0062402663642,
+            "10": 140.11459914511767,
+            "3": 109.92958227722251,
+            "5": 118.15473902469948
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": -2.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 100.0062402663642,
+            "10": 118.32816026888503,
+            "3": 103.81566273290068,
+            "5": 107.77019313960069
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 0.0,
+          "stock_flow_gdp_pct": 0.0
+        },
+        {
+          "debt_gdp_pct": {
+            "1": 98.0062402663642,
+            "10": 96.54172139265236,
+            "3": 97.70174318857885,
+            "5": 97.38564725450192
+          },
+          "g_pct": 6.0,
+          "i_pct": 8.0,
+          "primary_balance_gdp_pct": 2.0,
+          "stock_flow_gdp_pct": 0.0
+        }
+      ],
+      "note": "Independent arithmetic + manifest only; no direction or trade authorization."
     }
   },
   "methods_legacy_archive": [
