@@ -4,7 +4,7 @@ Teknik yön × tekil temel faktör veya hesaplama (uyum / karşıtlık / ters ko
 
 Kaynak: her birleşik gözlem · katalog: 432 yöntem/hücre
 
-Son gözlem (UTC): 2026-12-18T13:25:49+00:00
+Son gözlem (UTC): 2026-12-18T15:05:34+00:00
 
 | Ölçüm | Eşleşme |
 |---|---:|
@@ -12,11 +12,11 @@ Son gözlem (UTC): 2026-12-18T13:25:49+00:00
 | Şu anda hesaplanabilir | 8,160 |
 | Şu anda veri eksik | 22,944 |
 | En az bir kez hesaplanabilir | 10,184 |
-| İleri fiyat bekliyor | 8,252 |
+| İleri fiyat bekliyor | 8,244 |
 | Gerçek fiyatla sonuçlanmış yöntem | 4,064 |
 | Henüz fiyatlı sonucu olmayan | 27,040 |
 | Yalnız fiyatlanamayan pencere | 0 |
-| Toplam fiyatlı yöntem-pencere | 7,924 |
+| Toplam fiyatlı yöntem-pencere | 9,916 |
 
 Sütunlar farklı boyutlardır; mevcut veri eksikliği ve bekleyen/test edilmiş durumlar örtüşebilir.
 SGOV kendi nakit referansına karşı kontrol olarak ölçülür; yatırım adayı değildir.
@@ -83,7 +83,7 @@ Bu hat keşif amaçlıdır. Bağımsız doğrulama, Paper veya LIVE onayı deği
 | CPER/1Y | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/4S | 432 | 0 | 432 | 0 | 0 | 432 |
 | USO/1G | 432 | 0 | 432 | 0 | 0 | 432 |
-| USO/1H | 432 | 144 | 288 | 172 | 172 | 260 |
+| USO/1H | 432 | 144 | 288 | 164 | 172 | 260 |
 | USO/1A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/3A | 432 | 124 | 308 | 132 | 0 | 432 |
 | USO/1Y | 432 | 124 | 308 | 132 | 0 | 432 |
